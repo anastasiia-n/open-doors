@@ -1,10 +1,10 @@
 # Open Doors Discovery Report — Munich (München)
 
-- **Generated at (UTC):** 2026-12-19T09:19:17+00:00
+- **Generated at (UTC):** 2026-12-19T10:38:32+00:00
 - **Discovery window (dated events):** `2026-12-19` to `2027-03-19` (90 days)
 - **Geographic scope:** Marienplatz (`48.1372, 11.5756`), radius ≤ **30.0 km**
-- **Provider / Extractor:** `free_composite` / `rule_based_fallback`
-- **Pipeline funnel:** `200` raw candidates → `70` dated extracted → **`34` verified upcoming dated events** (`2` one-off + `32` concrete recurring/adapter instances) + **`20` verified year-round behind-the-scenes visits** (`199` rejected)
+- **Provider / Extractor:** `free_composite` / `gemini (gemini-2.5-flash-lite)`
+- **Pipeline funnel:** `248` raw candidates → `96` dated extracted → **`36` verified upcoming dated events** (`4` one-off + `32` concrete recurring/adapter instances) + **`20` verified year-round behind-the-scenes visits** (`243` rejected)
 
 ## 1. Verified Upcoming Dated Open-Doors Events
 
@@ -14,6 +14,7 @@
 | 2026-12-20 | — | `recurring_instance` | `media_culture` | **DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)**<br>_DomagkAteliers – Monthly Open Studios Sunday & Guided Tours_ | DomagkAteliers (Halle 50) (München) | 5.6 km | `free_entry` | [1](https://www.domagkateliers.com/veranstaltung-uebersicht) |
 | 2027-01-10 | 11:00–17:00 | `recurring_instance` | `aviation_transit` | **MVG Museum München – Öffnungstag**<br>_MVG Museum Munich – Public Open Sunday_ | MVG Museum München (München) | 5.0 km | `kid_friendly` | [1](https://www.mvg.de/ueber-die-mvg/mvg-museum.html) |
 | 2027-01-13 | 17:30–19:00 | `recurring_instance` | `emergency_civic` | **Bayerischer Landtag (Maximilianeum) – Abendführung für Einzelbesucher**<br>_Bavarian Parliament (Maximilianeum) – Public Evening Guided Tour_ | Bayerischer Landtag (Maximilianeum) (München) | 1.4 km | `registration_required, free_entry` | [1](https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/) |
+| 2027-01-14 | — | `one_off` | `education_community` | **Zwergerl e.V.**<br>_Zwergerl e.V._ | zwergerl.com (München) | 4.1 km | `kid_friendly` | [1](https://www.zwergerl.com/) |
 | 2027-01-16 | 10:30 | `recurring_instance` | `science_research` | **Vom Museum Mensch und Natur zum Naturkundemuseum Bayern – mit Museumsleiter Dr. Michael Apel (MVHS)**<br>_Vom Museum Mensch und Natur zum Bavarian Natural History Museum – mit Museumsleiter Dr. Michael Apel (MVHS)_ | Neues Naturkundemuseum Bayern (Nymphenburg) (München) | 6.0 km | `registration_required` | [1](https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/vom-museum-mensch-und-natur-zum-naturkundemuseum-bayern-mit-museumsleiter-dr-michael-apel-460-C-X316140) |
 | 2027-01-16 | 15:00–16:20 | `recurring_instance` | `media_culture` | **Residenztheater München – Theaterführung (Blick hinter die Kulissen)**<br>_Residenztheater Munich – Backstage Guided Tour_ | Residenztheater München (München) | 0.4 km | `registration_required` | [1](https://www.residenztheater.de/stuecke/detail/theaterfuehrung) |
 | 2027-01-18 | 18:00 | `recurring_instance` | `media_culture` | **Feierabend-Führung durch den Gasteig HP8**<br>_After-Work Behind-the-Scenes Tour of Gasteig HP8_ | Gasteig HP8 (Halle E & Isarphilharmonie) (München) | 3.4 km | `registration_required` | [1](https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/) |
@@ -29,11 +30,12 @@
 | 2027-02-06 | 15:00–16:20 | `recurring_instance` | `media_culture` | **Residenztheater München – Theaterführung (Blick hinter die Kulissen)**<br>_Residenztheater Munich – Backstage Guided Tour_ | Residenztheater München (München) | 0.4 km | `registration_required` | [1](https://www.residenztheater.de/stuecke/detail/theaterfuehrung) |
 | 2027-02-10 | 14:00 | `recurring_instance` | `media_culture` | **Der Neuhauser Trafo – ein Haus stellt sich vor (MVHS)**<br>_Der Neuhauser Trafo – ein Haus stellt sich vor (MVHS)_ | Neuhauser Trafo (München) | 5.9 km | `registration_required, free_entry` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/der-neuhauser-trafo-ein-haus-stellt-sich-vor-460-C-X125552) |
 | 2027-02-14 | 11:00–17:00 | `recurring_instance` | `aviation_transit` | **MVG Museum München – Öffnungstag**<br>_MVG Museum Munich – Public Open Sunday_ | MVG Museum München (München) | 5.0 km | `kid_friendly` | [1](https://www.mvg.de/ueber-die-mvg/mvg-museum.html) |
+| 2027-02-15 | 16:00–18:00 | `one_off` | `education_community` | **Die Pasingas - KINDERSCHUTZ MÜNCHEN**<br>_Die Pasingas - KINDERSCHUTZ Munich_ | Die Pasingas (München) | 8.7 km | `registration_required, kid_friendly` | [1](https://www.kinderschutz.de/angebote/kindertageseinrichtungen/einrichtungen/die-pasingas/) |
 | 2027-02-18 | 16:00 | `recurring_instance` | `science_research` | **Selber experimentieren im MaxLab – Von aktiven Nerven und schlauen Gehirnen (MVHS)**<br>_Selber experimentieren im MaxLab – Von aktiven Nerven und schlauen Gehirnen (MVHS)_ | MaxLab – Max-Planck-Institute Martinsried (Planegg-Martinsried) | 9.1 km | `registration_required` | [1](https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/selber-experimentieren-im-maxlab/von-aktiven-nerven-und-schlauen-gehirnen-460-C-X316182) |
 | 2027-02-19 | 14:00 | `recurring_instance` | `media_culture` | **Atelierbesuch bei Jörg Herz – Wie entsteht eine Holzskulptur? (MVHS)**<br>_Studio Visit with Jörg Herz – Wie entsteht eine Holzskulptur? (MVHS)_ | Atelierbesuch bei Jörg Herz (München) | 4.4 km | `registration_required` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/atelierbesuch-bei-joerg-herz/wie-entsteht-eine-holzskulptur-460-C-X123710) |
 | 2027-02-19 | 17:00 | `recurring_instance` | `media_culture` | **Das Haus der Eigenarbeit (HEi) in Haidhausen – Offene Werkstätten, Werkzeugverleih, Treffpunkt u.v.m. (MVHS)**<br>_Das Haus der Eigenarbeit (HEi) in Haidhausen – Open Workshops, Werkzeugverleih, Treffpunkt u.v.m. (MVHS)_ | Haus der Eigenarbeit (HEi) (München) | 2.2 km | `registration_required, free_entry` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-haus-der-eigenarbeit-hei-in-haidhausen/offene-werkstaetten-werkzeugverleih-treffpunkt-u-v-m-460-C-X121890) |
 | 2027-02-20 | 10:00 | `recurring_instance` | `media_culture` | **Kino hinter den Kulissen - Führung durch das Rex-Kino in Laim – Auf Wunsch mit Übersetzung in die Gebärdensprache (MVHS)**<br>_Kino Behind the Scenes - Guided Tour of Rex-Kino in Laim – Auf Wunsch mit Übersetzung in die Gebärdensprache (MVHS)_ | Rex-Filmtheater (Laim) (München) | 5.7 km | `registration_required` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/kino-hinter-den-kulissen-fuehrung-durch-das-rex-kino-in-laim/auf-wunsch-mit-uebersetzung-in-die-gebaerdensprache-460-C-X125725) |
-| 2027-02-20 | 10:00–16:00 | `one_off` | `science_research` | **Tag der offenen Tür 2027 - Biomedizinisches Centrum - LMU München**<br>_Open Doors Day 2027 - Biomedizinisches Centrum - LMU Munich_ | Biomedizinisches Centrum (BMC) der LMU München (Planegg-Martinsried) | 8.0 km | `—` | [1](https://www.med.lmu.de/bmc/de/news/aktuelles/veranstaltungsuebersicht/veranstaltung/tag-der-offenen-tuer-2027-08514924.html) |
+| 2027-02-20 | 10:00–16:00 | `one_off` | `science_research` | **Tag der offenen Tür 2027 - Biomedizinisches Centrum - LMU München**<br>_Open Doors Day 2027 - Biomedizinisches Centrum - LMU Munich_ | Biomedizinisches Centrum (BMC) der LMU München (Planegg-Martinsried) | 8.0 km | `kid_friendly` | [2](https://www.med.lmu.de/bmc/de/news/tag-der-offenen-tuer/) |
 | 2027-02-20 | 15:00–16:20 | `recurring_instance` | `media_culture` | **Residenztheater München – Theaterführung (Blick hinter die Kulissen)**<br>_Residenztheater Munich – Backstage Guided Tour_ | Residenztheater München (München) | 0.4 km | `registration_required` | [1](https://www.residenztheater.de/stuecke/detail/theaterfuehrung) |
 | 2027-02-24 | 16:30 | `recurring_instance` | `science_research` | **Das TUM Archiv – Zeitreise durch die Geschichte – Eine Führung durch die Bestände (MVHS)**<br>_Das TUM Archiv – Zeitreise durch die Geschichte – Eine Guided Tour of Bestände (MVHS)_ | TUM Archiv (Maxvorstadt) (München) | 1.2 km | `registration_required, free_entry` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-tum-archiv-zeitreise-durch-die-geschichte/eine-fuehrung-durch-die-bestaende-460-C-X121852) |
 | 2027-02-26 | 15:00 | `recurring_instance` | `science_research` | **Das FWU - Institut für Film und Bild in Wissenschaft und Unterricht (MVHS)**<br>_Das FWU - Institut für Film und Bild in Wissenschaft und Unterricht (MVHS)_ | FWU – Institut für Film und Bild (Grünwald) (Grünwald) | 10.9 km | `registration_required, free_entry` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-fwu-institut-fuer-film-und-bild-in-wissenschaft-und-unterricht-460-C-X123840) |
@@ -74,9 +76,10 @@
 
 | Reason | Count |
 |---|---:|
-| `not_open_doors_event` | 134 |
-| `no_explicit_date` | 30 |
-| `past_event` | 19 |
+| `not_open_doors_event` | 146 |
+| `past_event` | 42 |
+| `no_explicit_date` | 34 |
 | `beyond_horizon` | 14 |
+| `school_or_kita_excluded` | 5 |
 | `outside_radius` | 1 |
 | `long_running_exhibition` | 1 |

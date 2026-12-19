@@ -1,6 +1,6 @@
 {
   "schema_version": "1.2",
-  "generated_at": "2026-12-19T09:19:17+00:00",
+  "generated_at": "2026-12-19T10:38:32+00:00",
   "city": {
     "slug": "munich",
     "name_de": "München",
@@ -17,30 +17,31 @@
   },
   "stats": {
     "queries_planned": 12,
-    "raw_candidates": 200,
-    "extracted_candidates": 70,
-    "verified_events": 34,
-    "verified_one_off_events": 2,
+    "raw_candidates": 248,
+    "extracted_candidates": 96,
+    "verified_events": 36,
+    "verified_one_off_events": 4,
     "verified_recurring_instance_events": 32,
     "extracted_recurring_tours": 20,
     "verified_recurring_tours": 20,
     "preserved_recurring_tours": 0,
-    "rejected_candidates": 199,
+    "rejected_candidates": 243,
     "rejection_breakdown": {
-      "not_open_doors_event": 134,
-      "no_explicit_date": 30,
+      "not_open_doors_event": 146,
+      "no_explicit_date": 34,
+      "school_or_kita_excluded": 5,
       "beyond_horizon": 14,
-      "past_event": 19,
+      "past_event": 42,
       "outside_radius": 1,
       "long_running_exhibition": 1
     },
     "provider": "free_composite",
-    "extractor_mode": "rule_based_fallback",
-    "llm_calls_made": 0,
+    "extractor_mode": "gemini (gemini-2.5-flash-lite)",
+    "llm_calls_made": 80,
     "llm_cache_hits": 0,
-    "llm_prefilter_skips": 0,
+    "llm_prefilter_skips": 149,
     "publish_allowed": true,
-    "health_summary": "55/56 sources healthy · 1 source(s) failing >= 2 runs"
+    "health_summary": "56/56 sources healthy"
   },
   "events": [
     {
@@ -70,7 +71,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_ecfa7b054828",
@@ -104,7 +105,7 @@
         "https://www.domagkateliers.com/veranstaltung-uebersicht"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:33:26+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -138,7 +139,7 @@
         "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_f0d02e8ed8df",
@@ -172,11 +173,44 @@
         "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_065ea83e482c",
       "sector": "emergency_civic"
+    },
+    {
+      "id": "evt_20270114_e066a0639732",
+      "title_de": "Zwergerl e.V.",
+      "title_en": "Zwergerl e.V.",
+      "summary_de": "Zwergerl e.V. Tag der offenen Tür für das Kindergartenjahr 2027/2028 Wir freuen uns auf euch! Die perfekte Vorbereitung auf den Tag der offenen Tür.",
+      "summary_en": "Public open doors event at zwergerl.com (Munich) on 2027-01-14. Visitors can explore the venue and meet staff or hosts (no registration noted; family/kid-friendly).",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "zwergerl.com",
+      "address": "Ramersdorfer Straße 1, 81669 München",
+      "city": "München",
+      "lat": 48.112,
+      "lon": 11.615,
+      "distance_km": 4.1,
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.zwergerl.com/",
+      "source_urls": [
+        "https://www.zwergerl.com/"
+      ],
+      "confidence_score": 0.85,
+      "last_checked_at": "2026-12-19T10:35:32+00:00",
+      "schedule_type": "dated",
+      "source_kind": "one_off",
+      "parent_tour_id": null,
+      "sector": "education_community"
     },
     {
       "id": "evt_20270116_6aab5f4eba11",
@@ -205,7 +239,7 @@
         "https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/vom-museum-mensch-und-natur-zum-naturkundemuseum-bayern-mit-museumsleiter-dr-michael-apel-460-C-X316140"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -238,7 +272,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_ecfa7b054828",
@@ -271,7 +305,7 @@
         "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
       ],
       "confidence_score": 0.94,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_505df88b3259",
@@ -304,7 +338,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/geschichte-original-und-digital/fuehrung-im-archiv-des-erzbistums-muenchen-und-freising-460-C-X121860"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -337,7 +371,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/haidbraeu-460-C-X122445"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -370,7 +404,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_ecfa7b054828",
@@ -404,7 +438,7 @@
         "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_f0d02e8ed8df",
@@ -437,7 +471,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/die-tuerkisch-islamische-gemeinde-zu-muenchen-pasing-e-v-pasinger-moschee-460-C-X125280"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -470,7 +504,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_ecfa7b054828",
@@ -503,7 +537,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/nothilfeeinrichtungen-in-oeffentlichen-verkehrsmitteln-und-polizeinotruf-110-460-C-X124723"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -536,7 +570,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/besuch-der-yoanda-kaffeeroesterei-im-pasinger-viktualienmarkt-460-C-X125786"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -569,7 +603,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/korncraft/die-wahrscheinlich-kleinste-brauerei-muenchens-460-C-X122448"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -602,7 +636,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_ecfa7b054828",
@@ -636,7 +670,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/der-neuhauser-trafo-ein-haus-stellt-sich-vor-460-C-X125552"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -670,11 +704,46 @@
         "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_f0d02e8ed8df",
       "sector": "aviation_transit"
+    },
+    {
+      "id": "evt_20270215_8c34297fec98",
+      "title_de": "Die Pasingas - KINDERSCHUTZ MÜNCHEN",
+      "title_en": "Die Pasingas - KINDERSCHUTZ Munich",
+      "summary_de": "Die Pasingas - KINDERSCHUTZ MÜNCHEN Am 27. Februar 2023 zwischen 16 und 18 Uhr laden wir Sie herzlich zum Tag der offenen Tür ein. Konzept-Pasingas Herunterladen TAG DER OFFENEN TÜR Unser nächster Tag der offenen Tür findet am Montag, 15. Februar 2027, von 16:00 bis 18:00 Uhr statt.",
+      "summary_en": "Public open doors event at Die Pasingas (Munich) on 2027-02-15 from 16:00 to 18:00. Visitors can explore the venue and meet staff or hosts (registration required; family/kid-friendly).",
+      "start_date": "2027-02-15",
+      "end_date": "2027-02-15",
+      "start_time": "16:00",
+      "end_time": "18:00",
+      "venue_name": "Die Pasingas",
+      "address": "Die Pasingas Josef-Felder-Straße 43b, 81241 München",
+      "city": "München",
+      "lat": 48.148,
+      "lon": 11.459,
+      "distance_km": 8.7,
+      "categories": [
+        "open_doors_classic",
+        "school_uni_info_day"
+      ],
+      "tags": [
+        "registration_required",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.kinderschutz.de/angebote/kindertageseinrichtungen/einrichtungen/die-pasingas/",
+      "source_urls": [
+        "https://www.kinderschutz.de/angebote/kindertageseinrichtungen/einrichtungen/die-pasingas/"
+      ],
+      "confidence_score": 0.93,
+      "last_checked_at": "2026-12-19T10:35:28+00:00",
+      "schedule_type": "dated",
+      "source_kind": "one_off",
+      "parent_tour_id": null,
+      "sector": "education_community"
     },
     {
       "id": "evt_20270218_c566a15657af",
@@ -703,7 +772,7 @@
         "https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/selber-experimentieren-im-maxlab/von-aktiven-nerven-und-schlauen-gehirnen-460-C-X316182"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -736,7 +805,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/atelierbesuch-bei-joerg-herz/wie-entsteht-eine-holzskulptur-460-C-X123710"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -770,7 +839,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-haus-der-eigenarbeit-hei-in-haidhausen/offene-werkstaetten-werkzeugverleih-treffpunkt-u-v-m-460-C-X121890"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -803,18 +872,18 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/kino-hinter-den-kulissen-fuehrung-durch-das-rex-kino-in-laim/auf-wunsch-mit-uebersetzung-in-die-gebaerdensprache-460-C-X125725"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
       "sector": "media_culture"
     },
     {
-      "id": "evt_20270220_2f4cf7bac8a4",
+      "id": "evt_20270220_e6173841a8ec",
       "title_de": "Tag der offenen Tür 2027 - Biomedizinisches Centrum - LMU München",
       "title_en": "Open Doors Day 2027 - Biomedizinisches Centrum - LMU Munich",
-      "summary_de": "Weitere Informationen finden Sie auf der Tag der offenen Tür Webseite .",
-      "summary_en": "Public open doors event at Biomedizinisches Centrum (BMC) der LMU München (Planegg-Martinsried) on 2027-02-20 from 10:00 to 16:00. Visitors can explore the venue and meet staff or hosts (no registration noted).",
+      "summary_de": "Tag der offenen Tür - Biomedizinisches Centrum - LMU München Am 20. Februar 2027 findet wieder der Tag der offenen Tür im Biomedizinischen Centrum der LMU München statt. Ein vielfältiges Programm mit Laborführungen, interaktiven Informationsständen, Kurzvorträgen und Mitmachangeboten gibt Einblicke in die Forschung und den Alltag im Labor.",
+      "summary_en": "Public open doors event at Biomedizinisches Centrum (BMC) der LMU München (Planegg-Martinsried) on 2027-02-20. Visitors can explore the venue and meet staff or hosts (no registration noted; family/kid-friendly).",
       "start_date": "2027-02-20",
       "end_date": "2027-02-20",
       "start_time": "10:00",
@@ -829,13 +898,16 @@
         "open_doors_classic",
         "behind_the_scenes_tour"
       ],
-      "tags": [],
-      "primary_source_url": "https://www.med.lmu.de/bmc/de/news/aktuelles/veranstaltungsuebersicht/veranstaltung/tag-der-offenen-tuer-2027-08514924.html",
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.med.lmu.de/bmc/de/news/tag-der-offenen-tuer/",
       "source_urls": [
+        "https://www.med.lmu.de/bmc/de/news/tag-der-offenen-tuer/",
         "https://www.med.lmu.de/bmc/de/news/aktuelles/veranstaltungsuebersicht/veranstaltung/tag-der-offenen-tuer-2027-08514924.html"
       ],
-      "confidence_score": 0.93,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "confidence_score": 0.98,
+      "last_checked_at": "2026-12-19T10:35:10+00:00",
       "schedule_type": "dated",
       "source_kind": "one_off",
       "parent_tour_id": null,
@@ -868,7 +940,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_ecfa7b054828",
@@ -902,7 +974,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-tum-archiv-zeitreise-durch-die-geschichte/eine-fuehrung-durch-die-bestaende-460-C-X121852"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -936,7 +1008,7 @@
         "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-fwu-institut-fuer-film-und-bild-in-wissenschaft-und-unterricht-460-C-X123840"
       ],
       "confidence_score": 0.92,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": null,
@@ -969,7 +1041,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_ecfa7b054828",
@@ -1003,7 +1075,7 @@
         "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_f0d02e8ed8df",
@@ -1037,7 +1109,7 @@
         "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_065ea83e482c",
@@ -1072,7 +1144,7 @@
         "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
       ],
       "confidence_score": 0.99,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_505df88b3259",
@@ -1106,7 +1178,7 @@
         "https://www.tag-der-offenen-toepferei.de/"
       ],
       "confidence_score": 0.93,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:33:22+00:00",
       "schedule_type": "dated",
       "source_kind": "one_off",
       "parent_tour_id": null,
@@ -1140,7 +1212,7 @@
         "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
       ],
       "confidence_score": 0.94,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_505df88b3259",
@@ -1174,7 +1246,7 @@
         "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "dated",
       "source_kind": "recurring_instance",
       "parent_tour_id": "tour_f0d02e8ed8df",
@@ -1214,7 +1286,7 @@
         "https://www.2.stammstrecke-muenchen.de/termine.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1248,7 +1320,7 @@
         "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": [
@@ -1289,7 +1361,7 @@
         "https://www.ubahnbau-muenchen.de/besichtigung-publikationen"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         2
@@ -1326,7 +1398,7 @@
         "https://www.munich-airport.de/airport-touren-90392"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1360,7 +1432,7 @@
         "https://www.besucherzentrum.online/"
       ],
       "confidence_score": 0.9,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         0,
@@ -1400,7 +1472,7 @@
         "https://www.giesinger-braeu.de/brauereifuehrungen/"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         0,
@@ -1439,7 +1511,7 @@
         "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": [
@@ -1478,7 +1550,7 @@
         "https://www.fablab-muenchen.de/mitmachen/"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:33:40+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1513,7 +1585,7 @@
         "https://www.bmw-welt.com/de/experience/guided_tours.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         0,
@@ -1555,7 +1627,7 @@
         "https://www.man.eu/de/de/ueber-uns/man-erleben/besucherzentrum/besucherinformationen/besucherinformationen.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         0,
@@ -1593,7 +1665,7 @@
         "https://www.maker-space.de/events/oeffentliche-tour-2"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:33:40+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         5
@@ -1628,7 +1700,7 @@
         "https://www.muenchen.de/en/sights/buildings-and-monuments/nationaltheater"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1662,7 +1734,7 @@
         "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         5
@@ -1706,7 +1778,7 @@
         "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:38+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": [
@@ -1743,7 +1815,7 @@
         "https://www.br.de/unternehmen/inhalt/veranstaltungen/standorte-besucherservice-freimann-v2-100.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1778,7 +1850,7 @@
         "https://sternwarte-muenchen.de/regelmaessige-abendfuehrung/"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:46+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         0,
@@ -1819,7 +1891,7 @@
         "https://www.ipp.mpg.de/besucher"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:46+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [
         0,
@@ -1860,7 +1932,7 @@
         "https://mlz-garching.de/ueber-mlz/besucherfuehrungen.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "last_checked_at": "2026-12-19T10:32:41+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1895,7 +1967,7 @@
         "https://www.swm.de/unternehmen/schule/besichtigungen-veranstaltungen"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:37+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1929,7 +2001,7 @@
         "https://stadt.muenchen.de/infos/abwasserentsorgung-muenchen.html"
       ],
       "confidence_score": 0.95,
-      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "last_checked_at": "2026-12-19T10:32:36+00:00",
       "schedule_type": "recurring",
       "recurrence_weekdays": [],
       "upcoming_dates": []
@@ -1940,355 +2012,355 @@
       "url": "https://www.polizei.bayern.de/wir-ueber-uns/organisation/dienststellen/0900800000000.html",
       "title": "Die Bayerische Polizei - Polizeipräsidium München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.muenchnerblaulicht.de/",
       "title": "Münchner Blaulicht | Polizeiverein für Prävention & Bürgerbegegnungen e.V.",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://stadt.muenchen.de/infos/termine-veranstaltungen-events-feuerwehr-muenchen.html",
       "title": "Termine und Veranstaltungen – Landeshauptstadt München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.ffw-muenchen.de/",
       "title": "Freiwillige Feuerwehr München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.thw-muenchen-mitte.de/",
       "title": "THW Ortsverband München-Mitte",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.thw-muenchen-ost.de/",
       "title": "THW-Ortsverband München-Ost: THW OV München-Ost",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.thw-muenchen.de/",
       "title": "THW Die Münchner Ortsverbände: Startseite",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Was-ist-aus-den-Klimazielen-der-Stadtwerke-Muenchen-geworden--SWM-Nachhaltigkeitsziele-erhalten-127561",
       "title": "Antwort auf Stadtratsanfrage: Was ist aus den Klimazielen der Stadtwerke München geworden? + + + SWM-Nachhaltigkeitsziele erhalten!",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Preis-des-NS-Dokuzentrums-an-keine-erinnerungskultur-verliehen-127553",
       "title": "Meldungen: Preis des NS-Dokuzentrums an keine.erinnerungskultur verliehen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Ausstellung-im-Stadtarchiv-Lieblingsarchivalien-der-Mitarbeitenden-127554",
       "title": "Meldungen: Ausstellung im Stadtarchiv: Lieblingsarchivalien der Mitarbeitenden",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Weihnachtskonzerte-auf-den-Friedhoefen-127555",
       "title": "Meldungen: Weihnachtskonzerte auf den Friedhöfen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Plinganserstrasse-1-127556",
       "title": "Terminhinweis: 20. Dezember, 10.15 Uhr, Alte Sendlinger Kirche, Plinganserstraße 1",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Hans-Preissinger-Strasse-8-127557",
       "title": "Terminhinweis: 20. Dezember, 19.30 Uhr, Isarphilharmonie, Gasteig HP8, Hans-Preißinger-Straße 8",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-18.pdf#page=19",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Schwimmen, Saunieren, Eislaufen rund um Weihnachten und den Jahreswechsel",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-18.pdf#page=20",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: SWM, MVG und M-net: Der Einsatz rund um die Feiertage",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Dauer-der-Bauarbeiten-an-der-Thalkirchner-Bruecke-127560",
       "title": "Antwort auf Stadtratsanfrage: Dauer der Bauarbeiten an der Thalkirchner Brücke",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/244/Neue-Abbiegespuren-und-Ampel-Optimierung-Tram-18-und-Busse-puenktlicher-am-Altstadtring-127552",
       "title": "Meldungen: Neue Abbiegespuren und Ampel-Optimierung: Tram 18 und Busse pünktlicher am Altstadtring",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Was-lernen-wir-aus-den-Hitzeschutzmassnahmen-beim-CSD-und-Munich-MASH-127545",
       "title": "Antwort auf Stadtratsanfrage: Was lernen wir aus den Hitzeschutzmaßnahmen beim CSD und Munich MASH?",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Sanierung-U3-U6-Bahnhoefe-Poccistrasse-Goetheplatz-Bauteilwiederverwendung-127544",
       "title": "Antwort auf Stadtratsanfrage: Sanierung U3/U6-Bahnhöfe Poccistraße & Goetheplatz: Bauteilwiederverwendung",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Feuerwerk-zum-Jahreswechsel-Diese-Regeln-gelten-in-Muenchen-127537",
       "title": "Meldungen: Feuerwerk zum Jahreswechsel: Diese Regeln gelten in München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=35",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Deutsche Unternehmen wollen 2027 mehr in Innovationen investieren",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=32",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: ECMO -Behandlung von Intensivpatient*innen: Über - leben beginnt mit Messen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=30",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Münchner Wohnen erwirbt 286 zusätzliche Wohnungen in Neufreimann",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=27",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: SWM führen neues Fernwärme-Preissystem ein",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Hans-Preissinger-Strasse-8-127539",
       "title": "Terminhinweis: 20. Dezember, 19.30 Uhr, Isarphilharmonie, Gasteig HP8, Hans-Preißinger-Straße 8",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Plinganserstrasse-1-127538",
       "title": "Terminhinweis: 20. Dezember, 10.15 Uhr, Alte Sendlinger Kirche, Plinganserstraße 1",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Parklizenzgebiet-Scharfreiterplatz-geht-in-Betrieb-127536",
       "title": "Meldungen: Parklizenzgebiet Scharfreiterplatz geht in Betrieb",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Stadtrat-beschliesst-Aenderung-der-Parkgebuehrenordnung-127535",
       "title": "Meldungen: Stadtrat beschließt Änderung der Parkgebührenordnung",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Staedtischer-Jahresrueckblick-2026-erschienen-127534",
       "title": "Meldungen: Städtischer Jahresrückblick 2026 erschienen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/243/Muenchen-bleibt-solidarisch-mit-der-Partnerstadt-Kyiv-127533",
       "title": "Meldungen: München bleibt solidarisch mit der Partnerstadt Kyiv",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Radroute-Hauptbahnhof-Laim-Pasing-suedlich-der-Gleisachse-sichern-und-vorantreiben-127529",
       "title": "Antwort auf Stadtratsanfrage: Radroute Hauptbahnhof Laim Pasing südlich der Gleisachse sichern und vorantreiben",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Gehwegparken-in-der-Newtonstrasse-127528",
       "title": "Antwort auf Stadtratsanfrage: Gehwegparken in der Newtonstraße",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Haushalt-2027-Genehmigungsfaehig-dank-Anstrengungen-127519",
       "title": "Meldungen: Haushalt 2027: Genehmigungsfähig dank Anstrengungen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Oberbuergermeister-Dominik-Krause-Rede-zum-Haushalt-2027-127518",
       "title": "Meldungen: Oberbürgermeister Dominik Krause: Rede zum Haushalt 2027",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Muenchen-spart-mit-Open-Source-Software-jaehrlich-Millionen-127520",
       "title": "Meldungen: München spart mit Open-Source-Software jährlich Millionen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Zukunftssicherungsprozess-Kuerzungen-um-eine-Million-Euro-reduziert-127521",
       "title": "Meldungen: Zukunftssicherungsprozess: Kürzungen um eine Million Euro reduziert",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/EU-Finanzen-Bayerische-Grossstaedte-fordern-Mittel-fuer-Kommunen-ein-127522",
       "title": "Meldungen: EU-Finanzen: Bayerische Großstädte fordern Mittel für Kommunen ein",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Strassenbaustellen-verabschieden-sich-in-die-Winterpause-127523",
       "title": "Meldungen: Straßenbaustellen verabschieden sich in die Winterpause",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Zehn-Jahre-Hospiz-und-Palliativnetzwerk-Muenchen-127524",
       "title": "Meldungen: Zehn Jahre Hospiz- und Palliativnetzwerk München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/127525",
       "title": "Terminhinweis: 17. Dezember, 19 Uhr, NS-Dokumentationszentrum München, Max-Mannheimer-Platz 1",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-16.pdf#page=32",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Rüdiger zieht um: Plausch&Tauschschrank ab 21. Dezember 2026 im Ortskern Ramersdorf",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/242/Barrierefreiheit-im-oeffentlichen-Raum-Massnahmen-fuer-die-Verbesserung-der-Bedingungen-fuer-Menschen-mit-Behinderung-127527",
       "title": "Antwort auf Stadtratsanfrage: Barrierefreiheit im öffentlichen Raum – Maßnahmen für die Verbesserung der Bedingungen für Menschen mit Behinderung",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Oeffnungszeiten-der-staedtischen-Dienststellen-an-Weihnachten-127504",
       "title": "Meldungen: Öffnungszeiten der städtischen Dienststellen an Weihnachten",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Geaenderte-Muellabfuhrzeiten-ueber-Weihnachten-und-Neujahr-127505",
       "title": "Meldungen: Geänderte Müllabfuhrzeiten über Weihnachten und Neujahr",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Schoenster-Stand-und-schoenste-Bude-des-Christkindlmarkts-praemiert-127506",
       "title": "Meldungen: Schönster Stand und schönste Bude des Christkindlmarkts prämiert",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Stadtbibliothek-Milbertshofen-oeffnet-wieder-127507",
       "title": "Meldungen: Stadtbibliothek Milbertshofen öffnet wieder",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Stadt-foerdert-Qualitaetsbegleitung-in-Kitas-fuer-das-Jahr-2027-127508",
       "title": "Meldungen: Stadt fördert Qualitätsbegleitung in Kitas für das Jahr 2027",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Filmmuseum-Drei-Abende-mit-Werner-Herzog-127509",
       "title": "Meldungen: Filmmuseum: Drei Abende mit Werner Herzog",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-15.pdf#page=31",
       "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Ist München fit für den Klimawandel?",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Ungererstrasse-191-127511",
       "title": "Bürgerangelegenheit: 22. Dezember, 19.30 Uhr, Schulcampus Ungererstraße 191 (Zugang ist rollstuhlgerecht)",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/Ausbildung-der-Freiwilligen-Feuerwehr-staerken-127512",
       "title": "Antwort auf Stadtratsanfrage: Ausbildung der Freiwilligen Feuerwehr stärken",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/241/CSD-2026-weg-vom-Marienplatz--Sperrung-der-Freischankflaechen-beim-CSD-127513",
       "title": "Antwort auf Stadtratsanfrage: CSD 2026 weg vom Marienplatz? + + + Sperrung der Freischankflächen beim CSD",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/240/Stadtrats-Vollversammlung-im-Livestream-127493",
       "title": "Meldungen: Stadtrats-Vollversammlung im Livestream",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/240/Workshop-zu-israelbezogenem-Antisemitismus-in-der-Literatur-127494",
       "title": "Meldungen: Workshop zu israelbezogenem Antisemitismus in der Literatur",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/240/Filmmuseum-zeigt-The-Apartment-127495",
       "title": "Meldungen: Filmmuseum zeigt „The Apartment“",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/240/Ausstellung-der-Wettbewerbsarbeiten-Holz-Stein-Gold-127496",
       "title": "Meldungen: Ausstellung der Wettbewerbsarbeiten Holz-Stein-Gold",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://ru.muenchen.de/2026/240/Marienplatz-127497",
       "title": "Terminhinweis: 15. Dezember, 11 Uhr, Christbaum auf dem Marienplatz",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.tum.de/en/news-and-events/events/open-day-garching",
       "title": "Open House Research Campus Garching - TUM",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://event.dlr.de/",
       "title": "DLR Events |",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.muenchner.de/museumsnacht/de",
@@ -2297,46 +2369,52 @@
       "detail": "No explicit full event date (day + month + year) found"
     },
     {
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVJ6WU1UWHdvcWN0OWg5YVNab05uTlF6aFhBS1BJcUJlcVB1dG9HUWVNM1h4ZkpDMzhNOVRyQW5EaE5YVm1BVUlUSllaTjBQMkVoZ0EySTJIV2hudHhBM0R6WHRjVkZBV0JZckN5TkFiUXJlNTJRNk5NREVicGRCMTNPYlpoTTBBeEdZNnNHa3huaklWWC1heUJTWlU3NHdHWnhLMEkwdmRnX1NGT1piSThrLUhoTW9RVWpLV3JKdnU?oc=5",
+      "title": "Montessori-Kinderhaus Meitingen öffnet am 23. Januar seine Türen - myheimat.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qQjFHZ0tfSjNvQ2hFRnlvZVpUQUFpdVRrWTRTaVRkbGVBQ1l5bW4zalh2R3p0RlBlQ0swLUNJdzRSVzlIc3d0Ujd0ekRmOV9EdXd5cUNpXzctWUtWRm9kOVJRdzhBN1Y0NFNmcGtQeW11UDlTQmJn?oc=5",
       "title": "KW 27: Super Wochenendtipps – mit Kindern in München - München mit Kind",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX1BRa21oX0t5aWIzbDF0MWlrQURMVWZlQzVsdzZ4Z29OMDl6WWlEZ0Nwa24zaUdsYU8wNEN3NnRLTEVNaWowVVZ3VXNYMlNZNndYakRJZkdUR3c0T0RQLWRYT1M5bDE2Z2xwWXhCVk9CU1UxUVF3WGVIYWpRZUpGbHdSLVZMTldSZ2xPbkxSb2ZQOEZZRHhzVU5VZDVzWjd4MmU4OE9OUXBxWHVGTGRXcXhrN2lfbFZxUU85a2gwWUlUcWVILWFobjFIcmJoZ1N5YzNLLUZ4T3pLS2xGMEI4?oc=5",
       "title": "Germering: Große Bühne fürs Stadthallen-Comeback - SZ.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXJDRzZ0NlNWS2Q0LURRNEVidlNxTWdnNWNTRDdoWWZZLXZFOE82bWxoQXI3NnVTRnB4LXlBVmVOLWdUZlJMZGVVZU1PRnFrVnZBazdZS0RiVmxoalc0WVZQZ2VQRWxpZW81LUF2X1kwQXdDZ0dDa0pmTEg3YU9HVFVLVXVtLWQyQkRKUDA1cHNvbHc?oc=5",
       "title": "Zehn Jahre Elphi - Elbphilharmonie feiert Jubiläum mit Weltstars - LEADERSNET.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVVOV0s3TFduS21GdWlwNzF6NWFWd2FERzd5RVFJSE5WakpLdnlyUDdOaHphREF3YXg4ZWpzWXF0NG9QRHZ5dGZDOU5zcmlCalF2WGZEQjd3VlNTR2s3RmtuejFER2ZvU0ZSZWIyRXBLZFUtV0tTeVpuYkdNSnhYWGNxbjVBRVF1WWFuanhMUmNRVG15YUJJa0lvWWhJdklrUE16aXhEYndKNU5qQmc?oc=5",
       "title": "München feiert 150 Jahre Tram: Das Programm am 17. und 18. Oktober - Nachrichten München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnBQNW9NTWk4UWp4NWk2Q2pRTEdQbzBGZmNiR0xWT0JVSG9HbnVkOS1pMHB1aVNfLU5YVFA4M0F0LUZCTGMtUjVlZFVuMWZRSHNNUnhlU3liSmYwSjU2Ym55U2xEZ2RBUktNUU1iNld1RmZFaGRpdTF4TDAxVjUtWk4ybGptRlJaT0ZoQTBxbXpJUQ?oc=5",
       "title": "Raum für Innovation & Zusammenarbeit - Handwerk + Bau",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sanhqeExJY3AtUUsxX0dwY0NGaV93TV91VzZUQVV1NVhkRktudlJ0SVlZNi1oVThDUjdCWnNQWk8tVzc3czFtTUhyM2ZzOFNhdUdvLW9UbFRKbHZEc2NkZnVZOUZKNlV5UFE?oc=5",
       "title": "Veranstaltungen - Helmholtz-Zentrum für Infektionsforschung (HZI)",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEQxSHJleWgzMWNMRjNldGxablM0NzdTazV1bGlVSGJpenVJbVhlVFp2NlFwemNRUHZsaWdLZlVCVXZUUnpLMEJtOEVDcUN6cDlac3FzWHJxc2Q1aGtPS3RLemNvSEdtNGJpQUhUTC00WXRqdUdsRTdZS3FNN2h3bg?oc=5",
       "title": "Duales Studium - Bayerisches Staatsministerium für Ernährung, Landwirtschaft und Forsten",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbDU4cjM1RTRjR2IzV3FWYmNqelpzZmpIbXRsb3kzMS1OTXRTZHRncUVDSlNvRU9Id3FpTTRDdmVCdjdxcmlBY1dTSzhNd1hvVkk0OWM1czhzNm1MSTNlVDJSR3k0UWhsemNSaXROMTlabkxlamt0d3V3bnJ4blZnODNJMlBDV0R0WDZwdUFlN2ZndGotQUh1SHRtUE5RMXlvclhxT1RvNXFZR1hPWEJSMG1SZGw4cXZENXpNLXcwWXltRnBlT0puc185MjE3ckp3bnVYODV6TzIyWmFILU1jUE5kWkxkbVZvNWhiUzF0TDZJZU9nQ3g4Nm1TdmlfeE5ONGRGaERZbDVDOG4tcVVZ?oc=5",
@@ -2348,13 +2426,7 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzdmQzNkdk0ya1B1dEFQUkVvVDJ2bTlmbHVaQi1vMEZrUUlsc0RzdndTWE5naU8ybFFtNFZHNFRlc3hxS3RqYUMtbzMwWFFCRGoyTXI2UGhpRlNYZGQzTktqMVdwX1JoOW5YY0tKSjZsbTJXYlAwVG95Ny1yZ2hKRXJFWm1qZWNNbjZZNHdQNG54Rk5MZzlhYg?oc=5",
       "title": "Die Höhepunkte der ESA für das Jahr 2026 - ESA",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZS2ZlSmJJOFZaWU1ES3JEMUpoRGFRNVJJSFhJTnJ0ajNoNk4wRW9SdkxteG5vekdMVEpvem42cGRpQ1Mya3lTd1ltQmppMnVwNmdVaXoxTmJlSmtVUVN1bGx2WWpsN2kzSnNmQ3BFT0VwMUxm?oc=5",
-      "title": "Wastl-Fanderl-Schule informiert - Samerberger Nachrichten",
-      "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzZtd1pzU3Bnamk3eEtsVmdLNG9qZWZfSk90bTNkRE4zckZ5RDNZVGlfMUJiRXBDQzdXa3hjeXl4RlV3VU9leVNXSnh2ZjhfSE5YdlROVjZnRWtieU9MelBjWm1ZNXdlaTlRb3JGUGhtWGtvbS1ycm1DNkhFdi1yLXlLNms2dDBxQ3l1ZzJLUTJsSHNfZWVVY1dvbUtQZDRUeGs0d0FrUHlRVUlkelNNdTd6bVpLdnJpajZ2WUx0NERuQmpMR28wNDJEVVdPQ003SUNnQ1Bn?oc=5",
@@ -2372,61 +2444,61 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlNEbU5hd0tjWVlHbHFvTHhfUlQ3cURZNUpCMDBTOW1RZXJOV1JidEVVRUZROGpxLVQwQ3VyTWpzM2h5c2NSdkZuVmtpa3NxMnVvVF9UZko0ZThFdURlUE0wUkhJUzY3VUdhcnhXeWxtek9LbkJMeHB6dGpDSTc0NFhmcmlGbUd4?oc=5",
       "title": "Bayern stellt klar: Keine neue Bratwurststeuer ab 2027 - Presse Augsburg",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVVUUHVTSDNEa1NQeXVNMmVxNnRWVmVkS2dQaU9KOTgzNlh1cGF5OFFrbGxmdFE2Y290N1RkUEJxN1dnV3lPU2xfSmxCZ1FqVUp6S3BfWHZoSXIweXdaYkVsNldXUkQ4RVB1N242cWludmJFbnVHNzFXcXRGY1NZVnNydVBVU0VXUHdNVXVsYVFYTDFRSlhPOGpYR2tQQjNEbXhHbDhEOE82N1VxeGFzQVFIX21JNlUzRUQ4dHFPM3piNnNrNGR2VjV1RDA2SW1kTGRnZ1hvTDNya1U?oc=5",
       "title": "Mobile Sirene und neues Gerätehaus: Spannendes Jahr für Feuerwehr Fischbachau - Merkur",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUWhnWHFxVEZQdUx2SkVaWXZOMnV1SlVfVW1QRTdTdzdfWkp6aGhZWG9KYW1ZTUZCSmlReFJ3a2JDZ3g5WGQxRU9GR1JtYll0V2RQLTZKYURRX2NnWGJ4clZjRFhzcjVKSkhzNG9IVG5ZbmJXc204el9VcGE4aGZEcGExdWVPbjBCRFd4LWJ2cS1MSnpoU1c0SGxBZjFrbm5UZzZSZkozcTZYQWpaTmFVUXgyX0RZU3djdUxDeFc3UVdqdlNBUUhaMGFUUnJuSmt6QmZfWkk1TkNYMUltVzR4REM5WDJZTHVm?oc=5",
       "title": "Weltgrößte Feuerwehrparade in München - Staatszeitung",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0txSldsREEtOTZvSXQtZlgwd0p4MzBmLUJlZXBCX0ZIbE0xeF82UlhfdFF2VzB0VlRvVkFLXzFKem1xX1lnYUdhU01YX2stWFpLeGNHLXVNN2JsNk5oMHhUWXVCbW45M3NSZWRJQTJlWU83RGt3TVZOdDBjVlV0QmQyVFVldnVjQ05jbE5FY0VYSDhBSHpZMkUxWFVNRXhQeWNRU2pDN1dGZFYwSUxIdVQ2c0lZZW5pdjhVM2ljNUJtR082UEFRT19B?oc=5",
       "title": "Klinikum Bayreuth: Stadt und Landkreis gehen gemeinsam nach München - Bayreuther Tagblatt",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWmtvUXZyUnJvV0lOZkhHVmZPcVo4Y1NZZ3E4b2VMczZwWVU5SEV2bjJuZ2haZC1Bc3ZzZEJ3aGJNdzBWS0NVWTlKcnFCZktfdjNFbzlURmVUckI3b3lMSFltRkdqa1hsNkQwbXpDYWpzV0ZhbWRhWUQ0LXBsT0k3dzVZVXkwWThkUTAwX0wwYXk5alIxMjkzQWlESTdaMFpxdy1GRlpNeDVvS3l2OF9SRkMxM0tHWHpaNkFDNVBMamdJZF9VZ2lDY1hzRmNVZDYzR3poN0Q0cVZjTDcxT3JZZTVUclZFcllKcUo4QnVMMkxPeUozS3RXMTVsb3QxYzJsVUdBZ05sZFhpN0dvc29ZYnJEbnM?oc=5",
       "title": "Klimaschutz trifft Landwirtschaft:Hightech-Gewächshaus auf dem Schneeberghof in Gerbach startet mit 100 Prozent Wind- und Solarenergie - Solarbranche",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzBVUVg1bUtPa0ZFVXBHZ2k5YzZDU3ZUcW1IT3FIMzRpM0ljajMzQjQ5VFJzMEhYYUROMHlneWRMSXBURU5KZ2ZwWjFyeEtfSU0zcnUtckpMQ2EyVlhjWTE0ZW5GNXkzNDJ3Rld2NUtKRW5icDE4WVdUcGVPMy1fY1c0SVJ1dTYyRzFKMWhhektYWVJ2cjdUZ213?oc=5",
       "title": "17.09.2025 - Deutsches Patent- und Markenamt - Deutsches Patent- und Markenamt",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUJ1aG8xSEs2OEN0SHVBcFlia1NLclp4dUI0T0V3YVlvRk5GYUh2M3ZkWXBEUlBnNzBDUTNOTVp4eG5wSmw2WGJ3T0Z6eDNfQk01TzFiMkN2aFRmNkhTLVpmQ0QtbzZEbWQwMm44X0NNeEVCTnhySVNqX1dNX0tMTHJIOUt4QmMwZ1RpYVZ4YWxTRlZjT3N3ZXF0TTIzSFNyblZkSnQzWUU2d2ViWXZRcm4xZ0huSkx1b2ZjY0pMV1lYVm1KeDhjaERrOWJxc1VodGo3a1ZB?oc=5",
       "title": "Starnberg: Professionelle Verstärkung für die Feuerwehr - SZ.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUE5ZVXlfN2pRODZHcnF6QUxveERJbWlpYmJQcXoybFhqa1BON1RmVUhCSUs2QXpkS1BnS0xvLUZSaE9LQzZuSDZaR05kbGxXVnlCZzVENGF0Sk8yaFpkbDJJQkxwcnNEd2VRQ3RsbkFJMlJxOTZHRi1VMGxyX2E3SzdveVFGTUh4M09hbEZUUGpYZw?oc=5",
       "title": "Führungen im Krematorium München am Ostfriedhof - muenchen.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORU1wZGQ5MmhUTGhQMTlScXd0cVdKelVabjhqUk5UNzBrRk8yN3FELVVmYjZXZTFsdlRwQzNwTzMxS256OTlyTTVzYXBISDR1YmJkdnJfLTU5Um1ZN1ZKcUdoM3g3YjNfWjhqWnJ6cnpXX3l2NXB3anVZSktoR21zS1JTTThpZ215cUtwWTh5cXllQlFHcTdjbHdoV0h0bm0wMk1zNjZJTnNINnI3ZHpsYQ?oc=5",
       "title": "TUM und LMU: Zwei Spitzenmediziner übernehmen Führung der Münchner Unikliniken - SZ.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUl4ZmR6Y0M4VjdtNjk5UFBKUzZBbWpNelcxalJJR1VtXzI0NTItYVVGUmVrZm9BYktiRmJZbGdCeTZha0FXV1d4Ml90d1dMOWhhSDRQblMxREh2bUJid3NxLTE2azR4SzR3Q0ptWUJNOXZpX1VQMUxJMGZkeXNIekJPb3ZTcHlPZXpEYUdnNU5qNVpBeGJkRzBDbEU0a0NhSERkMURXTnJlSGl2YTgzTWFGSF8wX3FEQWNTNk9vdw?oc=5",
       "title": "Konzerte, Kabarett-Rückblicke und mehr: Welche Veranstaltungen sich in München lohnen - TZ",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wNnFNUnFhRS0tMW03SDJHM2VxckpZR2JmeHFaNGhKUXdVc0hzc0hlaXNxV0FtNFNPRHdXM2NOZG81aTFDVjVHSjZNOWg3eXVLUkl2YVJfb1A0bzBjQmlYRzFjaHh6M1lseXVneHhwYXZ3bWhMc2FF?oc=5",
@@ -2438,31 +2510,31 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmllVlE0ZF9HVGs2WnBUSFNTdjllMVg3eFdGVFY0VHBrRVo0ejlCRjdmdlktcDY2UENlSjE0ZTB3a2FkWXdUVXFTSGQ3VXRkQlNEQWZ3VFg5RTJpM0cwdXdFalBWU08yc3VwckxhVFV5MFJFc0pkZ1RuRGtfRXRpYkVPSmhmODhkSnFUelVVWjY0d2tEb2J3ZHJVcS12aEpZdWNBcm5hNlpnRkk?oc=5",
       "title": "Schwerer Unfall im Forschungszentrum bei München - Abendzeitung München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SSUl2bVNvakJIb0MyNDJmUFd3U2ZqTzFCYW12bTNobnhoTmJ6dzRoNTdETUU1R2VtajBhUlVYVDh1NGpmQ0xSeXpIckNmbGFrWFVmRUVoUGFyZlBzRVhncEJB?oc=5",
       "title": "Biermuseum München: Eintritt, Führungen & Anfahrt - IN München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVi1wOUxKRnJaNl9STzB0emtpbWtERTBoMWZyMGIyWElLdlY3RGoxa1hFaGNSLXhUejNOcFJ0emg4MW5RWTZnV3k5ckVWNXVuaVdNNEQ0WHdtNHUzazhGVTdyTzVtZERjUTV5UEZjRFhBLVVkem1DTkZqVXJpa0poczRxM3doVk0?oc=5",
       "title": "Im Planetarium: Tonelabs - Fragmented Frequencies am 04.12.2026 in Garching bei München - Rausgegangen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdnA2dGZLWjVZdURKMjh6UlQ3UGxSbzR2ckRBc1VWM3JYZmpPeFRsdmUwZUdlZHc4Y19OQXAyNHltRHg1c05fOFVPcVRtYi1GQ2h0aHZFSkdSRUxHQlpUaGxYMGNaVnd5Rkttb0lPNjhMZHVjQV8zbF82UC1GcXlMSkFyZlNhLWVqUFBxMGltN21vYlpma2h0eFJFOG8tYjl5aEduckxLRmtnbmhUVmdVQzl2RWdpRTdOR29jNkxkUE0ySlItNENfZ0FEQTFkWWYxSkZ0elpTZjRnb3hmWDQyY3lTTE8?oc=5",
       "title": "Füh­run­gen durch Kirr­wei­ler: Mehr Ge­schich­ten als in Mün­chen oder Dres­den? - Die Rheinpfalz",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUNhczRhVHZJd3lVS2dYVjNJMF9zcW94cU5EeURuV01vMWFVdDZhakI4a0hHSjNJNlk4SDRibG9Md1o5eUVad1htRkM0bVZEWXkyejZFczR3OE1EVWhOWkthMFFRaUlqYnJYWUw4R0hZU3JLN1E2SmpTUFpOQU95Y1U1X2pPQlpQWUo3SWlxUmo?oc=5",
       "title": "München Tourismus: Führungen durch die Residenz - muenchen.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUlhhY25BdDVxR2NoX1RNb3J5OUl2eUR0MUtCRXlIem96R0NXdEU5VUFUdTNSdnZaYTJDMW1RUVhtUHFoVVRxUUZfdlJXZlE5V2swYy11ZGxySDJ3MEs5ZV9hR045amVEMmZWZjM0S2NCWHlEWFNHbmFCbXlGT3V3ZDBzN0R2VHU2X0xRSW55Y2RvSENIU3ZVZ1dTLWpPU1hIbTdWUGJVZlp6VTN2eGR3S0ZuMUU?oc=5",
@@ -2474,25 +2546,25 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNblBxRFRUM01DamxKeFNta1FRTF9zejhuTXo0dngybTNUb1F0SFV4cnNmU255SEg4alExcjhPV0FCN0NCNHY0Rl9uakxxell3azBsUWVaaWFNa19PTXJYNmpxRm9yempkRFNxMGltY2REaVVGUU9rb3BDWjIyNk9aME9zakN1Wng4UHU1YW9fNHozNDBMTXZoLTJJRTVVbXVldGc?oc=5",
       "title": "KinderUni München an der TUM - TUM",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PMzdiMko2ajZpQ1U2QWxVUldhMUdYcUZrMDQ5UnZ1NlhlUjZrZXk0ZXU4azB2dU1hbnlvVkpndlV0Wkk0WmsxRzBVZXNRVVhSMDFTZTE4Q3pSdlhVYzB0Xw?oc=5",
       "title": "100 Jahre Quantenphysik - Max-Planck-Gesellschaft",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPenp3THoxQTRSa2tyMDNYRExFTXU3eDFKbFFMWHB1al9SeDVHaWlDR3ZORHBreTVtZUxLX2RKN0gwUzhQV1RQYmdFQW9qdnFPVWd6a3VWTUZlMWdiR3RYYXFtYWkwNnhabHd4X0p1Sk1JajJveF9uazN5MVJnOW02T1dVZ1FYcXdVTEVtSjBRQ3FQVjhHenNETWpoZmJ2UVFneXlQYy1nQjQ2dHFoYzdIMWNDNmt5TGFyN0tiYjJRQ0wxRW1sS3ljZUR0UWQwT2xxYUZUZjNCTTFXVlNpcjE2VDJTakxDaS1JOXR1aUl1Y1J5N05CVFplUFBDUldBb2lf?oc=5",
       "title": "Nobelpreisträger in Garching: Realisieren, dass das Realität ist - Staatszeitung",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjd5RHhHY0E4QzJ5bVV5cThvQUdTR1M3N1BuSXRVb1JYRnBpMzlwMVZfNlVEWWVFa2ZtU1k4SXVPNkZwRVVISWh5UXgxOHZIVllUdlZEbXFJRTE3R2tCV1BlTFRxaW9LbFhvWERTb2Q1STJuUHF0YVZrektCX2pIc2M2T3VaMnNZN3NDR2xPbw?oc=5",
       "title": "Wissenschaft hautnah erleben - Brauwelt",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlBMY3VTTEZaZklwQnY4M2lKWjJrcmxoMmpnTWVyLWhqTS10LTlJRzlLM3dfanBSLUwtTE1nUUgyT3pfWVFVVVEwN1JmY1l6d3E1WUN3X2ZDcU05TTVXZG9ORzBhOGQ2ZG1FbF9QLWhibnl0WVUwOWNYdTgtVGc3bGRTM21ITktvcXJPNGY0Y2tEekxLQTROM3MwR2psbGRtdjRIMnBRZE85ZmI3a0F0SGU5SEZsVXpYWGlUWG9BTFBsQU84WFl3?oc=5",
@@ -2504,13 +2576,13 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQam5EMk5EYnF4YUEzQmdoODQ0LU5zZko1clBSLUVXakFBOXRFTlpsa0tXZllpdEg4X09rRExuLWdxalJFLUpZYVZNTGNRM202NndwN2NjSFVnbF9EWmdock14SXl6cWdreG55TTQ0Vm1ucGtHdDVaX1h4el9FQ091MmhFcUVfbXVIQkZtQ2xUNDBVTzdiWThHQ3E3XzRfd3RQU19DVWhDM0xFdw?oc=5",
       "title": "Exkursion in die Forschungs-Neutronenquelle - TUM",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRU5FVjNMWWY3NU9EVHBRMFFCMThwWUZ5VVpRQmNYb01pYVYyZTdKd0JBSVdwYUdVQURSS1RVXzRnOFdCVkJ2eGdaYU1qQzdnQzUwSkhMSUhfcVBCNDh2UnlHWFB3aU5HeG8wM0doeFBhRkYwWTB0RDhKdG9OVjN1TzhNUFVBNTJ4UmpVTkJvX0ZmaWtuaFFGVFpFY1ZkTTJWcXZQa0RnVlJvQQ?oc=5",
       "title": "Ausflüge zu Wissenschaftszielen rund um München - Abendzeitung München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTzY1cXBhUVFfTEhvX0lEeXEteEZLUkNMNkJaZlk2T0FBbFdyMlpQRjVDMjFaZ2lYX0xtaGpoNTczNE5tNDhTTnpXRktlajVSZmc1ci1LOGJvY1A1VE9pR3BjQlYxOFZ6Qko4dnJVbUNqSU5RcWFvUldmeE1qQzB1Yk5TbEtVNnlOT04yazdjazlVeUlrMlZ1ZUhVeG1vd3pxM1UxSWtxQVBGelNLdGR1S1REUnlYa0RlWmVQVDdHcGpxelBLZmlJ?oc=5",
@@ -2522,199 +2594,199 @@
       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPalhsMWduTDQtYWViMkZFTV9mZjR5Q0stYk9tNjNWTy1HczQzcGFTSUt0dUNWeGpTbFVpOUFLb1ZxV1gwSWJjQVdGaFBLVnNqTjFwczBhRnZTN2o1aWZUSDFTdHdIaXhFdk5qaHM5RXF0YmVPNEJzcHZ3N3UyRHhmb2o2dlBWOEdMUXdWd0dHN3lER0NXSFZFNFZJVE8yT0ExbHY0RVlNaWR4U3VYN0R5dW0tYlJZNlN2STRkZXZDa2dBU2VOOXk3Z2lGaVBBb2tJSjlSd1RpLXQ4Z2VrQnZlbmdyLUI5RGkzankyYkQ5UjRiVEFyR0YwcEwzMjYxbllHNmlYcGRrX2l0c1U?oc=5",
       "title": "Eine halbe Milliarde Euro für das LRZ: Höchstleistungsrechenzentrum wird fit für die Zukunft gemacht - Wochenanzeiger",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcUUwZ2hGaW0tWlVFQmVkUHFjTzNZcm5IbzdsNU8tLTZoTHNnQUxEMWtDT1ZwdjRMeEZJRXhZeXBZVlNTREZqb2p1elVWUzNVX095ZDVWMERzV3JZaVd4ZUFDQU52X0d2SDdNdUFNWFc4bkN5S0xoTVNCU3IxM0VYWWI5cENuc1Bab0FjWUptaDB6NndsQ1hhMGx0Qmx4d3VJaGpLLVpmbDhYVndOV0cwUHhfZF9SaVl6QUQ0WHlBQXpYQVlwM1JoOUhWRGZrZERROUNZMk9KdkNxUnB2cUZTWDRQUTNCUQ?oc=5",
       "title": "U-Bahn und Tram 2027: Diese Baustellen und Sperrungen kommen auf München zu - Abendzeitung München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdUtuWTBmcWFFRVd6RDFHTGZwZzBlU3FTUjdWbkFEREdzSXRvT2NvdldURmVwa1p6Nm5SNkJWdE1KNlpsbG96QzNsN25rWTVfV1phbzBrWFVIek9rTDZWR0N2WmptVGVHcWl5UTlkVU9xS0RoNTlsMjkyNmlKSXE4dFFFS0liWWxKVVpQc0FlaE1mSmxlYzhXMGctOVNSUG5teU9ELXZQSXdScGdpR29hQ0hDbGl1SEFpX29SbFlPOExKYVc0?oc=5",
       "title": "Windkraft Onshore: Windpark Holzheim geht mehrheitlich an die Stadtwerke München - Energie & Management",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhRb0xSa3FHU21HNjh3dGRCTTBBcmJEZ0tCVzhjdkxVYzZIZS0tMVUzUEVaZHhHdWN6NEJPamNaaGlYYk50WGtqeUt6WnZzS2x6MUJfcFRhTllMYmtYc2NmSGZoRHBUcEJQandVWjlKSEdsMzcwU3VrWlhyWkZrZktuRmdFZkJtdUE5X2JIbmtxZ3RqZjQ0RHhMOXA?oc=5",
       "title": "Ein Bahn-Profi für Münchens Verkehrswende - ZFK – Zeitung für kommunale Wirtschaft",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNllIaXZuVTJaLV9nUmpRaDNNOC1wc2lQRXBCRVB5SVF5eGNvSlNKLUVBai1HTVk0dVhiSUlEZ0cwaDE5dVFNSlJBeElURXNDbWZzSG5VVk5fUFlBdTVZdFNoa2lvMURkckl5eVhMZWNGOXhCOGczVU9vLVVBUXJaNGR2SWt2YUdCNWdJTVZGckJxNlZCWHM4bFJGYjQxZ1hSUkRHcWlUNzB6dktwendfUVBuSzFFbm9EVFEwM0VnV0FrUQ?oc=5",
       "title": "Baustellenjahr 2027: Kritik am Schienenersatzverkehr bei U-Bahn und Tram - Abendzeitung München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VbDJtbWpTOEhBbVhYNXN4TWtNak5FTUNGcVVaeE9MVFZhZWRsTWJVV3ZlMTZ2ak9IUEt4eWk1UFVNa2ZwbTEtVmdCbUllZHRUSUhuOGJjRVo?oc=5",
       "title": "PLÜCOM TRAINING startet Führungsprogramm 2027: neues Grundlagentraining und offene ... - Presseportal",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjRuSklsczlhLUpQQ1BTUGJQQW1xRENCSjZKUW5HbkNuVlVXdzFUZUg2bWtJdjFTbkktQk00Ti02NVhiQjM1QWl0eG0waktJb3YwemJkSi16VXZZUEJnZ0pTR01EY3FJTFcxeW9UUjFmQnViSEJYM1hBM1Y4WEhTVXN3MzZSUmZJbDBnME9LX0pXX3lrRkpWbUdoSTVPMGZsbURfd0RDVGg4SkxPNlNpMzEyUk1odw?oc=5",
       "title": "Schaut euch die Ausstellung „Stonehenge“ an - muenchen.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUxOaUZfaE9BNEo0Vm95QU1mRHlFV3VfQ0gyNzlRYnpyRmFUWEVxNEU1RnB0TkZTb0MwMGtnRTVuWkJoRmV3RmdUY25ENWZoRDJzM2hZR1hCMlBBNGRfZ2hKam1wTjBzcER5TU81NGZRYmFjeWFTbVFCQmhpRjlJMXh6MnJmSHMwcEJGRHdfOXpjUndVYTRaN2dkX0ljRy1MY3N6N1BOWVhyYl9Tb1BXSkZXamZZMEJ3bHR3enp3?oc=5",
       "title": "Personalie: Bahnmanager wechselt zu den Stadtwerken München - Energie & Management",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sR0pHaUFFczhUYWQtWWhldktmTFNNT3g4cUl0X1R2U1VSN2wtRjBhOWZrbzN3VXE3VFdnM2o5UF9mNkVlOVkybThQNV85R2NlT245Qk9ldGE3OUs5dTEwV0RKQQ?oc=5",
       "title": "Start der zweiten Staffel - ZFK – Zeitung für kommunale Wirtschaft",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbzZlRFYtVnVHa29mVjlTaXNieVUydXp6NFItc3A0ejRuOEYxeHBrNkdlTElmQmpwdHdrQ2hwYjVkekhXcU9ITlRXMG9fZTZnZGxHNnZoUHJ0dXlFN2EzSkFBMFUzazZVRmgwS05iVXFCd1BuWEZFMndEaXdGMmxPRUN4Q25DMVpSZUtTckgtVjJ5UGpIQmhib1NRWFFSN01pcFprekN1RE5LRzdvSmpUanpZOVU2c29CWmtJRGxUMA?oc=5",
       "title": "Das gibt es nur heute: Geheime Orte in München öffnen ihre Tore - Abendzeitung München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3doa0RtRlVDMWQ5VWRXN05aMEZkWEh5MVRnVElMRzBQNERPY1VnUEtJN2wyV1lmSU5LVUVuMTFKZURGSFNvVXZOcllaUGRMODB3d3ZkblNoY2pXSGd2bU1lT2E0dFR5Y2xHY3ZpWHF3TlJqT1U5OHpQZDlsQkJpNQ?oc=5",
       "title": "Das zweite Oktoberwochenende 2023 wird toll // HIMBEER - München mit Kind",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTZHVQOHpuTUh4WUsyckVOY28xYjZ5RUxrUDJ0STJsWEdrUUp6Y202Q1B6UVdUR1lIeDQ0WHZ5R2FIUDVLTlR0dC1laFNSUnBKblFpb3I3RzFLRXMtLTZpc21YYnJaRXBzYks3cHkzOGw?oc=5",
       "title": "Mit deinem Team zur Handball-WM 2027 - Bayerischer Handball-Verband (BHV)",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmZ3ZjdJTDlKbUo0bVF4YWFiT0pxSGFPZzFZSVJtRzRGcXZGbFBUTzFjLXVOUVh2Qk5xeFVFM3FjaExWUHdSZEo5NVFEcUZ0MjZySGJPam40S0RCU3k3M2Z0Y0pvUFAzeWliaXc2ZlZvVU9zMmI4aW9aUE9Zd2R5LVhHakNPR0k3aTJfdnh6cmRNa1Ixb3FZ?oc=5",
       "title": "Entdeckt historische Bauwerke in München neu - muenchen.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rQVhRTFYxUXFMaFdZNFlFSVhBZ0hWcktKU2xZVG84bmU0ZTJtaWpaZzk5X05lMHNjV0tuU2g1UDdidXQzU294X3VZXzVkNW91T1F1R216S2Y?oc=5",
       "title": "Dreamscape am 16.02.2027 in München - Rausgegangen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTlphZ3ctbmNnQjM3b1JFN2RoZkpSMkd1cVBHeWlBcUZrRGVfbVdTdEJBQjZ1T1JucFJSMnNxWHNHM0JxNlA1NlU5YTdwSHhsVEpJSkFoM2pRSWljdEkteEV6OUVDelJYV3paRUVrWDFGZ1M4eGd4VU14VFA1WGo5TEkwMnZrWEVBcGpFQ29HQUNtdFBCdlQ2ZVIyRFB5aFprMWc3QlZ2OXRNNDFRT3NkdktyR3ctdi1tZmtZdE1ZOE5JU2JtQzZsLUlIbHJsWXJjRlBEeQ?oc=5",
       "title": "Markenbotschafter stärken den Branchendialog für die Bau 2027 - Deutsches Handwerksblatt",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiU2NsLU1jcWRUcnFtbWYyWUR3WDNlY1JTaUNXWXVnR3FaVWVrcnoweFEyWlVmZExzbEM3cDBOWU9HZ2luek1DYVFoRlhGczZXd2UtVGhyV3pPekY3QTVheUdFb2dsWnA1SWdhM2VsTF9uYUU?oc=5",
       "title": "Neuer Teaser weist auf Oasis-Rückkehr nach München hin - VISIONS.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZjY2MzhndUtnWkhWQndXemtlakVEaWplUnpQNmVieGRmUVVyTDJ2V3ZjOHZPcjhLV3lGY2E0YVJ6OWw4VXd3VFY3cnBSN2tQQVVsV1NNVXFFZVd2MlVFU3JPOGgzbTBSNmxtTA?oc=5",
       "title": "Handball-Familienfest zur WM 2027 - Bayerischer Handball-Verband (BHV)",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPWTZCc1pmOHhINGEzQklpU2ZIWGNkVG5xbWJPdmp3SUg4TktEcVNkU3RXa1djd01TdzNrVUhWWGRxQ3ZEWk1SbWxGQURxMTEwVzV1N3JoakRDLURMRWk0WDkxSU1SYVI4LTNicjVGUXlUbFBYYXVwR183WXN4c2tJU0dzY0FCU2ZQc3J3MXlSU0F6RldJY2x2MFZwOTM1aXdFZ253QUtWdkR2ZnB4cEZHNXBlSlloWnA1bnVOLXo1SDJrSkFlbzduZi16NnQwNGhRZGNkUjB2Zk1Yb1hvakstWE1hLTQ3NXNjcy1icDd5TVI0TW1fT2tyY09CRUc?oc=5",
+      "title": "Neue Direktverbindung am Flughafen München kommt – zweimal die Woche auf beliebte Urlaubsinsel - Merkur.de",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04YnJCRXN4aUhTVVYzUGdORUtuZzlUVGU5WmN4SjdIVmlJU0I1N3IyRDVMc01uV3VaX21lbm83YU8yQ0s2ZWMtNFJEbTNHWjhaU2kzblhGbFQwWDY2M1c2UGU0SzIwS1FLVzNDOXU2R3lveTI0WElV?oc=5",
       "title": "Besichtigung Schloss Nymphenburg am 19.01.2027 in München - Rausgegangen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVDRqYkV4YUdJSzloYlUxd3paMTlrajFnX3M2Nk9ZZ0VjZ1JCbnFIcDM5NnFTUEdCRl8xWmdPMmpVTVZadDl5UWtfM05zMWtrQWpHaTFUSF83Ym00YnRFSW50eEpsTHJaamMzQk9vaFBadENNVnJIc0RKSHFhTlZvVFFXTXJUR2plMDRUR2xYelE4eXdZaU1RQjBGYVJCelBHQ3V4UFZkLUtVSk9ySUdtQll5YWZINEl0bG1fTndIYXRNUUlqOTBxUTB6MG9jdnNOZzlKNEZBNUVTLUlpdGJtTEdlUQ?oc=5",
-      "title": "233 Wohnungen in Feldmoching: Erste Bewohner ziehen Ende 2027 ein - Merkur.de",
-      "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMm51Zmgzd1dTbHRrZWRJdklhT2s4VHZMWkRVYXJnbDlWNVFRMkZOSDZhc0oteXg4X19LZ3R6WFlPd01FdWhxem5nS1RXN3Y4b0F3N25kS3RDcG9Jci1xQlRZdHJUZk9JbXdWT1Z5a2ZScWNoY2VlUEg2NU95S1Y2Ym0tUS1wQXVOTUE?oc=5",
       "title": "Ausschreibung zu möglichen FDDH-Förderungen im Jahr 202 - Bayerischer Handball-Verband (BHV)",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GOHFfMUxoTjRnLTV6SDhNUHB1ZC1oUzNTZjdvMHZVWFFKUEJreXpJSld0V1M3YTh0aURMeTlDT3oxZ1loR0VGOEdEbnpybEp5N2h5VGF3NnM1N29qQktaNw?oc=5",
-      "title": "Die Mini-WM 2026 startet in die ersten Runden! - Bayerischer Handball-Verband (BHV)",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVDRqYkV4YUdJSzloYlUxd3paMTlrajFnX3M2Nk9ZZ0VjZ1JCbnFIcDM5NnFTUEdCRl8xWmdPMmpVTVZadDl5UWtfM05zMWtrQWpHaTFUSF83Ym00YnRFSW50eEpsTHJaamMzQk9vaFBadENNVnJIc0RKSHFhTlZvVFFXTXJUR2plMDRUR2xYelE4eXdZaU1RQjBGYVJCelBHQ3V4UFZkLUtVSk9ySUdtQll5YWZINEl0bG1fTndIYXRNUUlqOTBxUTB6MG9jdnNOZzlKNEZBNUVTLUlpdGJtTEdlUQ?oc=5",
+      "title": "233 Wohnungen in Feldmoching: Erste Bewohner ziehen Ende 2027 ein - Merkur.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTY1bElJZ0dQeHNZS2cxTDE2N0pHVzQxdFgyM2E5TVhaMDJmbHFtQ25qeENncmIxak5iQ3JiR0t1UjA3WERfZnBMMnE1NGgzWFZRSnpXa0lIak5ZMVNoOFdsS3QxVkNQenNGT0tMUVRGT3puRXE3ekVraGJqYTJIU0VaN3lCTEdMaVVVdmtfbFFXLW9GOVVBeGd3VHIta0Y0THIzT28yNDh5WHZfeWRaM3M2cThnNlN3TlV0cmRwbVo0YlNmbFh2U0pnenNjUQ?oc=5",
       "title": "Astronauten-Training in NRW: Hier beginnt die nächste Mondmission 2027 - RUHR24",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkxhT1JSYWFNRGxNNTEwQ3dnX3RWdk8yLThHQl9jQnVva2gwbDIzS0tnNDlnUjdleFRyc01QM2ZlY3g5a3h6Y2V6TjZCb01ZZFJLVTZiOS1jZTRvTVlJdDdvSWRpS2VtV3R5Z1dsWW9ka0R1ZWlDWHBYcHNjeUxyQlowMDFXeHptbFMxaQ?oc=5",
       "title": "Heißmann & Rassau erobern Wien - Abendzeitung München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53S2FxNExzelcwX3hkUU55STZDYVV3VE1NRndBakJOUU43WkdvRE1xa0pTbG9zWC13OXJYb0NUbUszV3A1VEtHUHRLZnRPVHB5UXZyYg?oc=5",
       "title": "Themenführungen & philosophische Gespräche - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uOHJFMnZOOXVHMWVHUGFONEFWWWl5UDE4b3JnN0ZWMjExaVRra0ZNTEQxaU5WaVVXNXpOOU5XaUJOdWo2M2RvS05vLWt1TGZFU1J2Mw?oc=5",
       "title": "Führungen & Verkostungen - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wdDI0NGRaX0c2SE54UENlNkRGd01sNWM2dnFnc19HeGh2dkwxcW1HVGNKanZPTDV0cXNWYU9FZE9MNkNveENmMkNQVHozYXpYM1VsQg?oc=5",
       "title": "Museum Villa Stuck - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PQ0ZaUmh3VWxjbTFTYW5YNEgxa2p1aTFfeUhSZEdnUEhqNnVMS29mVVhvUlhtV3o5RF8zcW0xS2VQSURvNzVrMThRYUFBNzRYbEtPSw?oc=5",
       "title": "Kunsthalle München - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12TXE0U2c4cUU2NFZDQ1huS201eDhMUUp3dWp0OGJfX1Q2aHRCT3RhYWlyVzVmTFpCRlRwRlNvU1Y0eUUxQ0dsakE5dzdLcUdxcExv?oc=5",
       "title": "Führungskompetenz - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HcWFiLWVPSEZManFRX2dRaUs2a01SYVRSNktXYWFnMnJaUmY4UzVnVGh4OXg3RmV5MUtKT2RHWEV5QmxNOG45eEpCT3cxTENvWDl1eg?oc=5",
       "title": "Von Pasing bis Giesing: Spannende Stadtteilführungen in München - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oalNzQlZhVmk4UmxDd0VuNXZWOVR6TnU4THVmRFo3WXRvWFFhelNMZldwdWFNWTF4SUlNdlh6bHdPejN6cGtvODRDMDhwNk5k?oc=5",
       "title": "Positive Führung - Wie stärkenorientiertes Leadership Motivation, Resilienz und Leistung sichert - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vcjZBLUtFSHctV0phV2JsbFJuZkl3bzg2YzU5MjBQcWN3MnhXMUpYdm1sRU5FRFJfYVZRUks5UTFTTWtNTl9JbUNiU3BRWVowY2c2Zw?oc=5",
       "title": "Naturkundliche Exkursionen in und um München - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11Z3VVenN1S3lfYmszNEtlaWVJUFZYTmlvdGhKVVZXQnByc2c1dGFPN09pNVBPczJ1dklOWEVGN2hSeXlPcmxkTWIydl9jY05nY0wyMw?oc=5",
       "title": "Alte Pinakothek - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50a3o2enZJVS1ELXhhOFRMd2hNSy1LeWhWWUZTVjNLdndKQnpNcnY1Smx4RXFDTU40RWdsMElYRU13a29DaDR6YXQ3S0pkaEpyZUpv?oc=5",
       "title": "Kunstführungen München – Spannende Führungen und kreative Angebote in Münchens Museen - Münchner Volkshochschule",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWs4bHFsQnZHdWk4ZXlUbnhUQ190bU5UeTRsMFhBQ1lHeVlaRE5JOHJMYXhFZ3hkWnJiYjRTR1FjblpkQUlJMWJPUjFaakZEVUV5SlNNLTZZdENOa3BTLWNCN2Fyd05DTWxZUEJlSkdwbThtd050bE8wa2hIMHdnM1h5eDhIV2VlODhrSERFWFpYY1pybWs2VHlCUnd6Q2VC?oc=5",
@@ -2738,7 +2810,7 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFQwTGhyMG1ySzdaYWFsSFdCTkJMMEVoaXdaV3UwOGFlcjdWMmFuVWplWDJsTGo5dS0xRl96NVFxVlBNM19XZEJ6d011ZEJvSmRkWllvdWxpSHpoSF9PU0pyb2gyWlphUWVhYnU0cGtPMzUzR2pUU3U3eDdfbWswck8wXzlyVFRyOVJTMzVZWmtpWkF3bzB0eXk5aElsa2hnSzVxeWVSNEZaSDZydmlPZXlBMF9wUWNDLXFSTQ?oc=5",
       "title": "München nachts im Museum: Die besten Stadtviertel-Tipps für die „Lange Nacht“ ohne lange Wege - Merkur",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTTkyc2MxdGFNeUZISFBTM2tGdFIyeGlObG9KaS1qZmIxZE9JdlFpR2JKZGlXdDFKYnpBTGpObGZSU3lPbWp4aFhFRXA5S3p6MFcwNDVrR2tnejhuSnJVcS1fckR3VmItU0ljaEdoUVVWOC1DU3ZfNkxPUDdlLThDQ0toYlNYc1VZVnJGRWlsVGNHcC1McV9vU2xZa21iZXU5MGg1Skl4TGZ3dGljdE1XYXh3aFVRWUxrcUE?oc=5",
@@ -2756,7 +2828,7 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0Y4bEhMNkM3V2E1NERUNHU0b3JxTWFzR1FLanpwam5UNUNfV3dDUnBwWGlRRFNRaVhMNFR1RTVaT09ZM3k2Ti1KemhYb0tnLUlobmVzTjRDWl91b0pPNDVTOG1nd2tJcndoUlRnVHhEWGhHUXZqcFFLdVdyWHRyR3NZeGpSWW9jNzRpcUkzS3AyM2p3VFVSSXc2M05wenZJaDdmcjhRb3MtRElRWF8xVUVwTkZVZw?oc=5",
       "title": "Von der historischen Tram bis zur großen Kunst: Münchens Museumsnacht 2026 - ganz-muenchen.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuLWF5czAwNUVrc2QtVFNReDI4WnYwRmx0cGUwN2RteFNhaU1abjRROE5SS2xxR1czLTdRLW0zbXBtVzdLbno3Sndlcm4xaFoxTW1GYXNWMFlOMG9ta0xKYThrYU45WDVmaFZFSlYwWGVOSmsyZkN2cHBrbjJmZw?oc=5",
@@ -2774,7 +2846,7 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbjFUbDRpRmRuY0Y2b19LZ3Ricm9TZ1lYdGRPN0paRFlRY2hic1JSUnpwbHNjUzNYX0x5ZWNteVBTclktZXdmMzVMTnBCLWNRRmltR1JTdUNUaExWWG5HcGQxcnRxX3U2RlNISExpUmJYY2VOWG9HWnQ2SUtzeHQ5OU9RNFROcWFMYmpXMzFpd1gzV011Nm9vZkdpSWdIaDNrLTE2UzFn?oc=5",
       "title": "München Tourismus: Exklusive Baustellen-Führungen auf der Wiesn - muenchen.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkRxX0JOWFNPMGUxLTZGM28zcWNKcExTOUl2a0lXVGJoWXFNVVdRUEt6dkJiM2paZ05wNjJobnF0aGxUZlJuTVJsT1kwSVZYQVVrZTRXR1Y3ZDNwZ2FtekJ3dmxvRThBWGN0bXk0S09XZGpKQ0ZNejQ0WTBQMXBETm1MWG01bjBM?oc=5",
@@ -2786,7 +2858,7 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUVkXzhCWFNSdHRxMzI0T3gwbEpUclFrX0VDZDZSMUVIVUdseE04S2U3NDFRcWg5QkQxcFItMVB4NzYtc1E4M19HWEVFaXc2emVYTXNTZzJ3Um9DNGR2WFBuSHJGRjFhYzluck5hYTlVck1XS202TW9KdWdPWlhqMzVzWVpJNVhzTU4tN3BjY0JURW0xc2hWeTBUVkxaRUVCbUw2WnZLRVlIX1pISXVzb2hZcjdjemtT?oc=5",
       "title": "Für tz-Leser: Exklusive Führung über die Baustelle des Deutschen Museums - TZ",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1c0MkJrM1BIRklWMDNBYVlHNHpCTTJmS2dnWTRoRGZmMHVmRXh4cnZWbk45bzZBSTc3eFRRMjJ4eFdzYWpNM1czZjhNYjhiMDdTUVhYa1pBS19EN3ZzWjV4RDlfZ1FmT3Z1MWQzQnJ4bHBxMmtuWlZRcUlsekl0REJ0dTNwUXhKWl9fRE1CTDVZUFFLVXNRU05RbTJ5RExHU0V4RnR3dw?oc=5",
@@ -2798,7 +2870,7 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaV9ORExMYl8ycUJ3NkpyNHlyUVA0dVBLQWNNUXN0cDNpZFMwelVuVGxpT3RWNFczd0ZocnV0Z2trVUNGNHMwWkR3Um12bW50N0hzbU02UTJXcW9FR24xcFJNTnhrMlNnSVpnR0dlZjJMdHdxTHRiSVdCc2gxVVk0YmZ0SmNSY09hUVJfSk1KWFowWVBmbUpZSWJuWkdMNWx2a0lZ?oc=5",
       "title": "Flughafen München: Eröffnungstermin für Terminal 1 Pier steht - airportzentrale.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWtLeGlJczVFZGVaMkFQOUpEOHlPZUswMV9YQy1QWVNwYi1QZy1VM291WnpkUnhhWXBtdHNTNmRESWJJRy1NNERUcTVSX3cwb1lQRjhsT1VNZzEtVWlOVDhuaWE1cFRHYUlwUDgyM3puZHJTcTVoTXUxNS03MEgzUXRDN3JTTmVKNFFLaWJwVFpvbHpLTWEwRHN3?oc=5",
@@ -2816,7 +2888,7 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmVfSmxPeDJaTnZUOFNhRTRxN3BPN3AzX0tHVG8temFGZ2ZHVTFtQnJuQUdJV21yUHU4UHp2V0RYeDlGcVN3RWg1T1FUOXM4N0VfYjhWWkI3LVFPeUVPcFRDYlR4ZFktUW5rREZSYUNZeDNLazZlQWVEQzh1TU9nYmtZbnI4MjUycDRRNjdXY3Q?oc=5",
       "title": "Flughafen München startet Probebetrieb im November - aero.de",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSlNFVWhiYmVqdjR6WUlnaU0zck4yeXBkNGhlaGRPQ04zOXYtTVNUcWZDWVhmYjB2UUIxc0E4ZUJwS3c2MGlTdHlHV1JDSjFPdkswOTlYZTFHdzNXeWJCam1SZFFjNTJwLVNGYURDeU5Vd1hzcjlINlhrVVNWZ0FXbXhXcFFUTGEyYVVteUFnbWRFRmVLaGNhLTE2bDlVa3RNeTcwZjVYRnNoMEsxOWVPWjl1cjFFa1dWNjRlUHVKREtpVVhIaG94bGRKbThjc215TkNkenFiQVBKUlJ4OXBBSTBCSEU5UzFOWmd3TG5KckJ2Qzc2dVE?oc=5",
@@ -2828,97 +2900,223 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORi1XLThtMU85d0FmOG9wNWVSRmJ3aVNmcUlORlA1WWlSc3Bkek1La3JvaC1rTm1uMEpTazhRZGwzMldRS28wTHBwX1JHUXJBZDNRRlpzX2JPRHdEU05HOE5iQVpfRUZxdjVuRTZJUjhOQjFhOGxCV1lfTHRkMW1VcTZqWE5WLVVUZUxUTEszclc0amRXOHZ3akVYd3B6dEN5a2t1OTY1UWNLRGtDeWQzYUlUY0RXSjUyb1FnTnk0NFRjQlRSSWd2Z25UVk5GQVk?oc=5",
       "title": "Von der Sicherheitskontrolle bis zum Boarding: Komparsen testen neuen Flugsteig in München - t-online – München",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbElIRjhsM3llZlQxYnY0eU9OV2pJZ2FMaWFfeEdxWXBGS0pHU2tXYnhzZEFpNGVFQi1uUTdFUjdPYk9Lajd0ZWhuSXpad0I0QWtNaUtsN2lJR3NWUVpIRkpZUHJfajZ3eFltemJwSEFoUlIyc2RsMHAwSHY2bEdOV1pwemNkYWNWSUdRR0F5cVVFNUw2RmVPOG5paw?oc=5",
-      "title": "Tag der Archive: Stadtarchiv und Monacensia sind mit dabei - muenchen.de",
+      "url": "https://mos-muenchen.de/2025/12/09/tag-der-offenen-tuer-2026/",
+      "title": "Tag der offenen Tür 2027 – MOS München",
+      "reason": "school_or_kita_excluded",
+      "detail": "Excluded by Locked-Door policy (school, Kita, or applicant info day)"
+    },
+    {
+      "url": "https://www.hff-muenchen.de/",
+      "title": "Startseite - HFF München",
+      "reason": "school_or_kita_excluded",
+      "detail": "Excluded by Locked-Door policy (school, Kita, or applicant info day)"
+    },
+    {
+      "url": "https://mos-muenchen.de/",
+      "title": "MOS München",
+      "reason": "school_or_kita_excluded",
+      "detail": "Excluded by Locked-Door policy (school, Kita, or applicant info day)"
+    },
+    {
+      "url": "https://evangelische-fachakademie.de/",
+      "title": "Fachakademie Sozialpädagogik - Startseite",
+      "reason": "school_or_kita_excluded",
+      "detail": "Excluded by Locked-Door policy (school, Kita, or applicant info day)"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOgHnoKsRk1XICGjNsDaRWN5cXpF3VMXZyE97Q_5Qqz-3Ptvkgz3RytFJ6EuM1FUhfFh9px_vrf0Iahxw5U_893h6GNdm43lwWGBvJaLYoZQuCawQ923qgrwN69sTvXIgWWkTQF6FEmCnbJ9kpYnfPj96xc0iTjksp2vDQXlnFWXcCCP7pUkIZQ_dV-nPE_95k4_75SaBJEnWAeck1bxmDz4QVGs_SEFBCebYP",
+      "title": "Termine und Veranstaltungen – Landeshauptstadt München",
       "reason": "no_explicit_date",
       "detail": "No explicit full event date (day + month + year) found"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84b1U0R0hZM1VoeHJVam0wMC1iQ1FvUi1XZzlOaEpIUXFseHNwQW5Na0NBYmpiVDhLRkJ4blJTczQzZ0MwMVBjTXlOb2ZQZXlMSEpMQUYyQjZ1ajhBcmtjWXhDc081TkE5UjNpd0IwWU5lTGlidnJ4bw?oc=5",
-      "title": "Tag der Archive 2026 - Bayerischer Landtag",
-      "reason": "no_explicit_date",
-      "detail": "No explicit full event date (day + month + year) found"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSE9XOTZPN2pGeXdCeU1IV05VRFdvRFVuWG83X1lqR1RjQ3RVN1MxNlVJa2E0bGhtcGduZXgzMUE5YTVDNFN6Yi1Yek5WSzljUGk0Nnc5V0ZkMFJjQ2kxUUZXWV83UVZOUU5XMW5WU3RHOVFhSm4ybjhIc1l3SklSXzdDMno3bUVRZ2R1LUxNMzJzazF6c2c?oc=5",
-      "title": "Tag der Archive 2026: Ausstellungen und Führungen in und um München - SZ.de",
-      "reason": "no_explicit_date",
-      "detail": "No explicit full event date (day + month + year) found"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWXBYQmJrQXAwcmpNQmJYRUxUbENpYVFsVTRBWWJHZ0FjN0UxN1FvempscGNCUFhBQ3huQ2U5QmZvQkk1eF9WNHlFT3UyLW03SDZjWW1lRHhITjVhS0tKMW9hcHZUdEtzdDFxWnZzTmhENlJWWm1rd1JDZVRjQWpGYnhIdjRQUnRVdlR0QXNmdTdZYXlzeWNXTUpNTWhmQk5UeWRqTkQyMEgxX205VUNGNjVqSk1id09OYU5Fd1RoSDl4VkE?oc=5",
-      "title": "Tag der Archive: Stadtarchiv und Monacensia öffnen ihre Bestände für Bürger - TZ",
-      "reason": "no_explicit_date",
-      "detail": "No explicit full event date (day + month + year) found"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMnlkekh3dm5oUDJxdGkta3FFWGF4RjltRE5uSUNKOHJQV3lYWF9iMy1EaWxMamtzQjd0SnBPdnJGLS1kSDZfWXYwcUlERU1FcnpmdkJSUURwZlh4S2pOZ0w0UHY3MUdsNC12SFlqTGtoS2JnbDhFOGhodEh4R3RqLUVSajZjd3hjUU1FbXlDblNnaGZfc29XaFMzelJYX3hhVDEtbFpBZVJjNW9vTG5jQkczNU1fZ1F3YzZxWG9xNDY5cHFYODdSdVJoeUh2LVlp?oc=5",
-      "title": "Noch keine Pläne am Samstag? Kostenlose Einblicke in Münchens bewegte Geschichte - Abendzeitung München",
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOg0MLyTE-8_uzD5st81uWhgwDjOVcrxEkIKKVuj1fIaNjpBQnfV63PTwRRtAROtm11r6D0-SHPhvViJryvbDAdrZ0YzAEQAR62-E-4QdTVeP1ufoY8pIIckDFr8QOsm8FY58wULlkly1keJtk1svKpNUhDA",
+      "title": "FF München – Abteilung Riem",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd21VUlhRNHB0WTRaZDE3ZlNIcUYtOS1OSi1HZ2RaRnFZUE9nQWQ1bTNLLUk2Y2dQN2Z2al9sYkFrWmRiQkp2alh4R2lldGtsejdFOVRnc2RuaktGY3N4V2Y1bndpWTFoLVhuRkNmZnlfbjRNYUEyNTVQNnBSQjhzWDBOSnVQc2U4OVlRT2RmaExSVFZSbWlFZ3ptaGR0Z2xkYUY2Rg?oc=5",
-      "title": "Was es bei den Architektouren 2026 zu sehen gibt. - SZ.de",
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOhLXaXPfdMJlpeAe5ppHvyblWO2NyLh_UJfChXX2BYSJkftkrt7Wg-5SfTv2bx1gT9-uSF8Q_-OZNCgYI_qyAIW6Qz1LQhAxwbHoKvEPmJt_3l7Wbng17yRuYspVAtmDrD70-Q4aSqNDl4DS5dzU43UAHd-Q6p2-ySpaKistjg-VAvSUN",
+      "title": "Tag der offenen Tür 2025 – Landeshauptstadt München",
       "reason": "no_explicit_date",
       "detail": "No explicit full event date (day + month + year) found"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNvb1d6UGpCenlERmdxNFhhbXJmeXEtTV9XWTVsR0JKUjV1dC0xaXIxb2NtUXlHaDI2OHJmNmlmUU0yQlNmM0NYX0d0a0VpQVNPdFpKVkJvdWRjVEoweE96SjBraE1PTV9UXzl3Ulh3VkloeFhBZnhUdExJRk15UWtEaG9EdGlSejRTSFVSemdDSlpSQVNQQnU1X2JfTzZ2VGNCUlc1QWFYb0JhTEtkcWF0UndyZnFGVW8zWQ?oc=5",
-      "title": "„Offene Ateliers“ in Starnberg, Pöcking und Feldafing: Raumgreifende Kunst mit Tierwesen - SZ.de",
+      "url": "/go/v1/ATSWSgVmDaRvayZdIAGB5YoURcfslpoK1KN92mFdgaGMxu95et9p27Z9q3hmPVkAmGMVGzGnqxZuzpH_eftD3hhvtfkMZYh-Lr7ZPhb78maHMWushbGjFdIAuEG-1z1Mkq2HBUwVhVGTA_GAr2k9e0NN-DJWDd0nK6STRaaqgHWVx5jy-XHG-wwnAHqb-oejKYdLDSiP-gvfYkLWhzjJ9Y9I67dG8sC8JkeUf-t8CA",
+      "title": "📅 TUM Open Campus 2027 in München - Studis Online",
       "reason": "no_explicit_date",
       "detail": "No explicit full event date (day + month + year) found"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUZYMUZ6Nnk0Nk1KUkpLYlJxZW5qWEJ1RTl2cXpqMnJyVzFfTW1sc2pvemEwdnlVaElzN21DajVsTURHYUVnX2NyQzlTcnpPRXV3WjdYalhCRE9BWHpaN0kwMUJ4NEJLcjNSaTYzR3pCZm01R0oxNElYQnNuZXpNR0VsUVdFQlpLMmJqN045Q0tMN0dEZUNKbndZYnBQRWtuZ05waGJWX2N4WHYxVEs3eEZB?oc=5",
-      "title": "Offene Ateliers im Münchner Süden - Wochenanzeiger",
+      "url": "/go/v1/ATSWSgVmDaRvayZdIAGB5YoURcfslpoK1KN92mFdgpBdc0tg3pN0njlyAcNB6FTLwcd6RQTKVrUxlxpv7ie6wkX1XS8kJtCwdsMvumkXBqN18qumx_tT5Pvua5U3j7HG53RZiXfM79PmasJ3luwq5J_jqAue3ulncFkruhyi_NKJ_8iytsegbsLLcAacZpfaPaNQ2WX750TCJNg6BR2AWFnBU3qUdUWzPLz4wJIsBfcKVDI_dCsCL_X0ZAQwykmWTRBm4AI",
+      "title": "TUM Open Campus Garching 2027 - TUM",
+      "reason": "school_or_kita_excluded",
+      "detail": "Excluded by Locked-Door policy (school, Kita, or applicant info day)"
+    },
+    {
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10gARhmY-QEaRmVqvKZZW4dNq0gRpxOgXZ5XmGnS-TH-BUtpJw7ZBy9yq5X8W-Uy3gqtu1rNrwkdC3m03edfteWcdRc6SBqxz3JuxG-OJkf3Z3Z_8_UADPyUl0-rvj1GSv6QQ5ZsJrMrfAFCvTch5vvRldmpoxeE8UFseMDCko-Q0cKjElLexmTRr_VBD3tnkbJ9bcxxGhl_8v_NxN2FE8x32zl7K5gNlVbqqqCg",
+      "title": "Termine zu Veranstaltungen der MSE – Landeshauptstadt München",
       "reason": "no_explicit_date",
       "detail": "No explicit full event date (day + month + year) found"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qeXV4QWI4YTVoWmcxd3NTUnZoZ0NSaEk5WlptMlltUDAyalh2VEJTM2dObE5USVQ5Y1Q5MU1HcFF5QjJnVk5HQlJJSk1OMXowd1QybkdqTGhzcWotUlYwZ1dWdEVyVUZ6X1pIUUN3?oc=5",
-      "title": "Open Westend 2027: offene Ateliers im Münchner Westend - ISARBLOG",
-      "reason": "no_explicit_date",
-      "detail": "No explicit full event date (day + month + year) found"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFVfYW1BdWZSNENzZHRRZlBQMnpaWkxHbUNTQ0hwRXVsZWVncEVDMGNncGdMNGZNRlZ0QmpVVlBydWcxbElfU2M2OEhHV3IxQmxVWUtfYW01TDl0QXRuQVg0NGNBWXJ5UUhJTGhQbGt3d1cyVkpUamY0b0FUSkg3N1lheG13SktIR09BZUxIdHA4YXJTWGhMLW1lTW5FUzU4VUE?oc=5",
-      "title": "„Offene Ateliers” geplant - Wochenanzeiger",
-      "reason": "no_explicit_date",
-      "detail": "No explicit full event date (day + month + year) found"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR3R3SmVucWp4elF2M0tIeHNMUjg3VVp3WlJYVnhaU1B3dmlxNVBxdkFTRXRZZi0zRnFvQ0QyRkh4NFAzOEZ3U1VBRjBhOGExa1ROT3dHbEUzc1pZb3RVMDVrRG4wbTJ6VU5ZS1hqYUEzeWZPZFVlNE9vRlE2VWpxVHpETDV5ZDdyLWJ1bGRJekR2bW1ydkxHZWc3TVBkWVJjVGNmNTJkWkF2Tkx3ZHF1cUZiVmFKQWpLNnFlZ3RmRTh6QU9TU2g3UDVVQWR3bjhvSV9aSXpNbw?oc=5",
-      "title": "Frauengeschichten, Lichtschau und Mitmachstationen: Alle Infos zur Landesausstellung 2027 - Augsburger Allgemeine",
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10gkU5R-wQDkTeCqEoBAGmqJjbbRAjqczj7zRY7526pnLreTwpA02jFczS6F8QTb_gzCqhz9bk-w7t9kEJrm32dp8FGjVOrxd4nnyf2wtTh915PmAwoH-1ITwVrjzupAjJqpB5xw1_fuCCjyT3_J4Tk7LlFbQWT4Eo6-Wt6MwbBqXMjgpMbFgnDET-2msC",
+      "title": "Besichtigungen und Veranstaltungen | SWM für Schulen",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdEZfMGplOFhJUzNxajZTWkdNck81aTRqVGZtRTltb0lKOWoxbkxCMngtUXlkM0NWdGJFRHl0LTZhZmZPVXRHWUVTV2dad0E5a09nY3hXbng2SEdoSnMwRDdyUDFYNXlsc1AyTHNRZk14dEp4UjdoUE1OVEVlcW1kS0s3c2ZmZGdmVTFNZkEtVU1zOUVpR19mZlBOMVFfb1lXV0hqQUljT1NJNTN4RDhfelRLYWpZbXFMekZGci12SUVPZTBmRlJiSTZzeU42T1ZUYXpGQll3?oc=5",
-      "title": "Win-Win-Deal in Türkenfeld: Platz für Gewerbe und ein neues Zuhause für den Hundesport - Kreisbote",
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10hgVKnWYOiBkKLHqF9QO_hRNvEdru_XFT8tvOJ-WOw2l-g9UE45emMP-tSJNivWNOOoYyV3fgoz7GZVL2BpB0uilCW4yBeSabWDyEYrbHUSSzuL5K4xhHrjjYhe8hKsqvCuqgQ0AhxllbengsY0PIxj8f3vXvV8k_dsjE7w0",
+      "title": "Veranstaltungen der Münchner Stadtentwässerung, Veranstaltungen bei der Münchner Stadtentwässerung",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTnFtdWFwOFkzNWxqdGlhSU95Qnd3N0Ribm83ZmZQYzFoZTAzcnhqMXF6Y3AzWkJJUXN1Nkp1RkdHc3A1UlE5Mm92RFpIMlhTSWJzdFZBaGdJMTVzcnRLX0RFSk5aMUJhNFk0NHFTVFI4RGhSVXhBRVM0YVJtaUVwNWR6NWRWX0hicklmWUpOdUtPU2theTVwRVB6dU1fNFQ2bk9BODFQam9tbUpWWldnZTd1LXQwaUExeFJqbF82Q3pfaWU4Rkd3QzU5SUE0WVl1ZDlIdlhxaTZoUVVpcVM0bGM2WkxhYkMwU3A5c1l5NlUzeGNsQVVaWXFWa2E?oc=5",
-      "title": "Türkenfeld tauscht Hundesportgelände gegen Gewerbe – und macht Gewinn - Merkur",
-      "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
-    },
-    {
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVlZLMXB3ZVMtLUJMZzRncndlTDd1ZGpvSC1lOWpNQXVFbjkwd0xsUVIyRWlsdWtoTlA2NUFGOVpzMHcwSmxxUWxGYUNTaW8tVWRmUF9xRnF3eVFIeGhuWjJnNmVDcnh1anl6MUpuMjNtR1hJd25ZUUxmMm5aeXdaWXdVNGhNU3RNRmRxOHkzeDNPSERrRXRRb1ljWWpTdnMzUVUtWQ?oc=5",
-      "title": "Tickets für den ESA-ESOC Tag der offenen Tür 2026 - ESA",
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10h6GAzeE7NFxwgT20M2ci_nhYxsMgMW-K2siHy5d0ehvd08bc_NnderHWy1KNhwXPQWoYIyoeUx_qDFXN634NdfI9LFYFK8CgNYbmIZdOUDgHrCXWOxWAgjWGcklhvDg4WJxOkSSAXCKCIwk_zYKXprafUAMh1OojwVleZcsyhpiZ0GgHniyR5N5BnJ5jwYgYx4E94ACZlgNstF217Mom8q6g4LPS3XmtueCsvl_Vkz25Xo1EEgY",
+      "title": "Geschäftsbericht 2023 Ein zertifizierter Umweltschutzbetrieb der Stadt",
       "reason": "no_explicit_date",
       "detail": "No explicit full event date (day + month + year) found"
     },
     {
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVUNSMlZOV184eUs2cnpJbW9rck5FQTFHQjJsZkJQcXZVODV5TkpVSnN3b0FLaXRGRkRJMEZOZUZyX0VQX0xuUHpSeHVqMFY4WlNCRkFZdGhvUUFiRlJtUFM1Rk1nSzh5dnRPUGJWOUdhRWxhS1FQT2lpamlLMzVZN2Y2azM5N3ZQYUl3eEhLVTAyMXpLY0oyNlVPLXJ4Z1ljamlvN3VaZDR3U25Tcy1CeEVXelp0TDZqbV9sYUxBb3lFQXF3eDRZT28xbHVkaXNRaXpTMXd5N2JLXzNEQkFv?oc=5",
-      "title": "Warum Kabarett die Stadthalle rettet – aber nicht alles tragen kann - Merkur",
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10iJAURaqTSx5VBt2UVqAw0cLQVq08-FQ9J-yjTFA0Ts88gYYDTWiu37au41CMtzSOruxo5_fKTOtNrbYPRvVsvI38cnYg3nTg4CjeqkIZzG-0PSXLC451sGEG7Ndntoo5oi9MsAmWyDHvRkICAThFTFavwU_zGz4GyF51_u-4CZj4gRFJFuL-dHnVIsk8fAqPjJ0XcYHQLkSi1cLdU74yaEftMjEoKMkVA1w-9ux70qXLSlf4P2zbmDZZ_v7JiyNM1ZcXF0wSBQ",
+      "title": "Tour of Munich’s Wastewater Treatment Plant: Studierendenwerk München Oberbayern",
       "reason": "not_open_doors_event",
-      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/2027",
+      "title": "2027 - Wikipedia",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://movieweb.com/most-anticipated-movies-2027/",
+      "title": "The 25 Most-Anticipated Movies of 2027 The 25 Most ...",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/fuehrung.3686/",
+      "title": "Führung - Staatsoper Berlin",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://www.cnn.com/2026/10/20/travel/national-geographic-best-world-2027",
+      "title": "25 must-visit destinations for 2027, according to National ...",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.cntraveler.com/story/27-best-places-to-go-in-2027",
+      "title": "The 27 Best Places to Go in 2027 - Condé Nast Traveler",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://wst-6a25.kxcdn.com/download/72420/monatsheft_01_2027.pdf",
+      "title": "Spielplan Januar 2027",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.nationalgeographic.com/travel/article/best-of-the-world-2027",
+      "title": "Best of the World 2027 | National Geographic",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse/460-CAT-KAT20602",
+      "title": "Betriebsführungen in München – Kultur, Technik & Innovation ...",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse/460-C-X125524",
+      "title": "Hinter den Kulissen: die Münchner Volkshochschule in Freiham",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://www.mvhs.de/ueber-uns/standorte/haus-buchenried",
+      "title": "Haus Buchenried - Münchner Volkshochschule - MVHS",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse/460-CAT-KAT1168",
+      "title": "MVHS Haus Buchenried – Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse/460-C-X125552",
+      "title": "Der Neuhauser Trafo – ein Haus stellt sich vor",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse/460-C-Y270115",
+      "title": "Südtirol Jazzfestival – Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse?q=Deuts",
+      "title": "Kurse - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.tag-des-offenen-denkmals.de/ort/münchen?landkreis=münchen,+landeshauptstadt&bundesland=bayern",
+      "title": "München am Tag des offenen Denkmals®",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://www.tag-des-offenen-denkmals.de/landkreis/münchen,+landeshauptstadt?bundesland=bayern",
+      "title": "München, Landeshauptstadt am Tag des offenen Denkmals®",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://www.muenchner.de/",
+      "title": "Münchner Kultur GmbH — Kulturveranstaltungen in München ...",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://www.in-muenchen.de/events/tag-des-offenen-denkmals.html",
+      "title": "Der Tag des offenen Denkmals in München",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/die-lange-nacht-der-muenchner-museen",
+      "title": "Die Lange Nacht der Münchner Museen 2026 - muenchen.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://architektour.heinze.de/programm-muenchen",
+      "title": "Heinze ArchitekTOUR PROJECTS26 | Programm München",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://amuc.hypotheses.org/",
+      "title": "Archive in München – Gemeinschaftsblog der Münchener Archive",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
+    },
+    {
+      "url": "https://www.muenchen.de/",
+      "title": "muenchen.de - Das offizielle Stadtportal für München ...",
+      "reason": "not_open_doors_event",
+      "detail": "Skipped LLM call via cheap pre-filter"
     },
     {
       "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
@@ -2967,12 +3165,6 @@
       "title": "MVG Museum München – Öffnungstag",
       "reason": "beyond_horizon",
       "detail": "Event starts on 2027-07-25 (after 2027-03-19)"
-    },
-    {
-      "url": "https://www.2.stammstrecke-muenchen.de/termine.html",
-      "title": "Termine - 2. Stammstrecke München",
-      "reason": "past_event",
-      "detail": "Event ended on 2026-06-13 (before 2026-12-19)"
     },
     {
       "url": "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/",
@@ -3129,6 +3321,150 @@
       "title": "Freiheit – Sichtbar.Verknüpft.Frei.",
       "reason": "long_running_exhibition",
       "detail": "Multi-month span (2026-05-21 to 2027-05-21) is not a time-limited open-doors event"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOgZuMb0s65LCCsfE4Yr5xg7lUzJ_k_iFd_GwLifS9lEFFNHqyjBKQNkQo2Gd9TRRldTxet61NwJVPTVn1s20Rc2pbJms__VnP7XFHdxcHP4r1OHINW4vCy5Pjqgm34yLkLNdve4boDpHhaHHPmyN43uJW7N94T-R-peGfRJW9u75vdqKD-Jo4wSU3OtJ5ElmlInbaGYZbhjAXr-MrmVrUyeX171N7YUEU9hxSnAM",
+      "title": "Feuerwehr München – Landeshauptstadt München",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-12 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOgjtxGDYn-iB3AYJGUeNc7coiTSycUjecc7ABuVWuWhPyFk6EENiGO8NIxp_u8Co2xA1QsdJNa2iq-LNGQOrSJjvgyn4v4njR8BVnn4UQDaqK_ZCwku7OQr_UMZ5C1D9K0KaGOOkPdY3nsCaXOxHykYJoAw",
+      "title": "FF München – Abteilung Michaeliburg",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-05-16 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOhau2iXpGTU18Vo1_X6m51Gh7ripJ6Xrn0KH1ZshadUaW6RHEcfgXqQ0nh0u-yFMY3zhx49cRMdAGKapg-gtmag4JviwManUmhdHyFbIZn4KEWK5-hsWBT2mh3LM0-0-1v0CnRXTLdqWN_Gfy46CQCLowMCsFYWL6oQHi2VB990wqUlMHz8aQw6YsHlZrim097vlQ82Sq4wNsniI0Lhz1aTzVh503xSPW6naJZKAPgyDN9xTd8LNBLdPxZf_iOxkY4kt-KJOzVBmSKTxCXXCnlZe3WxnqiAg",
+      "title": "Tag der offenen Tür mit Aktionsprogramm und Gerätehausführungen",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-11-07 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOhuNGTJK13p0VFufoYFcLrsQQgthuYZXqRMhC7peryDwOrsTFT6Ymi6suzvIy0NHZ2yk-S7teNmH_qTQmpIl8laMwygk8_n6HKYFTIgNupPgDmBhYceqTq4mPedLTj7ogp0RH5TJAfj-HTGHA7cdzges0ay4CT7AS5UYNx9bffzoDvf6XgEqcmn0iySA3vZ0dMjfk5t0_jj5H7_MElx9dOCcEMsbmU3aUJrP6TIjp3s8FNQI",
+      "title": "Tag der Offenen Tür – Veranstaltungsort Unknown",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-07-16 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOh3YSVdqib2dveCkJkFAbxaUOo0aQCig4Kjl2aEN6n-ATP8GK9qWgfnWnpVKALSV63oGlOzQ_WyBevyWFUqokWTDM3y2AAunNkM_AtjQYFCKjmibE5VhO2n0M7z0xFSMmSV79s3bHAlPuz5kKMs3TbVU-mEyxQ9E92HX0MZnPotjZLQ44rMFF_1RXBPDDtk7VqxnVzCOwCWRsGGO4AdqcjrBu8MqkdpL5vXYDTjRPsU4lwoeayge1Bw",
+      "title": "Tag der offenen Tür 2026",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-07-16 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOiUoUHV6xch7AbPPuX8bDy7_a8KKo6M_HV501tIGhwC8UrhKTseEvq3YblQonl7h7uPilhmiG4_U3-B8PGBtX20C5gS5DKTo6P73uf1E5HIqHKkj1mVR7LQPhJ9rM2sw5dfdeCOwY5hx4eErwDnPwVyLqc1zl1jJLhwSjSeVPSw9TrBINkrt2mgWP2nWMHeRikFvVrGIn9FfhdfB2IrC_IjLnuLnvCf_1kgU",
+      "title": "Feuerwehr: Tag der offenen Tür 2026 in Deutschland - Mama sagt",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-04-07 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/AeBiEg0tTO6WayZdIAERNLgMTSluMSuhYrulj9jOi9xdXfcZkNehPh-HqRjrLwZtyX2ZwSXDH4_A-kfl-1rjznXwUr5UmmBjF4o_RUCOfEX3O7TC-WaAd7qtoz5U7XTx4O5EVCLMaIUSzTMLZwjmTyPpDdkk0AlcwVx-b0lVCpdafIJZmuX2ahjS3ll6t9hojRenAzhrwx-BfkD4t3JAv-22osep58jro2ZoBBsjM0cOO-jc__pwsbttROCy8QA",
+      "title": "Tag der offenen Tür in München 2026 - Termine & Infos",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-10 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.tum.de/aktuelles/veranstaltungen/tag-der-offenen-tuer-garching",
+      "title": "Tag der offenen Tür Forschungscampus Garching - TUM",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-03 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.nat.tum.de/nat/aktuelles/article/tag-der-offenen-tuer-am-forschungscampus-garching/",
+      "title": "Tag der offenen Tür am Forschungscampus Garching am 3 ...",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-09-28 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.ipp.mpg.de/offenetuer26",
+      "title": "Tag der offenen Tür und Maustag im IPP Garching | Max-Planck ...",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-03 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.mpp.mpg.de/tag-der-offenen-tuer-2026",
+      "title": "Tag der offenen Tür 2026 | Max Planck Institut für Physik",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-03 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.ipp.mpg.de/offenetuer24",
+      "title": "Tag der offenen Tür im IPP Garching | Max-Planck-Institut für ...",
+      "reason": "past_event",
+      "detail": "Event ended on 2024-10-03 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/ATSWSgVmDaRvayZdIAGB5YoURcfslpoK1KN92mFdgyM5cosEHYd7QBRYAFCziO6YSaAIesLydRG_xlauGWIezaxsDnkhDE7b5u_PX9gbY9XtGADB8KSJ0F-a_m-T7iwJxPf2cp-31NBGkkBoHRvZey956p77Ki0SuydRg3HDwnpLoK-ZVr0pIgY0kO2F9PfJajiGlNZDsEZyQdlKFFFyOg02pFn8EmL05Ya4frIWrBoO",
+      "title": "Open House Research Campus Garching - TUM",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-08-10 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/ATSWSgVmDaRvayZdIAGB5YoURcfslpoK1KN92mFdhE76pgAk-O3ur_s_DbXssl-jMpWHpocztjei-01Xm2H41-Vr3iA2dUCPPO0s-qkDAYgYrj76i5RiSF-glmj2_RiaGJc2IDrKrSV9hyNIO9EZt6ivZwDzXvHNgIObopM1sgQiYIF-A2gT7Ukeiu3bzv-yfwt-ZWDx88eR8Us3ucjXNMM7qecBIII5NxgCWi6xksRyCMJgO8RepNSY26KIRMMwAc-2qf1OJcbQf2lZ5J6vjytyFR91qiv5S5Km5-V2wCWLMzidSCiNBoC_w_-qBGLtXhSoHWXZULtF_y0szVniAQ",
+      "title": "Tag der offenen Tür Forschungscampus Garching - TUM",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-04-10 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10gbtQGJAZyPa7hEvbVgWjCvqiZli-Go16uuzNmggSqAyz51ONWyLmxpo1APHQAujinU3zAlYS7DGpeVqO96f1ewYq78Dssebe_0VIzzA7uFWYce4ly5-lixe6g-_DbO4KV0hp_pMW45WB9G5mTJFvBhCbfuXh9WX_IJOJg436Hu2zDQ",
+      "title": "Kanalisation – München Wiki",
+      "reason": "past_event",
+      "detail": "Event ended on 2025-02-14 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10hGTgaNn6o8GCrvSxTbWENchAud09KV6adRo3rNeYsbHE0ZxpMrXBkS7y6HgN6-b4MjctydlHHpMKD0EQcoqYfZzJOAf2s0HAwJBPOMoFHWQNtqzjokEHMQbOn7hmirWomoKgGM0PvBYR363av3DUBZsWkDCRuzofHLZS640hdEsImm7hyuJu_BOwKBgCuXN_Gs3LbiXEwU2uFnKDtw_MLsbGd8cOVtXAbSFBoy1rb_dUnBFGAYyT0Y6_yPCiehts8ZVBcAjLPXTk-LkxikcQAcPcjDOjrKn8ZxfrkSWuNdfgdH5lXFnJJr0F",
+      "title": "Münchner Stadtentwässerung feiert Jubiläum: Klärwerk im Norden reinigt Abwasser seit hundert Jahren",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-03-02 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10hfRQhJX61V4gidr3ir0BeM4rBKRTCpdNo9OGhLLFFzzUbeIcP3_lSBGaqqVmfv3AR7oysu7rzf-XfFtPc68f7BbSQFeSUueQimmqShJWmxh8M3H7l8w-xcxno3qj59HpgzUojIbAMyfL-uRzV36-aPATlQ1fTKRCFFB0aB_N_huNpqtkXB9ycGp-hsOHeGn1MBId29lIBg",
+      "title": "Offene Türen im Klärwerk: Einblicke in die Abwasserreinigung",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-08-17 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10idbh_K5VJoxl3-J-Hmj84PdTnqV7ShfScoiXiq4MbZOvg7Jj5LWxQ_il7A406XnInoWQrEl3aM4d-XsHQOBDflQ-bORHyauKneO1toAh6zDYf-E26FgVyTZM9qBM0XQFrNqilH1_a1k9L-IFgZ_wR7OnRMPLijFW2-tt78ouySnhPgtiYC0ZsAVHONVnYmA71f2gBPcBACjKzGtounit5PgSyu87G_Y-bXK7h1Rckv_gbgVwD1oR12tscPgP",
+      "title": "Stadtentwässerung: Tag der offenen Tür in der Hebenstreitstraße - muenchen.de - Das offizielle Stadtportal muenchen.de",
+      "reason": "past_event",
+      "detail": "Event ended on 2025-07-02 (before 2026-12-19)"
+    },
+    {
+      "url": "/go/v1/ARwAfBAU5xSsayZdIAGz1PQsHgq5BJ-TKLbhav10ihpKkxTj2Uxccb8OmjCSF70NnMZDR5XvDk4l2_mWtpSL9EZy0XxNje5f9g5RUKn9p9tcw3aA8mK54DvfGyN0ssdstyvN5X1d-tKgFhfMfZAETRhLAs2fsUffc0fCycA21HDvv6rz9i6ptjJqy8JJWZM9NSsbTBiCI7eDEbUNovs8eCXgC5J7y1zasLmYeQNHIpIhLK7i6vKQyJ3CU6jw731bCUDv5Pw0KYTRe1q5ZcdO0fGc_fCZ6LNo-rzNml8j-Gc2PEbxuJL9tMGasn8FkXFGVff-baVHfxQmLAY",
+      "title": "München: Tag der offenen Tür bei den Stadtwerken – 125-jähriges Jubiläum",
+      "reason": "past_event",
+      "detail": "Event ended on 2024-06-25 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.blfd.bayern.de/blfd/veranstaltungen/tag-des-offenen-denkmals-2026-muenchen/index.html",
+      "title": "Tag des offenen Denkmals® 2026: Alte Münze München",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-09-13 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.sueddeutsche.de/muenchen/tag-der-archive-2026-muenchen-ausstellungen-li.3385888",
+      "title": "Tag der Archive 2026: Ausstellungen und Führungen in und um ...",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-03-03 (before 2026-12-19)"
+    },
+    {
+      "url": "https://muc-blog.com/tueren-auf-mit-der-maus-muenchen-2026/",
+      "title": "Türen auf mit der Maus 2026 in München & Umland: Diese Orte ...",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-09-28 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.stbam2.bayern.de/",
+      "title": "Staatliches Bauamt München 2 (StBA M2)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-03-27 (before 2026-12-19)"
+    },
+    {
+      "url": "https://studiob-landscape.com/",
+      "title": "studio B Landschaftsarchitektur",
+      "reason": "past_event",
+      "detail": "Event ended on 2017-11-10 (before 2026-12-19)"
     }
   ]
 }
