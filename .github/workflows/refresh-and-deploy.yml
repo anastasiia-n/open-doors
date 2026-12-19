@@ -102,7 +102,7 @@ jobs:
           fi
           for CITY in $TARGET_CITIES; do
             echo "=== Refreshing city: ${CITY} ==="
-            python3 -m collector \
+            python3 -u -m collector \
               --city "$CITY" \
               --provider free \
               --allow-nominatim \
@@ -201,6 +201,7 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "chore(data): refresh Open Doors ($HEALTH_SUMMARY)"
+            git pull --rebase --autostash origin main
             git push
           fi
 

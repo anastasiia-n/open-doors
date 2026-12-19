@@ -355,20 +355,27 @@ def _init_llm_extractor(
     return None, "rule_based_fallback"
 
 
+def _log_progress(verbose: bool, message: str) -> None:
+    if verbose:
+        print(message, flush=True)
+
+
 def _extract_candidates(
     raw_candidates: list[RawCandidate],
     city: CityConfig,
     from_date: date,
     horizon_days: int,
     llm: Optional[GeminiExtractor],
+    verbose: bool = False,
 ) -> tuple[list[Event], list[RecurringTour], list[RejectedCandidate], dict[str, tuple[str, int]]]:
     """Route raw candidates through concrete adapters, recurring-tour verification, and event extraction."""
     extracted_events: list[Event] = []
     extracted_tours: list[RecurringTour] = []
     rejected: list[RejectedCandidate] = []
     adapter_counts: dict[str, tuple[str, int]] = {}
+    total = len(raw_candidates)
 
-    for cand in raw_candidates:
+    for idx, cand in enumerate(raw_candidates, start=1):
         adapter_name = detect_concrete_adapter(cand, city_config=city)
         if adapter_name is not None:
             adapted_events = extract_concrete_events_via_adapter(cand, city_config=city)
@@ -383,6 +390,18 @@ def _extract_candidates(
                 elif tour_rej is not None and not adapted_events:
                     rejected.append(tour_rej)
             if adapted_events or cand.schedule_hint in ("recurring", "both"):
+                if verbose and (idx % 25 == 0 or idx == total):
+                    llm_note = (
+                        f" | Gemini: {llm.calls_made} calls, {llm.cache_hits} cache hits, "
+                        f"{llm.prefilter_skips} prefilter skips"
+                        if llm
+                        else ""
+                    )
+                    _log_progress(
+                        verbose,
+                        f"  ... {idx}/{total} candidates -> {len(extracted_events)} events, "
+                        f"{len(extracted_tours)} tours, {len(rejected)} rejected{llm_note}",
+                    )
                 continue
 
         if cand.schedule_hint == "recurring":
@@ -391,6 +410,18 @@ def _extract_candidates(
                 extracted_tours.append(tour)
             elif tour_rej is not None:
                 rejected.append(tour_rej)
+            if verbose and (idx % 25 == 0 or idx == total):
+                llm_note = (
+                    f" | Gemini: {llm.calls_made} calls, {llm.cache_hits} cache hits, "
+                    f"{llm.prefilter_skips} prefilter skips"
+                    if llm
+                    else ""
+                )
+                _log_progress(
+                    verbose,
+                    f"  ... {idx}/{total} candidates -> {len(extracted_events)} events, "
+                    f"{len(extracted_tours)} tours, {len(rejected)} rejected{llm_note}",
+                )
             continue
 
         evt, rej = extract_event_from_candidate(
@@ -406,20 +437,31 @@ def _extract_candidates(
                 tour, _ = extract_recurring_tour_from_candidate(cand, city_config=city)
                 if tour is not None:
                     extracted_tours.append(tour)
-            continue
-
-        # Undated pages may still describe an active year-round behind-the-scenes tour
-        # (e.g., Staatsoper or Munich Airport); postponed/TBD one-off events remain rejected.
-        if cand.schedule_hint == "both" or (rej is not None and rej.reason == "no_explicit_date"):
+        elif cand.schedule_hint == "both" or (rej is not None and rej.reason == "no_explicit_date"):
+            # Undated pages may still describe an active year-round behind-the-scenes tour
+            # (e.g., Staatsoper or Munich Airport); postponed/TBD one-off events remain rejected.
             tour, tour_rej = extract_recurring_tour_from_candidate(cand, city_config=city)
             if tour is not None:
                 extracted_tours.append(tour)
-                continue
-            if tour_rej is not None and tour_rej.reason == "no_public_tours":
+            elif tour_rej is not None and tour_rej.reason == "no_public_tours":
                 rejected.append(tour_rej)
-                continue
-        if rej is not None:
+            elif rej is not None:
+                rejected.append(rej)
+        elif rej is not None:
             rejected.append(rej)
+
+        if verbose and (idx % 25 == 0 or idx == total):
+            llm_note = (
+                f" | Gemini: {llm.calls_made} calls, {llm.cache_hits} cache hits, "
+                f"{llm.prefilter_skips} prefilter skips"
+                if llm
+                else ""
+            )
+            _log_progress(
+                verbose,
+                f"  ... {idx}/{total} candidates -> {len(extracted_events)} events, "
+                f"{len(extracted_tours)} tours, {len(rejected)} rejected{llm_note}",
+            )
 
     return extracted_events, extracted_tours, rejected, adapter_counts
 
@@ -525,9 +567,15 @@ def run_collector(
     health_alert_path: Optional[str | Path] = None,
     failure_threshold: int = 2,
     force_publish: bool = False,
+    verbose: bool = False,
 ) -> dict[str, Any]:
     """Execute the full discovery, extraction, verification, health-guard, and reporting pipeline."""
     queries = build_discovery_queries(city, from_date, horizon_days, rotation_slot=rotation_slot)
+    _log_progress(
+        verbose,
+        f"[{city.name_en}] Step 1/4: Fetching {len(city.direct_sources)} direct sources "
+        f"+ {len(queries)} discovery queries ({provider.name})...",
+    )
     raw_candidates = provider.search(queries, max_results_per_query=max_results_per_query)
 
     out_path = Path(output_path)
@@ -535,14 +583,24 @@ def run_collector(
     llm, extractor_mode = _init_llm_extractor(
         use_llm, gemini_model, llm_cache_path, gemini_interval
     )
+    _log_progress(
+        verbose,
+        f"[{city.name_en}] Step 2/4: Extracting {len(raw_candidates)} candidates "
+        f"(extractor={extractor_mode})...",
+    )
 
     extracted_events, extracted_tours, rejected, adapter_counts = _extract_candidates(
-        raw_candidates, city, from_date, horizon_days, llm
+        raw_candidates, city, from_date, horizon_days, llm, verbose=verbose
     )
 
     from cities import try_get_city_plugin
 
     plugin = try_get_city_plugin(city.slug)
+    _log_progress(
+        verbose,
+        f"[{city.name_en}] Step 3/4: Geocoding & verifying {len(extracted_events)} events "
+        f"+ {len(extracted_tours)} tours...",
+    )
     geocoder = CachedGeocoder(
         cache_path=geocode_cache_path,
         allow_network=allow_nominatim,
@@ -699,12 +757,18 @@ def main(argv: Optional[list[str]] = None) -> int:
         health_alert_path=paths["health_alert"],
         failure_threshold=args.failure_threshold,
         force_publish=args.force_publish,
+        verbose=True,
     )
 
     stats = payload["stats"]
     print(
         f"[{city.name_en}] Window {payload['window']['from_date']} -> {payload['window']['to_date']} "
         f"(<= {city.radius_km:.1f} km)"
+    )
+    print(
+        f"Extractor: {stats['extractor_mode']} "
+        f"(llm_calls={stats['llm_calls_made']}, cache_hits={stats['llm_cache_hits']}, "
+        f"prefilter_skips={stats['llm_prefilter_skips']})"
     )
     print(
         f"Candidates: {stats['raw_candidates']} raw -> "
