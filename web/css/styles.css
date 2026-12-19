@@ -1,0 +1,10 @@
+/* Open Doors — Stylesheet Manifest (exact cascade order)
+ * Note: web/index.html links these modules directly for parallel loading without FOUC;
+ * this file is retained as a backward-compatible entrypoint.
+ */
+@import url("./base.css");
+@import url("./filters.css");
+@import url("./calendar.css");
+@import url("./views.css");
+@import url("./season_radar.css");
+@import url("./responsive.css");

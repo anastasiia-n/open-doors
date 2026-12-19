@@ -1,0 +1,405 @@
+/* ==========================================================================
+   12-Month Season Radar View & Calendar Teaser
+   ========================================================================== */
+
+.radar-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.radar-horizon {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.25rem 1.2rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.radar-horizon__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.radar-horizon__title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.4rem;
+  line-height: 1.2;
+  color: var(--ink-primary);
+}
+
+.radar-horizon__sub {
+  margin: 0.28rem 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  max-width: 68ch;
+}
+
+.radar-horizon__meta {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.radar-peak-note {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--terracotta-dark);
+  background: var(--terracotta-soft);
+  padding: 0.26rem 0.65rem;
+  border-radius: var(--radius-pill);
+}
+
+.radar-months-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.radar-month-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.38rem;
+  min-height: 82px;
+  padding: 0.55rem 0.35rem 0.5rem;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  background: var(--bg-page);
+  color: var(--ink-primary);
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease, transform 0.12s ease,
+    box-shadow 0.14s ease;
+}
+
+.radar-month-btn:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-subtle);
+  transform: translateY(-1px);
+}
+
+.radar-month-btn.is-peak {
+  background: #fdf6f3;
+  border-color: #ecc9bd;
+}
+
+.radar-month-btn.is-peak:hover {
+  background: var(--terracotta-soft);
+  border-color: var(--terracotta);
+}
+
+.radar-month-btn.is-quiet {
+  opacity: 0.72;
+}
+
+.radar-month-btn.is-now {
+  border-color: var(--bavarian);
+  box-shadow: inset 0 0 0 1px var(--bavarian);
+}
+
+.radar-month-btn.is-selected,
+.radar-month-btn.is-peak.is-selected {
+  background: var(--bavarian);
+  border-color: var(--bavarian);
+  color: #ffffff;
+  opacity: 1;
+  box-shadow: var(--shadow-sm);
+}
+
+.radar-month-btn.is-selected:hover,
+.radar-month-btn.is-peak.is-selected:hover {
+  background: var(--bavarian-dark);
+  border-color: var(--bavarian-dark);
+  color: #ffffff;
+}
+
+.radar-month__top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  min-height: 28px;
+}
+
+.radar-month__name {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.radar-month__now {
+  font-size: 0.62rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.05rem 0.38rem;
+  border-radius: var(--radius-pill);
+  background: var(--terracotta);
+  color: #ffffff;
+  line-height: 1.25;
+}
+
+.radar-month-btn.is-selected .radar-month__now {
+  background: rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+}
+
+.radar-month__dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-height: 12px;
+}
+
+.radar-month__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--bavarian);
+}
+
+.radar-month-btn.is-peak .radar-month__dot {
+  background: var(--terracotta);
+}
+
+.radar-month-btn.is-selected .radar-month__dot {
+  background: #ffffff;
+}
+
+.radar-month__quiet {
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1;
+}
+
+.radar-month-btn.is-selected .radar-month__quiet {
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.radar-month__count {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.radar-month-btn.has-anchors .radar-month__count {
+  color: var(--ink-secondary);
+}
+
+.radar-month-btn.is-selected .radar-month__count {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.radar-active-filter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.65rem 1rem;
+  background: var(--bavarian-soft);
+  border: 1px solid #c2d7ec;
+  border-radius: var(--radius-md);
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--bavarian-dark);
+}
+
+.radar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+  gap: 1rem;
+}
+
+.radar-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.1rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.14s ease, box-shadow 0.14s ease;
+}
+
+.radar-card:hover {
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow-md);
+}
+
+.radar-card__top {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.radar-month-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-pill);
+  background: var(--bavarian);
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.radar-month-tag--sm {
+  font-size: 0.69rem;
+  padding: 0.16rem 0.5rem;
+}
+
+.badge--radar-confirmed {
+  background: #e6f5ec;
+  color: #166534;
+}
+
+.badge--radar-expected {
+  background: var(--amber-soft);
+  color: var(--amber);
+}
+
+.badge--cadence {
+  background: var(--bg-subtle);
+  color: var(--ink-secondary);
+}
+
+.radar-card__timing {
+  margin: 0.15rem 0 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
+.radar-card__title {
+  margin: 0.05rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  line-height: 1.28;
+  color: var(--ink-primary);
+}
+
+.radar-card__de {
+  margin: 0;
+  font-size: 0.79rem;
+  color: var(--ink-muted);
+  font-style: italic;
+}
+
+.radar-card__hook {
+  margin: 0.15rem 0 0.1rem;
+  font-size: 0.88rem;
+  color: var(--ink-secondary);
+  line-height: 1.48;
+}
+
+.radar-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.15rem;
+}
+
+.radar-highlight-chip {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  padding: 0.18rem 0.52rem;
+  line-height: 1.3;
+}
+
+.radar-watch-box {
+  margin-top: 0.35rem;
+  padding: 0.62rem 0.8rem;
+  background: #fcfaf5;
+  border: 1px solid var(--border-subtle);
+  border-left: 3px solid var(--terracotta);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+}
+
+.radar-watch-box__head {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+}
+
+.radar-watch-box__label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--terracotta-dark);
+}
+
+.radar-watch-box__date {
+  color: var(--ink-primary);
+  font-weight: 700;
+}
+
+.radar-watch-box__lead {
+  font-size: 0.76rem;
+  color: var(--ink-muted);
+}
+
+.radar-watch-box__note {
+  margin: 0.25rem 0 0;
+  font-size: 0.8rem;
+  color: var(--ink-secondary);
+  line-height: 1.42;
+}
+
+.radar-card__actions {
+  margin-top: auto;
+  padding-top: 0.6rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+/* Compact Calendar Teaser Strip */
+.radar-teaser-strip {
+  margin-top: 1.1rem;
+  padding-top: 1.1rem;
+  border-top: 1px dashed var(--border-strong);
+}
+
+.radar-teaser-strip__head {
+  align-items: center;
+}
+
+.radar-teaser-card__hook {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.radar-teaser-card__watch {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  font-size: 0.77rem;
+  color: var(--ink-secondary);
+  margin-top: 0.15rem;
+}
+
+.radar-teaser-card__watch strong {
+  color: var(--terracotta-dark);
+}

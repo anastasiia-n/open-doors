@@ -1,0 +1,3134 @@
+{
+  "schema_version": "1.2",
+  "generated_at": "2026-12-19T09:19:17+00:00",
+  "city": {
+    "slug": "munich",
+    "name_de": "München",
+    "name_en": "Munich",
+    "center_name": "Marienplatz",
+    "center_lat": 48.1372,
+    "center_lon": 11.5756,
+    "radius_km": 30.0
+  },
+  "window": {
+    "from_date": "2026-12-19",
+    "to_date": "2027-03-19",
+    "horizon_days": 90
+  },
+  "stats": {
+    "queries_planned": 12,
+    "raw_candidates": 200,
+    "extracted_candidates": 70,
+    "verified_events": 34,
+    "verified_one_off_events": 2,
+    "verified_recurring_instance_events": 32,
+    "extracted_recurring_tours": 20,
+    "verified_recurring_tours": 20,
+    "preserved_recurring_tours": 0,
+    "rejected_candidates": 199,
+    "rejection_breakdown": {
+      "not_open_doors_event": 134,
+      "no_explicit_date": 30,
+      "beyond_horizon": 14,
+      "past_event": 19,
+      "outside_radius": 1,
+      "long_running_exhibition": 1
+    },
+    "provider": "free_composite",
+    "extractor_mode": "rule_based_fallback",
+    "llm_calls_made": 0,
+    "llm_cache_hits": 0,
+    "llm_prefilter_skips": 0,
+    "publish_allowed": true,
+    "health_summary": "55/56 sources healthy · 1 source(s) failing >= 2 runs"
+  },
+  "events": [
+    {
+      "id": "evt_20261219_f48049ff5ada",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Guided Tour",
+      "summary_de": "80-minütiger Blick hinter die Kulissen des Residenztheaters am 2026-12-19 (15:00–16:20 Uhr): Große Bühne, Bühnenmaschinerie, Seitenbühnen, Schuhfundus, Schneiderei, Requisite und Maske. Tickets ca. 10 € (erm. 5 €).",
+      "summary_en": "80-minute backstage guided tour at Residenztheater Munich on 2026-12-19 (15:00–16:20): main stage, stage machinery, wings, costume tailoring, props, and makeup workshop. Advance ticket (~10 €) required.",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_ecfa7b054828",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20261220_0183e580b27f",
+      "title_de": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "title_en": "DomagkAteliers – Monthly Open Studios Sunday & Guided Tours",
+      "summary_de": "Kunstsonntag mit Führungen und Gespräch // 20.12.2026 in Europas größter Ateliergemeinschaft (Domagkstraße 33, 80807 München): Offene Künstlerateliers, Führungen und Gespräche in der ehemaligen Funkkaserne.",
+      "summary_en": "Open artist studios, guided tours, and artist talks at DomagkAteliers (former Funkkaserne barracks, Munich) on 2026-12-20.",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "DomagkAteliers (Halle 50)",
+      "address": "Domagkstraße 33, 80807 München",
+      "city": "München",
+      "lat": 48.1846,
+      "lon": 11.5993,
+      "distance_km": 5.6,
+      "categories": [
+        "city_wide_open_event",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "source_urls": [
+        "https://www.domagkateliers.com/veranstaltung-uebersicht"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270110_7b050d3f4911",
+      "title_de": "MVG Museum München – Öffnungstag",
+      "title_en": "MVG Museum Munich – Public Open Sunday",
+      "summary_de": "Öffnungstag im MVG Museum (Ständlerstraße 20, 81549 München) am 2027-01-10 von 11:00 bis 17:00 Uhr: historische Trams, Busse, U-Bahn-Exponate und Fahrsimulatoren.",
+      "summary_en": "Scheduled public open Sunday at MVG Museum (Munich) on 2027-01-10 from 11:00 to 17:00: explore historic trams, buses, U-Bahn exhibits, and driving simulators.",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "venue_name": "MVG Museum München",
+      "address": "Ständlerstraße 20, 81549 München",
+      "city": "München",
+      "lat": 48.1003,
+      "lon": 11.6132,
+      "distance_km": 5.0,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "source_urls": [
+        "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_f0d02e8ed8df",
+      "sector": "aviation_transit"
+    },
+    {
+      "id": "evt_20270113_682a34287be2",
+      "title_de": "Bayerischer Landtag (Maximilianeum) – Abendführung für Einzelbesucher",
+      "title_en": "Bavarian Parliament (Maximilianeum) – Public Evening Guided Tour",
+      "summary_de": "Öffentliche Abendführung für Einzelpersonen durch das historische Maximilianeum und den Bayerischen Landtag am 2027-01-13 (17:30–19:00 Uhr). Eintritt frei; Online-Anmeldung öffnet 14 Tage vor dem Termin (Ausweispflicht).",
+      "summary_en": "Free public evening guided tour inside Munich's historic Maximilianeum and Bavarian Parliament on 2027-01-13 (17:30–19:00). Online registration opens 14 days in advance; valid photo ID required.",
+      "start_date": "2027-01-13",
+      "end_date": "2027-01-13",
+      "start_time": "17:30",
+      "end_time": "19:00",
+      "venue_name": "Bayerischer Landtag (Maximilianeum)",
+      "address": "Max-Planck-Straße 1, 81675 München",
+      "city": "München",
+      "lat": 48.1364,
+      "lon": 11.5944,
+      "distance_km": 1.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/",
+      "source_urls": [
+        "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_065ea83e482c",
+      "sector": "emergency_civic"
+    },
+    {
+      "id": "evt_20270116_6aab5f4eba11",
+      "title_de": "Vom Museum Mensch und Natur zum Naturkundemuseum Bayern – mit Museumsleiter Dr. Michael Apel (MVHS)",
+      "title_en": "Vom Museum Mensch und Natur zum Bavarian Natural History Museum – mit Museumsleiter Dr. Michael Apel (MVHS)",
+      "summary_de": "In dem Areal zwischen Schloss und Botanischem Garten entsteht das neue Naturkundemuseum Bayern: eine Ausstellungs- und Kommunikationsplattform, die Konzepte des beliebten Museums Mensch und Natur in neuer Form weiterdenkt. Bis das neue Museum fertiggestellt ist, bleibt das Museum Mensch und Natur geöffnet. Museumsleiter Dr. Michael Apel erzählt die Geschicht Gebühr: 7,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X316140) at Neues Naturkundemuseum Bayern (Nymphenburg) (Munich) on 2027-01-16 (starting 10:30). MVHS fee: 7,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "start_time": "10:30",
+      "end_time": null,
+      "venue_name": "Neues Naturkundemuseum Bayern (Nymphenburg)",
+      "address": "Menzinger Straße 67, 80638 München",
+      "city": "München",
+      "lat": 48.1618,
+      "lon": 11.503,
+      "distance_km": 6.0,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/vom-museum-mensch-und-natur-zum-naturkundemuseum-bayern-mit-museumsleiter-dr-michael-apel-460-C-X316140",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/vom-museum-mensch-und-natur-zum-naturkundemuseum-bayern-mit-museumsleiter-dr-michael-apel-460-C-X316140"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "science_research"
+    },
+    {
+      "id": "evt_20270116_abd212a2886c",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Guided Tour",
+      "summary_de": "80-minütiger Blick hinter die Kulissen des Residenztheaters am 2027-01-16 (15:00–16:20 Uhr): Große Bühne, Bühnenmaschinerie, Seitenbühnen, Schuhfundus, Schneiderei, Requisite und Maske. Tickets ca. 10 € (erm. 5 €).",
+      "summary_en": "80-minute backstage guided tour at Residenztheater Munich on 2027-01-16 (15:00–16:20): main stage, stage machinery, wings, costume tailoring, props, and makeup workshop. Advance ticket (~10 €) required.",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_ecfa7b054828",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270118_dab24af0a5be",
+      "title_de": "Feierabend-Führung durch den Gasteig HP8",
+      "title_en": "After-Work Behind-the-Scenes Tour of Gasteig HP8",
+      "summary_de": "Feierabend-Führung durch den Gasteig HP8 im denkmalgeschützten Industriedenkmal Halle E und der Isarphilharmonie (Hans-Preißinger-Straße 8, 81379 München) am 2027-01-18 ab 18:00 Uhr.",
+      "summary_en": "Behind-the-scenes guided tour of Gasteig HP8 (historic 1926 Halle E & Isarphilharmonie, Munich) on 2027-01-18 at 18:00.",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue_name": "Gasteig HP8 (Halle E & Isarphilharmonie)",
+      "address": "Hans-Preißinger-Straße 8, 81379 München",
+      "city": "München",
+      "lat": 48.1112,
+      "lon": 11.5522,
+      "distance_km": 3.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/",
+      "source_urls": [
+        "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
+      ],
+      "confidence_score": 0.94,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_505df88b3259",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270120_fbe6ea9f92fb",
+      "title_de": "Geschichte original und digital – Führung im Archiv des Erzbistums München und Freising (MVHS)",
+      "title_en": "Geschichte original und digital – Guided Tour at Archiv des Erzbistums Munich und Freising (MVHS)",
+      "summary_de": "Vom Mittelalter bis in die 1960er Jahre reichen die historischen Dokumente, die im Archiv des Erzbistums München und Freising verwahrt werden. Obwohl alle aus Zwecken der kirchlichen Verwaltung erwachsen, erlauben sie doch vielfältige Einblicke in das Leben der Menschen vergangener Epochen. Auch die Geschichte Münchens und die zahlloser Münchnerinnen und Mün Gebühr: 5,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X121860) at Archiv des Erzbistums München und Freising (Munich) on 2027-01-20 (starting 16:00). MVHS fee: 5,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "start_time": "16:00",
+      "end_time": null,
+      "venue_name": "Archiv des Erzbistums München und Freising",
+      "address": "Karmeliterstraße 1, 80333 München",
+      "city": "München",
+      "lat": 48.1394,
+      "lon": 11.5707,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/geschichte-original-und-digital/fuehrung-im-archiv-des-erzbistums-muenchen-und-freising-460-C-X121860",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/geschichte-original-und-digital/fuehrung-im-archiv-des-erzbistums-muenchen-und-freising-460-C-X121860"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "science_research"
+    },
+    {
+      "id": "evt_20270121_fe0a1fdf9b1e",
+      "title_de": "HaidBräu (MVHS)",
+      "title_en": "HaidBräu (MVHS)",
+      "summary_de": "In der inklusiven AWO-Brauerei HaidBräu wird nach traditioneller Handwerkskunst gebraut. Es werden ausschließlich hochwertige Zutaten von ausgewählten regionalen Produzenten verwendet, das Bier ist unfiltriert und es werden keine Zusatzstoffe zur Haltbarmachung verwendet. Die Führung gibt einen Einblick in diese besondere Brauerei, anschließend sind die Teil Gebühr: 23,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X122445) at HaidBräu (AWO-Brauerei Fröttmaning) (Munich) on 2027-01-21 (starting 18:00). MVHS fee: 23,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue_name": "HaidBräu (AWO-Brauerei Fröttmaning)",
+      "address": "80939 München-Fröttmaning",
+      "city": "München",
+      "lat": 48.2121,
+      "lon": 11.6177,
+      "distance_km": 8.9,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/haidbraeu-460-C-X122445",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/haidbraeu-460-C-X122445"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "brewery_food"
+    },
+    {
+      "id": "evt_20270123_309c894a4713",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Guided Tour",
+      "summary_de": "80-minütiger Blick hinter die Kulissen des Residenztheaters am 2027-01-23 (15:00–16:20 Uhr): Große Bühne, Bühnenmaschinerie, Seitenbühnen, Schuhfundus, Schneiderei, Requisite und Maske. Tickets ca. 10 € (erm. 5 €).",
+      "summary_en": "80-minute backstage guided tour at Residenztheater Munich on 2027-01-23 (15:00–16:20): main stage, stage machinery, wings, costume tailoring, props, and makeup workshop. Advance ticket (~10 €) required.",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_ecfa7b054828",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270124_fb9b4306a0b1",
+      "title_de": "MVG Museum München – Öffnungstag",
+      "title_en": "MVG Museum Munich – Public Open Sunday",
+      "summary_de": "Öffnungstag im MVG Museum (Ständlerstraße 20, 81549 München) am 2027-01-24 von 11:00 bis 17:00 Uhr: historische Trams, Busse, U-Bahn-Exponate und Fahrsimulatoren.",
+      "summary_en": "Scheduled public open Sunday at MVG Museum (Munich) on 2027-01-24 from 11:00 to 17:00: explore historic trams, buses, U-Bahn exhibits, and driving simulators.",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "venue_name": "MVG Museum München",
+      "address": "Ständlerstraße 20, 81549 München",
+      "city": "München",
+      "lat": 48.1003,
+      "lon": 11.6132,
+      "distance_km": 5.0,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "source_urls": [
+        "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_f0d02e8ed8df",
+      "sector": "aviation_transit"
+    },
+    {
+      "id": "evt_20270127_3562effb1f0e",
+      "title_de": "Die Türkisch-Islamische Gemeinde zu München-Pasing e. V. Pasinger Moschee (MVHS)",
+      "title_en": "Die Türkisch-Islamische Gemeinde zu Munich-Pasing e. V. Pasinger Moschee (MVHS)",
+      "summary_de": "Das Moschee- und Kulturzentrum beherbergt eine muslimische Gemeinde mit Gebetsräumen, einem Frauen- und Jugendzentrum, Versammlungsräumen, Teestube und Räumen für das islamische Bestattungsritual. Unter der lichtdurchfluteten Dachkuppel liegt der kostbar mit Mosaikornamenten ausgestattete Gebetsraum. Vor der Führung erhalten Sie eine kurze Einführung in den  Gebühr: 10,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X125280) at Die Türkisch-Islamische Gemeinde zu München-Pasing e. V. Pasinger Moschee (Munich) on 2027-01-27 (starting 19:00). MVHS fee: 10,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-01-27",
+      "end_date": "2027-01-27",
+      "start_time": "19:00",
+      "end_time": null,
+      "venue_name": "Die Türkisch-Islamische Gemeinde zu München-Pasing e. V. Pasinger Moschee",
+      "address": "München-Pasing",
+      "city": "München",
+      "lat": 48.148,
+      "lon": 11.459,
+      "distance_km": 8.7,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/die-tuerkisch-islamische-gemeinde-zu-muenchen-pasing-e-v-pasinger-moschee-460-C-X125280",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/die-tuerkisch-islamische-gemeinde-zu-muenchen-pasing-e-v-pasinger-moschee-460-C-X125280"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270130_e95c9dadf89a",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Guided Tour",
+      "summary_de": "80-minütiger Blick hinter die Kulissen des Residenztheaters am 2027-01-30 (15:00–16:20 Uhr): Große Bühne, Bühnenmaschinerie, Seitenbühnen, Schuhfundus, Schneiderei, Requisite und Maske. Tickets ca. 10 € (erm. 5 €).",
+      "summary_en": "80-minute backstage guided tour at Residenztheater Munich on 2027-01-30 (15:00–16:20): main stage, stage machinery, wings, costume tailoring, props, and makeup workshop. Advance ticket (~10 €) required.",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_ecfa7b054828",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270201_362af7dd1e43",
+      "title_de": "Nothilfeeinrichtungen in öffentlichen Verkehrsmitteln und Polizeinotruf 110 (MVHS)",
+      "title_en": "Nothilfeeinrichtungen in öffentlichen Verkehrsmitteln und Polizeinotruf 110 (MVHS)",
+      "summary_de": "Wo finden Sie die Nothilfeeinrichtungen in öffentlichen Verkehrsmitteln und wie bedienen Sie diese? Wann dürfen oder müssen Sie den Polizeinotruf 110 wählen? Wie setzen Sie einen Notruf über Festnetz oder Mobiltelefon richtig ab? Die beiden Polizistinnen geben Ihnen einen Einblick in den polizeilichen Alltag und in die Einsatzzentrale 110 des Polizeipräsidiu Gebühr: 5,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X124723) at Nothilfeeinrichtungen in öffentlichen Verkehrsmitteln und Polizeinotruf 110 (Munich) on 2027-02-01 (starting 14:00). MVHS fee: 5,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-01",
+      "start_time": "14:00",
+      "end_time": null,
+      "venue_name": "Nothilfeeinrichtungen in öffentlichen Verkehrsmitteln und Polizeinotruf 110",
+      "address": "München-Sendling",
+      "city": "München",
+      "lat": 48.119,
+      "lon": 11.54,
+      "distance_km": 3.3,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/nothilfeeinrichtungen-in-oeffentlichen-verkehrsmitteln-und-polizeinotruf-110-460-C-X124723",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/nothilfeeinrichtungen-in-oeffentlichen-verkehrsmitteln-und-polizeinotruf-110-460-C-X124723"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "emergency_civic"
+    },
+    {
+      "id": "evt_20270201_697297265673",
+      "title_de": "Besuch der YOANDA Kaffeerösterei im Pasinger Viktualienmarkt (MVHS)",
+      "title_en": "Besuch der YOANDA Kaffeerösterei im Pasinger Viktualienmarkt (MVHS)",
+      "summary_de": "\"Unser Herz schlägt für qualitativ hochwertigen, nachhaltigen, fair gehandelten und inklusiv weiterverarbeiteten Kaffee\". Bei YOANDA arbeiten Menschen mit und ohne Behinderung zusammen. Seit Juli 2023 hat YOANDA einen Coffeeshop am Brunnen des Pasinger Viktualienmarktes und genau dort wollen wir Sie in die Welt des Kaffees entführen. Woher kommen die Bohnen, Gebühr: 25,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X125786) at YOANDA Kaffeerösterei im Pasinger Viktualienmarkt (Munich) on 2027-02-01 (starting 17:00). MVHS fee: 25,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-02-01",
+      "end_date": "2027-02-01",
+      "start_time": "17:00",
+      "end_time": null,
+      "venue_name": "YOANDA Kaffeerösterei im Pasinger Viktualienmarkt",
+      "address": "München-Pasing",
+      "city": "München",
+      "lat": 48.148,
+      "lon": 11.459,
+      "distance_km": 8.7,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/besuch-der-yoanda-kaffeeroesterei-im-pasinger-viktualienmarkt-460-C-X125786",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/besuch-der-yoanda-kaffeeroesterei-im-pasinger-viktualienmarkt-460-C-X125786"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "brewery_food"
+    },
+    {
+      "id": "evt_20270204_990f1fcdd3ba",
+      "title_de": "Korncraft – Die wahrscheinlich kleinste Brauerei Münchens (MVHS)",
+      "title_en": "Korncraft – Die wahrscheinlich kleinste Brewery Munich's (MVHS)",
+      "summary_de": "2019 gründete Andreas Wimmer im Keller seines Wohnhauses seine eigene Brauerei. Hier entstehen individuelle Biere ganz nach dem Motto: Klasse statt Masse. Der leidenschaftliche Brauer gewährt Einblick in seine Brauwerkstatt, bringt den Teilnehmenden den Brauvorgang näher und natürlich gibt es auch die Möglichkeit, die Biere der Brauerei zu verkosten (in der  Gebühr: 11,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X122448) at Korncraft Mikrobrauerei Feldmoching (Munich) on 2027-02-04 (starting 18:00). MVHS fee: 11,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-02-04",
+      "end_date": "2027-02-04",
+      "start_time": "18:00",
+      "end_time": null,
+      "venue_name": "Korncraft Mikrobrauerei Feldmoching",
+      "address": "80995 München-Feldmoching",
+      "city": "München",
+      "lat": 48.2141,
+      "lon": 11.5425,
+      "distance_km": 8.9,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/korncraft/die-wahrscheinlich-kleinste-brauerei-muenchens-460-C-X122448",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/korncraft/die-wahrscheinlich-kleinste-brauerei-muenchens-460-C-X122448"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "brewery_food"
+    },
+    {
+      "id": "evt_20270206_684d29c064f0",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Guided Tour",
+      "summary_de": "80-minütiger Blick hinter die Kulissen des Residenztheaters am 2027-02-06 (15:00–16:20 Uhr): Große Bühne, Bühnenmaschinerie, Seitenbühnen, Schuhfundus, Schneiderei, Requisite und Maske. Tickets ca. 10 € (erm. 5 €).",
+      "summary_en": "80-minute backstage guided tour at Residenztheater Munich on 2027-02-06 (15:00–16:20): main stage, stage machinery, wings, costume tailoring, props, and makeup workshop. Advance ticket (~10 €) required.",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_ecfa7b054828",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270210_fb41e1f3982b",
+      "title_de": "Der Neuhauser Trafo – ein Haus stellt sich vor (MVHS)",
+      "title_en": "Der Neuhauser Trafo – ein Haus stellt sich vor (MVHS)",
+      "summary_de": "Wir laden Sie herzlich zu einer Führung durch den Neuhauser Trafo ein. Entdecken Sie die vielfältigen Angebote und die Akteure, die diesen Ort prägen – von der Stadtbibliothek über die Geschichtswerkstatt, der Volkshochschule, das Alten- und Servicezentrum sowie das „Kultur im Trafo“. Erfahren Sie Spannendes über die Geschichte und Nutzung des Hauses sowie ü",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X125552) at Neuhauser Trafo (Munich) on 2027-02-10 (starting 14:00). Advance registration via mvhs.de required.",
+      "start_date": "2027-02-10",
+      "end_date": "2027-02-10",
+      "start_time": "14:00",
+      "end_time": null,
+      "venue_name": "Neuhauser Trafo",
+      "address": "Nymphenburger Straße 171a, 80634 München",
+      "city": "München",
+      "lat": 48.1582,
+      "lon": 11.5033,
+      "distance_km": 5.9,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/der-neuhauser-trafo-ein-haus-stellt-sich-vor-460-C-X125552",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/der-neuhauser-trafo-ein-haus-stellt-sich-vor-460-C-X125552"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270214_8e5e7c65db72",
+      "title_de": "MVG Museum München – Öffnungstag",
+      "title_en": "MVG Museum Munich – Public Open Sunday",
+      "summary_de": "Öffnungstag im MVG Museum (Ständlerstraße 20, 81549 München) am 2027-02-14 von 11:00 bis 17:00 Uhr: historische Trams, Busse, U-Bahn-Exponate und Fahrsimulatoren.",
+      "summary_en": "Scheduled public open Sunday at MVG Museum (Munich) on 2027-02-14 from 11:00 to 17:00: explore historic trams, buses, U-Bahn exhibits, and driving simulators.",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-14",
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "venue_name": "MVG Museum München",
+      "address": "Ständlerstraße 20, 81549 München",
+      "city": "München",
+      "lat": 48.1003,
+      "lon": 11.6132,
+      "distance_km": 5.0,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "source_urls": [
+        "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_f0d02e8ed8df",
+      "sector": "aviation_transit"
+    },
+    {
+      "id": "evt_20270218_c566a15657af",
+      "title_de": "Selber experimentieren im MaxLab – Von aktiven Nerven und schlauen Gehirnen (MVHS)",
+      "title_en": "Selber experimentieren im MaxLab – Von aktiven Nerven und schlauen Gehirnen (MVHS)",
+      "summary_de": "Im Schüler- und Besucherlabor der Max-Planck-Institute für biologische Intelligenz und für Biochemie am Campus Martinsried erleben Sie die Faszination naturwissenschaftlicher Forschung hautnah. Sie erhalten Einblick in die neurobiologischen Forschungsarbeiten der Institute. Neurobiologische Versuche vermitteln anschaulich, wie unser Gehirn arbeitet. Gehen Si Gebühr: 8,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X316182) at MaxLab – Max-Planck-Institute Martinsried (Planegg-Martinsried) on 2027-02-18 (starting 16:00). MVHS fee: 8,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-02-18",
+      "end_date": "2027-02-18",
+      "start_time": "16:00",
+      "end_time": null,
+      "venue_name": "MaxLab – Max-Planck-Institute Martinsried",
+      "address": "Am Klopferspitz 18, 82152 Planegg-Martinsried",
+      "city": "Planegg-Martinsried",
+      "lat": 48.1097,
+      "lon": 11.4596,
+      "distance_km": 9.1,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/selber-experimentieren-im-maxlab/von-aktiven-nerven-und-schlauen-gehirnen-460-C-X316182",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/selber-experimentieren-im-maxlab/von-aktiven-nerven-und-schlauen-gehirnen-460-C-X316182"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "science_research"
+    },
+    {
+      "id": "evt_20270219_4a5c81b183f6",
+      "title_de": "Atelierbesuch bei Jörg Herz – Wie entsteht eine Holzskulptur? (MVHS)",
+      "title_en": "Studio Visit with Jörg Herz – Wie entsteht eine Holzskulptur? (MVHS)",
+      "summary_de": "Der Münchner Künstler Jörg Herz führt Sie durch seine Atelierräume, gibt spannende Einblicke in sein Werk und zeigt, wie eine Holzskulptur entsteht – von der ersten Zeichnung bis zur fertigen Figur. Welche Rolle spielen Fichtenholz, Maserung und Proportion? Wie arbeitet man ausschließlich mit der Kettensäge – und was bedeutet es, dem Zufall Raum zu geben? Ei Gebühr: 8,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X123710) at Atelierbesuch bei Jörg Herz (Munich) on 2027-02-19 (starting 14:00). MVHS fee: 8,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "start_time": "14:00",
+      "end_time": null,
+      "venue_name": "Atelierbesuch bei Jörg Herz",
+      "address": "München-Berg am Laim",
+      "city": "München",
+      "lat": 48.126,
+      "lon": 11.632,
+      "distance_km": 4.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/atelierbesuch-bei-joerg-herz/wie-entsteht-eine-holzskulptur-460-C-X123710",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/atelierbesuch-bei-joerg-herz/wie-entsteht-eine-holzskulptur-460-C-X123710"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270219_0633d3594252",
+      "title_de": "Das Haus der Eigenarbeit (HEi) in Haidhausen – Offene Werkstätten, Werkzeugverleih, Treffpunkt u.v.m. (MVHS)",
+      "title_en": "Das Haus der Eigenarbeit (HEi) in Haidhausen – Open Workshops, Werkzeugverleih, Treffpunkt u.v.m. (MVHS)",
+      "summary_de": "Unweit des Ostbahnhofes verbirgt sich in einem Hinterhof ein ganz besonderer Ort der gelebten Nachhaltigkeit: das Haus der Eigenarbeit (HEi). Dieses Bürgerhaus mit offenen und professionell ausgestatteten Werkstätten lädt dazu ein, selbst handwerklich aktiv und kreativ zu werden und Dinge (unter fachkundiger Anleitung) selbst herzustellen oder zu reparieren.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X121890) at Haus der Eigenarbeit (HEi) (Munich) on 2027-02-19 (starting 17:00). Advance registration via mvhs.de required.",
+      "start_date": "2027-02-19",
+      "end_date": "2027-02-19",
+      "start_time": "17:00",
+      "end_time": null,
+      "venue_name": "Haus der Eigenarbeit (HEi)",
+      "address": "Wörthstraße 42, 81667 München",
+      "city": "München",
+      "lat": 48.1278,
+      "lon": 11.6012,
+      "distance_km": 2.2,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-haus-der-eigenarbeit-hei-in-haidhausen/offene-werkstaetten-werkzeugverleih-treffpunkt-u-v-m-460-C-X121890",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-haus-der-eigenarbeit-hei-in-haidhausen/offene-werkstaetten-werkzeugverleih-treffpunkt-u-v-m-460-C-X121890"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270220_dccdc1e41154",
+      "title_de": "Kino hinter den Kulissen - Führung durch das Rex-Kino in Laim – Auf Wunsch mit Übersetzung in die Gebärdensprache (MVHS)",
+      "title_en": "Kino Behind the Scenes - Guided Tour of Rex-Kino in Laim – Auf Wunsch mit Übersetzung in die Gebärdensprache (MVHS)",
+      "summary_de": "Das 1954 gegründete Kino ist eines der letzten Stadtteilkinos in München. Im Sommer 2016 wurde es umfangreich renoviert. Bei unserer Führung erhalten Sie einen Einblick in die neueste Projektions- und Audiotechnik und können sich selbst von dem Charme und dem besonderen Flair des Rex-Kinos überzeugen. Im Preis sind eine Tüte Popcorn sowie ein Softgetränk ent Gebühr: 10,00 €.",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X125725) at Rex-Filmtheater (Laim) (Munich) on 2027-02-20 (starting 10:00). MVHS fee: 10,00 €. Advance registration via mvhs.de required.",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "start_time": "10:00",
+      "end_time": null,
+      "venue_name": "Rex-Filmtheater (Laim)",
+      "address": "Agricolaplatz 1, 80687 München",
+      "city": "München",
+      "lat": 48.1388,
+      "lon": 11.4988,
+      "distance_km": 5.7,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/kino-hinter-den-kulissen-fuehrung-durch-das-rex-kino-in-laim/auf-wunsch-mit-uebersetzung-in-die-gebaerdensprache-460-C-X125725",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/kino-hinter-den-kulissen-fuehrung-durch-das-rex-kino-in-laim/auf-wunsch-mit-uebersetzung-in-die-gebaerdensprache-460-C-X125725"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270220_2f4cf7bac8a4",
+      "title_de": "Tag der offenen Tür 2027 - Biomedizinisches Centrum - LMU München",
+      "title_en": "Open Doors Day 2027 - Biomedizinisches Centrum - LMU Munich",
+      "summary_de": "Weitere Informationen finden Sie auf der Tag der offenen Tür Webseite .",
+      "summary_en": "Public open doors event at Biomedizinisches Centrum (BMC) der LMU München (Planegg-Martinsried) on 2027-02-20 from 10:00 to 16:00. Visitors can explore the venue and meet staff or hosts (no registration noted).",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "start_time": "10:00",
+      "end_time": "16:00",
+      "venue_name": "Biomedizinisches Centrum (BMC) der LMU München",
+      "address": "Großhaderner Str. 9, 82152 Planegg-Martinsried",
+      "city": "Planegg-Martinsried",
+      "lat": 48.112,
+      "lon": 11.474,
+      "distance_km": 8.0,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [],
+      "primary_source_url": "https://www.med.lmu.de/bmc/de/news/aktuelles/veranstaltungsuebersicht/veranstaltung/tag-der-offenen-tuer-2027-08514924.html",
+      "source_urls": [
+        "https://www.med.lmu.de/bmc/de/news/aktuelles/veranstaltungsuebersicht/veranstaltung/tag-der-offenen-tuer-2027-08514924.html"
+      ],
+      "confidence_score": 0.93,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "one_off",
+      "parent_tour_id": null,
+      "sector": "science_research"
+    },
+    {
+      "id": "evt_20270220_869cf8c5c9d6",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Guided Tour",
+      "summary_de": "80-minütiger Blick hinter die Kulissen des Residenztheaters am 2027-02-20 (15:00–16:20 Uhr): Große Bühne, Bühnenmaschinerie, Seitenbühnen, Schuhfundus, Schneiderei, Requisite und Maske. Tickets ca. 10 € (erm. 5 €).",
+      "summary_en": "80-minute backstage guided tour at Residenztheater Munich on 2027-02-20 (15:00–16:20): main stage, stage machinery, wings, costume tailoring, props, and makeup workshop. Advance ticket (~10 €) required.",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_ecfa7b054828",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270224_649a35dfcf86",
+      "title_de": "Das TUM Archiv – Zeitreise durch die Geschichte – Eine Führung durch die Bestände (MVHS)",
+      "title_en": "Das TUM Archiv – Zeitreise durch die Geschichte – Eine Guided Tour of Bestände (MVHS)",
+      "summary_de": "Das TUM Archiv sammelt und bewahrt Dokumente und Gegenstände zur Geschichte der Technischen Universität München seit 1868. Es enthält Urkunden, Briefe, Fotos, Filme, Zeichnungen, Medaillen und Objekte von Professor*innen, Studierenden und Mitarbeitenden. Dieser Wissensspeicher hält die Vergangenheit lebendig, macht die Bestände zugänglich und unterstützt wel",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X121852) at TUM Archiv (Maxvorstadt) (Munich) on 2027-02-24 (starting 16:30). Advance registration via mvhs.de required.",
+      "start_date": "2027-02-24",
+      "end_date": "2027-02-24",
+      "start_time": "16:30",
+      "end_time": null,
+      "venue_name": "TUM Archiv (Maxvorstadt)",
+      "address": "Arcisstraße 21, 80333 München",
+      "city": "München",
+      "lat": 48.1469,
+      "lon": 11.5681,
+      "distance_km": 1.2,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-tum-archiv-zeitreise-durch-die-geschichte/eine-fuehrung-durch-die-bestaende-460-C-X121852",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-tum-archiv-zeitreise-durch-die-geschichte/eine-fuehrung-durch-die-bestaende-460-C-X121852"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "science_research"
+    },
+    {
+      "id": "evt_20270226_c5db46b66c80",
+      "title_de": "Das FWU - Institut für Film und Bild in Wissenschaft und Unterricht (MVHS)",
+      "title_en": "Das FWU - Institut für Film und Bild in Wissenschaft und Unterricht (MVHS)",
+      "summary_de": "Das FWU in Grünwald ist das Medieninstitut der 16 Bundesländer. Es blickt auf eine 75-jährige Geschichte zurück, die Kompetenz unterstreicht und zu Innovationen verpflichtet. Das FWU hat zwei Geschäftsbereiche, die Medienproduktion von hochwertigen Filmen und Arbeitsmaterialien für den Schulunterricht und den Bereich Mediendienste. Durch die Digitalisierung ",
+      "summary_en": "Public behind-the-scenes guided tour via Munich Adult Education Center (MVHS X123840) at FWU – Institut für Film und Bild (Grünwald) (Grünwald) on 2027-02-26 (starting 15:00). Advance registration via mvhs.de required.",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-26",
+      "start_time": "15:00",
+      "end_time": null,
+      "venue_name": "FWU – Institut für Film und Bild (Grünwald)",
+      "address": "Bavariafilmplatz 3, 82031 Grünwald",
+      "city": "Grünwald",
+      "lat": 48.0446,
+      "lon": 11.529,
+      "distance_km": 10.9,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-fwu-institut-fuer-film-und-bild-in-wissenschaft-und-unterricht-460-C-X123840",
+      "source_urls": [
+        "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-fwu-institut-fuer-film-und-bild-in-wissenschaft-und-unterricht-460-C-X123840"
+      ],
+      "confidence_score": 0.92,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": null,
+      "sector": "science_research"
+    },
+    {
+      "id": "evt_20270227_6c77259c63c7",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Guided Tour",
+      "summary_de": "80-minütiger Blick hinter die Kulissen des Residenztheaters am 2027-02-27 (15:00–16:20 Uhr): Große Bühne, Bühnenmaschinerie, Seitenbühnen, Schuhfundus, Schneiderei, Requisite und Maske. Tickets ca. 10 € (erm. 5 €).",
+      "summary_en": "80-minute backstage guided tour at Residenztheater Munich on 2027-02-27 (15:00–16:20): main stage, stage machinery, wings, costume tailoring, props, and makeup workshop. Advance ticket (~10 €) required.",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "start_time": "15:00",
+      "end_time": "16:20",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_ecfa7b054828",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270228_b866171e2463",
+      "title_de": "MVG Museum München – Öffnungstag",
+      "title_en": "MVG Museum Munich – Public Open Sunday",
+      "summary_de": "Öffnungstag im MVG Museum (Ständlerstraße 20, 81549 München) am 2027-02-28 von 11:00 bis 17:00 Uhr: historische Trams, Busse, U-Bahn-Exponate und Fahrsimulatoren.",
+      "summary_en": "Scheduled public open Sunday at MVG Museum (Munich) on 2027-02-28 from 11:00 to 17:00: explore historic trams, buses, U-Bahn exhibits, and driving simulators.",
+      "start_date": "2027-02-28",
+      "end_date": "2027-02-28",
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "venue_name": "MVG Museum München",
+      "address": "Ständlerstraße 20, 81549 München",
+      "city": "München",
+      "lat": 48.1003,
+      "lon": 11.6132,
+      "distance_km": 5.0,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "source_urls": [
+        "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_f0d02e8ed8df",
+      "sector": "aviation_transit"
+    },
+    {
+      "id": "evt_20270302_aa9081725812",
+      "title_de": "Bayerischer Landtag (Maximilianeum) – Abendführung für Einzelbesucher",
+      "title_en": "Bavarian Parliament (Maximilianeum) – Public Evening Guided Tour",
+      "summary_de": "Öffentliche Abendführung für Einzelpersonen durch das historische Maximilianeum und den Bayerischen Landtag am 2027-03-02 (17:30–19:00 Uhr). Eintritt frei; Online-Anmeldung öffnet 14 Tage vor dem Termin (Ausweispflicht).",
+      "summary_en": "Free public evening guided tour inside Munich's historic Maximilianeum and Bavarian Parliament on 2027-03-02 (17:30–19:00). Online registration opens 14 days in advance; valid photo ID required.",
+      "start_date": "2027-03-02",
+      "end_date": "2027-03-02",
+      "start_time": "17:30",
+      "end_time": "19:00",
+      "venue_name": "Bayerischer Landtag (Maximilianeum)",
+      "address": "Max-Planck-Straße 1, 81675 München",
+      "city": "München",
+      "lat": 48.1364,
+      "lon": 11.5944,
+      "distance_km": 1.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/",
+      "source_urls": [
+        "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_065ea83e482c",
+      "sector": "emergency_civic"
+    },
+    {
+      "id": "evt_20270312_54fc5e55c67d",
+      "title_de": "Gasteig HP8 – Wir schauen hinter die Bühne – Führung",
+      "title_en": "Gasteig HP8 – Behind the Stage – Guided Tour",
+      "summary_de": "Gasteig HP8 – Wir schauen hinter die Bühne – Führung im denkmalgeschützten Industriedenkmal Halle E und der Isarphilharmonie (Hans-Preißinger-Straße 8, 81379 München) am 2027-03-12 ab 09:30 Uhr.",
+      "summary_en": "Behind-the-scenes guided tour of Gasteig HP8 (historic 1926 Halle E & Isarphilharmonie, Munich) on 2027-03-12 at 09:30.",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "start_time": "09:30",
+      "end_time": null,
+      "venue_name": "Gasteig HP8 (Halle E & Isarphilharmonie)",
+      "address": "Hans-Preißinger-Straße 8, 81379 München",
+      "city": "München",
+      "lat": 48.1112,
+      "lon": 11.5522,
+      "distance_km": 3.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/",
+      "source_urls": [
+        "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
+      ],
+      "confidence_score": 0.99,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_505df88b3259",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270313_c8692b0d9d85",
+      "title_de": "Deutschlands größtes Keramik-Ereignis | Tag der offenen Töpferei",
+      "title_en": "Germany's Largest Ceramics Event | Open Pottery Studios Day",
+      "summary_de": "Deutschlands größtes Keramik-Ereignis | Tag der offenen Töpferei bei Tag der offenen Töpferei (Werkstätten in München & Bayern) in München am 2027-03-13 (10:00–18:00 Uhr).",
+      "summary_en": "Public open doors event at Tag der offenen Töpferei (Werkstätten in München & Bayern) (Munich) on 2027-03-13 from 10:00 to 18:00. Visitors can explore the venue and meet staff or hosts (no registration noted).",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "venue_name": "Tag der offenen Töpferei (Werkstätten in München & Bayern)",
+      "address": "Diverse Orte in München & Region",
+      "city": "München",
+      "lat": 48.1372,
+      "lon": 11.5756,
+      "distance_km": 0.0,
+      "categories": [
+        "open_doors_classic",
+        "city_wide_open_event"
+      ],
+      "tags": [
+        "city_wide_event"
+      ],
+      "primary_source_url": "https://www.tag-der-offenen-toepferei.de/",
+      "source_urls": [
+        "https://www.tag-der-offenen-toepferei.de/"
+      ],
+      "confidence_score": 0.93,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "one_off",
+      "parent_tour_id": null,
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270313_0075caa735ad",
+      "title_de": "Gasteig HP8 – Wir schauen hinter die Bühne – Führung",
+      "title_en": "Gasteig HP8 – Behind the Stage – Guided Tour",
+      "summary_de": "Gasteig HP8 – Wir schauen hinter die Bühne – Führung im denkmalgeschützten Industriedenkmal Halle E und der Isarphilharmonie (Hans-Preißinger-Straße 8, 81379 München) am 2027-03-13 ab 13:00 Uhr.",
+      "summary_en": "Behind-the-scenes guided tour of Gasteig HP8 (historic 1926 Halle E & Isarphilharmonie, Munich) on 2027-03-13 at 13:00.",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "start_time": "13:00",
+      "end_time": null,
+      "venue_name": "Gasteig HP8 (Halle E & Isarphilharmonie)",
+      "address": "Hans-Preißinger-Straße 8, 81379 München",
+      "city": "München",
+      "lat": 48.1112,
+      "lon": 11.5522,
+      "distance_km": 3.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/",
+      "source_urls": [
+        "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
+      ],
+      "confidence_score": 0.94,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_505df88b3259",
+      "sector": "media_culture"
+    },
+    {
+      "id": "evt_20270314_a5b14194e041",
+      "title_de": "MVG Museum München – Öffnungstag",
+      "title_en": "MVG Museum Munich – Public Open Sunday",
+      "summary_de": "Öffnungstag im MVG Museum (Ständlerstraße 20, 81549 München) am 2027-03-14 von 11:00 bis 17:00 Uhr: historische Trams, Busse, U-Bahn-Exponate und Fahrsimulatoren.",
+      "summary_en": "Scheduled public open Sunday at MVG Museum (Munich) on 2027-03-14 from 11:00 to 17:00: explore historic trams, buses, U-Bahn exhibits, and driving simulators.",
+      "start_date": "2027-03-14",
+      "end_date": "2027-03-14",
+      "start_time": "11:00",
+      "end_time": "17:00",
+      "venue_name": "MVG Museum München",
+      "address": "Ständlerstraße 20, 81549 München",
+      "city": "München",
+      "lat": 48.1003,
+      "lon": 11.6132,
+      "distance_km": 5.0,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "source_urls": [
+        "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "dated",
+      "source_kind": "recurring_instance",
+      "parent_tour_id": "tour_f0d02e8ed8df",
+      "sector": "aviation_transit"
+    }
+  ],
+  "recurring_tours": [
+    {
+      "id": "tour_6ed0a4ea7efe",
+      "title_de": "2. Stammstrecke München – Baustellenführungen",
+      "title_en": "2. Stammstrecke Munich – Construction Site Tours",
+      "summary_de": "2. Stammstrecke München – Baustellenführungen Termine - 2. Stammstrecke München Zum Hauptinhalt springen Zum Footer springen DB InfraGO AG Termine Wagen Sie mit uns einen Blick hinter den Bauzaun Sie wollten schon immer mal hinter den Bauzaun schauen? Dann nutzen Sie die Chance und buchen Sie schnell eine unserer Baustellenführungen.",
+      "summary_en": "Year-round aviation & public transit behind-the-scenes visit at 2. Stammstrecke München (DB InfraGO) (Munich). Year-round bookable public behind-the-scenes tours (online booking). Pricing: Free.",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": "Free",
+      "sector": "aviation_transit",
+      "venue_name": "2. Stammstrecke München (DB InfraGO)",
+      "address": "Landschaftstraße 7, 80331 München",
+      "city": "München",
+      "lat": 48.1381,
+      "lon": 11.5758,
+      "distance_km": 0.1,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry",
+        "kid_friendly",
+        "city_wide_event"
+      ],
+      "primary_source_url": "https://www.2.stammstrecke-muenchen.de/termine.html",
+      "source_urls": [
+        "https://www.2.stammstrecke-muenchen.de/termine.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_f0d02e8ed8df",
+      "title_de": "MVG Museum München",
+      "title_en": "MVG Museum Munich",
+      "summary_de": "Tram-Shuttle Zwischen Max-Weber-Platz und MVG Museum fährt die Tram E7 als Shuttle. Besondere Angebote Das MVG Museum als Eventlocation mieten Ausserhalb der Öffnungszeiten können Sie das MVG Museum als außergewöhnliche Event- und Ausstellungslocation anmieten.",
+      "summary_en": "Year-round aviation & public transit behind-the-scenes visit at MVG Museum München (Munich). Open on scheduled recurring public days (check official calendar). Pricing: ~3 €.",
+      "schedule_summary_de": "Regelmäßige ausgewählte Öffnungstage (siehe offiziellen Kalender)",
+      "schedule_summary_en": "Open on scheduled recurring public days (check official calendar)",
+      "booking_mode": "scheduled_open_days",
+      "price_info": "~3 €",
+      "sector": "aviation_transit",
+      "venue_name": "MVG Museum München",
+      "address": "Ständlerstraße 20, 81549 München",
+      "city": "München",
+      "lat": 48.1003,
+      "lon": 11.6132,
+      "distance_km": 5.0,
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "registration_required",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "source_urls": [
+        "https://www.mvg.de/ueber-die-mvg/mvg-museum.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": [
+        "2027-01-10",
+        "2027-01-24",
+        "2027-02-14",
+        "2027-02-28",
+        "2027-03-14"
+      ]
+    },
+    {
+      "id": "tour_1ca7265726e8",
+      "title_de": "U-Bahn-Bau München (U5 Pasing) – Baustellenführungen & Infocenter",
+      "title_en": "U-Bahn-Bau Munich (U5 Pasing) – Construction Site Tours & Infocenter",
+      "summary_de": "+++ Baustellenführungen finden nur mit Anmeldung statt. © Baureferat Bevor es auf die Baustelle geht, gibt es eine Sicherheitseinführung.",
+      "summary_en": "Year-round aviation & public transit behind-the-scenes visit at U-Bahn-Bau München – U5 Pasing (Baureferat) (Munich). Guided tours by advance registration, group request, or partner schedule (e.g. VHS).",
+      "schedule_summary_de": "Führungen nach vorheriger Anmeldung / Gruppenanfrage bzw. über Partner (z. B. VHS)",
+      "schedule_summary_en": "Guided tours by advance registration, group request, or partner schedule (e.g. VHS)",
+      "booking_mode": "group_request",
+      "price_info": null,
+      "sector": "aviation_transit",
+      "venue_name": "U-Bahn-Bau München – U5 Pasing (Baureferat)",
+      "address": "Willibaldstraße 70, 80689 München",
+      "city": "München",
+      "lat": 48.1382,
+      "lon": 11.491,
+      "distance_km": 6.3,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.ubahnbau-muenchen.de/besichtigung-publikationen",
+      "source_urls": [
+        "https://www.ubahnbau-muenchen.de/besichtigung-publikationen"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        2
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_a186874b4496",
+      "title_de": "Flughafen München Airport-Touren",
+      "title_en": "Munich Airport Behind-the-Scenes Tours",
+      "summary_de": "Auf unseren Airport-Touren nehmen wir Sie mit dorthin, wo all das zusammenkommt – und zeigen Ihnen den Flughafen aus einer neuen Perspektive. Flugzeuge aus nächster Nähe erleben, das vielfältige Treiben auf dem Vorfeld beobachten und hinter die Kulissen des Flughafenbetriebs blicken: Unsere Airport-Touren machen all das möglich.",
+      "summary_en": "Year-round aviation & public transit behind-the-scenes visit at Flughafen München (Flughafen München). Year-round bookable public behind-the-scenes tours (online booking). Pricing: ~15 €.",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": "~15 €",
+      "sector": "aviation_transit",
+      "venue_name": "Flughafen München",
+      "address": "Nordallee 25, 85356 München-Flughafen",
+      "city": "Flughafen München",
+      "lat": 48.3537,
+      "lon": 11.775,
+      "distance_km": 28.2,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.munich-airport.de/airport-touren-90392",
+      "source_urls": [
+        "https://www.munich-airport.de/airport-touren-90392"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_1d0d9be78be1",
+      "title_de": "Spaten-Franziskaner-Löwenbräu Brauereiführung",
+      "title_en": "Spaten-Franziskaner-Löwenbräu Brewery Tour",
+      "summary_de": "Spaten-Franziskaner-Löwenbräu Brauereiführung Brauereibesichtigung Herzlich Willkommen im Besucherzentrum München Erleben Sie Braukunst vor Ort. Die letzte Brauereibesichtigung startet um 18.00 Uhr.",
+      "summary_en": "Year-round brewery behind-the-scenes visit at Spaten-Franziskaner-Löwenbräu Brauerei (Munich). Regular public guided tours (typically Mon–Fri) with online ticket booking. Pricing: Paid ticket (see official booking page).",
+      "schedule_summary_de": "Regelmäßige öffentliche Führungen (i. d. R. Mo–Fr) mit Online-Buchung",
+      "schedule_summary_en": "Regular public guided tours (typically Mon–Fri) with online ticket booking",
+      "booking_mode": "online_booking",
+      "price_info": "Paid ticket (see official booking page)",
+      "sector": "brewery_food",
+      "venue_name": "Spaten-Franziskaner-Löwenbräu Brauerei",
+      "address": null,
+      "city": "München",
+      "lat": 48.1449,
+      "lon": 11.5546,
+      "distance_km": 1.8,
+      "categories": [
+        "behind_the_scenes_tour",
+        "open_doors_classic"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.besucherzentrum.online/",
+      "source_urls": [
+        "https://www.besucherzentrum.online/"
+      ],
+      "confidence_score": 0.9,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_1bb3b901d66a",
+      "title_de": "Giesinger Bräu Werk 2 Brauereiführung",
+      "title_en": "Giesinger Bräu Plant 2 Brewery Tour",
+      "summary_de": "Versand Zur Kasse REGIONAL & HANDWERKLICH - Wir machen’s richtig & ganz ohne Firlefanz Wo gibt’s Giesinger? Standorte Kontakt Sprache MAL TIEF IN DEN TANK SCHAUEN Bei der Giesinger Brauereiführung im Werk 2 Hier direkt buchen Eine nicht alltägliche Brauereiführung erwartet euch im Münchner Norden!",
+      "summary_en": "Year-round brewery behind-the-scenes visit at Giesinger Bräu (Munich). Year-round bookable public behind-the-scenes tours (online booking). Pricing: ~54,90 €.",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": "~54,90 €",
+      "sector": "brewery_food",
+      "venue_name": "Giesinger Bräu",
+      "address": "Detmoldstraße 40, 80935 München",
+      "city": "München",
+      "lat": 48.2016,
+      "lon": 11.5471,
+      "distance_km": 7.5,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.giesinger-braeu.de/brauereifuehrungen/",
+      "source_urls": [
+        "https://www.giesinger-braeu.de/brauereifuehrungen/"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_065ea83e482c",
+      "title_de": "Bayerischer Landtag (Maximilianeum) – Abendführungen",
+      "title_en": "Bavarian Parliament (Maximilianeum) – Evening Guided Tours",
+      "summary_de": "Bayerischer Landtag (Maximilianeum) – Abendführungen (Bayerischer Landtag (Maximilianeum), München): Regelmäßige ausgewählte Öffnungstage (siehe offiziellen Kalender)",
+      "summary_en": "Year-round emergency & civic services behind-the-scenes visit at Bayerischer Landtag (Maximilianeum) (Munich). Open on scheduled recurring public days (check official calendar).",
+      "schedule_summary_de": "Regelmäßige ausgewählte Öffnungstage (siehe offiziellen Kalender)",
+      "schedule_summary_en": "Open on scheduled recurring public days (check official calendar)",
+      "booking_mode": "scheduled_open_days",
+      "price_info": null,
+      "sector": "emergency_civic",
+      "venue_name": "Bayerischer Landtag (Maximilianeum)",
+      "address": "Max-Planck-Straße 1, 81675 München",
+      "city": "München",
+      "lat": 48.1364,
+      "lon": 11.5944,
+      "distance_km": 1.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [],
+      "primary_source_url": "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/",
+      "source_urls": [
+        "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": [
+        "2027-01-13",
+        "2027-03-02"
+      ]
+    },
+    {
+      "id": "tour_3cdb034dc150",
+      "title_de": "FabLab München – Get-in-Touch & Offene Werkstatt",
+      "title_en": "FabLab Munich – Get-in-Touch & Open Workshop",
+      "summary_de": "FabLab München – Get-in-Touch & Offene Werkstatt Mitmachen Das FabLab München steht allen, die gerne selbst Dinge fabrizieren und Neues ausprobieren wollen, offen. Wir verstehen uns nicht nur als Offene Werkstatt, in der alle Mitglieder anonym die Geräte und Räume nutzen können, sondern wir verstehen uns als Gemeinschaft.",
+      "summary_en": "Year-round industrial factory behind-the-scenes visit at FabLab München e.V. (Munich). Year-round bookable public behind-the-scenes tours (online booking). Pricing: Free.",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": "Free",
+      "sector": "factory_industry",
+      "venue_name": "FabLab München e.V.",
+      "address": "Gollierstraße 70, 80339 München",
+      "city": "München",
+      "lat": 48.1355,
+      "lon": 11.5356,
+      "distance_km": 3.0,
+      "categories": [
+        "behind_the_scenes_tour",
+        "open_doors_classic"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.fablab-muenchen.de/mitmachen/",
+      "source_urls": [
+        "https://www.fablab-muenchen.de/mitmachen/"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_de7b022f949f",
+      "title_de": "BMW Group Werk München (BMW Welt Werksführung)",
+      "title_en": "BMW Group Plant Munich (BMW Welt Factory Plant Tour)",
+      "summary_de": "In direkter Nähe zur BMW Konzernzentrale treffen Sie auf eine Themenvielfalt an Führungen, die Sie begeistern wird: Lernen Sie die BMW Welt von allen Seiten kennen, erleben Sie die Automobilproduktion im BMW Group Werk München hautnah. Erkunden Sie im BMW Museum und in der BMW Group Classic über 100 Jahre Unternehmensgeschichte mit einzigartigen Exponaten und wahrhaft legendäre",
+      "summary_en": "Year-round industrial factory behind-the-scenes visit at BMW Group Werk München (Munich). Regular public guided tours (typically Mon–Fri) with online ticket booking. Pricing: ~18,00 €.",
+      "schedule_summary_de": "Regelmäßige öffentliche Führungen (i. d. R. Mo–Fr) mit Online-Buchung",
+      "schedule_summary_en": "Regular public guided tours (typically Mon–Fri) with online ticket booking",
+      "booking_mode": "online_booking",
+      "price_info": "~18,00 €",
+      "sector": "factory_industry",
+      "venue_name": "BMW Group Werk München",
+      "address": "Am Olympiapark 1, 80809 München",
+      "city": "München",
+      "lat": 48.1773,
+      "lon": 11.5562,
+      "distance_km": 4.7,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.bmw-welt.com/de/experience/guided_tours.html",
+      "source_urls": [
+        "https://www.bmw-welt.com/de/experience/guided_tours.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_2981d8d12fa3",
+      "title_de": "MAN Truck & Bus Werk München / Truck Forum",
+      "title_en": "MAN Truck & Bus Munich Plant / Truck Forum",
+      "summary_de": "Bus-Design, das fasziniert Innovation macht Geschichte Mit MAN auf Touren Verantwortung für die Umwelt MAN erleben: Werksführungen und MAN Merchandising Shop Erhalten Sie exklusive Einblicke in die Lkw-Produktion. Werksbesichtigung beim Erfinder des Dieselmotors Kombinieren Sie Ihren Besuch in der faszinierenden MAN Welt mit einer Erlebnisführung durch unser Stammwerk am Stando",
+      "summary_en": "Year-round industrial factory behind-the-scenes visit at MAN Truck & Bus Werk München (Munich). Regular public guided tours (typically Mon–Fri) with online ticket booking. Pricing: Free.",
+      "schedule_summary_de": "Regelmäßige öffentliche Führungen (i. d. R. Mo–Fr) mit Online-Buchung",
+      "schedule_summary_en": "Regular public guided tours (typically Mon–Fri) with online ticket booking",
+      "booking_mode": "online_booking",
+      "price_info": "Free",
+      "sector": "factory_industry",
+      "venue_name": "MAN Truck & Bus Werk München",
+      "address": "Dachauer Str. 570, 80995 München",
+      "city": "München",
+      "lat": 48.2094,
+      "lon": 11.491,
+      "distance_km": 10.2,
+      "categories": [
+        "behind_the_scenes_tour",
+        "open_doors_classic"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.man.eu/de/de/ueber-uns/man-erleben/besucherzentrum/besucherinformationen/besucherinformationen.html",
+      "source_urls": [
+        "https://www.man.eu/de/de/ueber-uns/man-erleben/besucherzentrum/besucherinformationen/besucherinformationen.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_9d9d3427fc5e",
+      "title_de": "UnternehmerTUM MakerSpace – Öffentliche Führung (Garching)",
+      "title_en": "UnternehmerTUM MakerSpace – Public Guided Tour (Garching)",
+      "summary_de": "Die Führung wird ausschließlich in Garching angeboten.",
+      "summary_en": "Year-round industrial factory behind-the-scenes visit at UnternehmerTUM MakerSpace (Garching) (Garching bei München). Open on scheduled recurring public days (check official calendar).",
+      "schedule_summary_de": "Regelmäßige ausgewählte Öffnungstage (siehe offiziellen Kalender)",
+      "schedule_summary_en": "Open on scheduled recurring public days (check official calendar)",
+      "booking_mode": "scheduled_open_days",
+      "price_info": null,
+      "sector": "factory_industry",
+      "venue_name": "UnternehmerTUM MakerSpace (Garching)",
+      "address": "Lichtenbergstraße 6, 85748 Garching bei München",
+      "city": "Garching bei München",
+      "lat": 48.2673,
+      "lon": 11.6672,
+      "distance_km": 16.0,
+      "categories": [
+        "behind_the_scenes_tour",
+        "open_doors_classic"
+      ],
+      "tags": [],
+      "primary_source_url": "https://www.maker-space.de/events/oeffentliche-tour-2",
+      "source_urls": [
+        "https://www.maker-space.de/events/oeffentliche-tour-2"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        5
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_8e84cab0512e",
+      "title_de": "Bayerische Staatsoper / Nationaltheater Führungen",
+      "title_en": "Bayerische Staatsoper / Nationaltheater Guided Tours",
+      "summary_de": "Visiting Hours: Discover the backstage area Tours are given through the National Theater multiple times a week at 2 pm. There are also regular guided tours for children and young people, as well as sightseeing tours for school classes and groups, which can be arranged separately.",
+      "summary_en": "Year-round media & culture behind-the-scenes visit at Bayerische Staatsoper / Nationaltheater (Munich). Year-round bookable public behind-the-scenes tours (online booking).",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": null,
+      "sector": "media_culture",
+      "venue_name": "Bayerische Staatsoper / Nationaltheater",
+      "address": "Max-Joseph-Platz 2, 80539 München",
+      "city": "München",
+      "lat": 48.1396,
+      "lon": 11.579,
+      "distance_km": 0.4,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.muenchen.de/en/sights/buildings-and-monuments/nationaltheater",
+      "source_urls": [
+        "https://www.muenchen.de/en/sights/buildings-and-monuments/nationaltheater"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_ecfa7b054828",
+      "title_de": "Residenztheater München – Theaterführung (Blick hinter die Kulissen)",
+      "title_en": "Residenztheater Munich – Backstage Theatre Tour (Behind-the-Scenes Tour)",
+      "summary_de": "Die Theaterführungen vermitteln die Geschichte des Gebäudes und geben Einblicke in die zahlreichen Theaterberufe und deren Arbeitsabläufe auf und hinter der Bühne. Beim Rundgang durch das Theater zeigen wir neben der Bühne auch die Bühnenmaschinerie, die Seitenbühnen, den Schuhfundus, die Schneiderei sowie die Requisite und die Maskenwerkstatt.",
+      "summary_en": "Year-round media & culture behind-the-scenes visit at Residenztheater München (Munich). Year-round bookable public behind-the-scenes tours (online booking). Pricing: ~5 €.",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": "~5 €",
+      "sector": "media_culture",
+      "venue_name": "Residenztheater München",
+      "address": "Max-Joseph-Platz 1, 80539 München",
+      "city": "München",
+      "lat": 48.1399,
+      "lon": 11.5786,
+      "distance_km": 0.4,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.residenztheater.de/stuecke/detail/theaterfuehrung",
+      "source_urls": [
+        "https://www.residenztheater.de/stuecke/detail/theaterfuehrung"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        5
+      ],
+      "upcoming_dates": [
+        "2026-12-19",
+        "2027-01-16",
+        "2027-01-23",
+        "2027-01-30",
+        "2027-02-06",
+        "2027-02-20",
+        "2027-02-27"
+      ]
+    },
+    {
+      "id": "tour_505df88b3259",
+      "title_de": "Gasteig HP8 – Führungen hinter die Kulissen",
+      "title_en": "Gasteig HP8 – Guided Tours Behind the Scenes",
+      "summary_de": "Beim Heizkraftwerk Süd, auf einem Werksgelände der Stadtwerke München, findet alles statt, was schon das Kulturzentrum Gasteig in der Rosenheimer Straße attraktiv gemacht hat. Copyright: HGEsch Photography Copyright Feierabend-Führungen Kolleginnen aus dem Gasteig-Team nehmen Sie mit zu einer Feierabendführung durch die Gebäude und über das Gelände des Gasteig HP8.",
+      "summary_en": "Year-round media & culture behind-the-scenes visit at Gasteig HP8 (Halle E & Isarphilharmonie) (Munich). Open on scheduled recurring public days (check official calendar). Pricing: ~12,00 €.",
+      "schedule_summary_de": "Regelmäßige ausgewählte Öffnungstage (siehe offiziellen Kalender)",
+      "schedule_summary_en": "Open on scheduled recurring public days (check official calendar)",
+      "booking_mode": "scheduled_open_days",
+      "price_info": "~12,00 €",
+      "sector": "media_culture",
+      "venue_name": "Gasteig HP8 (Halle E & Isarphilharmonie)",
+      "address": "Hans-Preißinger-Straße 8, 81379 München",
+      "city": "München",
+      "lat": 48.1112,
+      "lon": 11.5522,
+      "distance_km": 3.4,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/",
+      "source_urls": [
+        "https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": [
+        "2027-01-18",
+        "2027-03-12",
+        "2027-03-13"
+      ]
+    },
+    {
+      "id": "tour_7abafd04dd1d",
+      "title_de": "Bayerischer Rundfunk (BR) – Campus Freimann Studioführungen",
+      "title_en": "Bayerischer Rundfunk (BR) – Campus Freimann Studio & Campus Tour",
+      "summary_de": "Wir erzählen über die Arbeit unserer Korrespondentinnen und Korrespondenten im Freistaat Bayern, aus dem ARD-Hauptstadtstudio Berlin, aus Europa und weltweit. Sie sehen die TV-Studios und im Neubau nach Möglichkeit den Newsroom, den 3D-Hörspielkomplex sowie die Produktions- und Sendebereiche von BAYERN 3 , Bayern 2 und BR-Klassik und BR24Radio.",
+      "summary_en": "Year-round media & culture behind-the-scenes visit at Bayerischer Rundfunk (BR) – Campus Freimann (Munich). Year-round bookable public behind-the-scenes tours (online booking).",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": null,
+      "sector": "media_culture",
+      "venue_name": "Bayerischer Rundfunk (BR) – Campus Freimann",
+      "address": "Floriansmühlstraße 60, 80939 München",
+      "city": "München",
+      "lat": 48.1981,
+      "lon": 11.6226,
+      "distance_km": 7.6,
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://www.br.de/unternehmen/inhalt/veranstaltungen/standorte-besucherservice-freimann-v2-100.html",
+      "source_urls": [
+        "https://www.br.de/unternehmen/inhalt/veranstaltungen/standorte-besucherservice-freimann-v2-100.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_ae743de7ca00",
+      "title_de": "Bayerische Volkssternwarte München – Abendführungen",
+      "title_en": "Bayerische Volkssternwarte Munich – Evening Guided Tours",
+      "summary_de": "Bayerische Volkssternwarte München – Abendführungen Volkssternwarte München » Regelmäßige Abendführung „Münchner Sternstunden“ Regelmäßige Abendführung „Münchner Sternstunden“ Nach Feierabend noch kurz ein Spaziergang durchs All? Teile der Abendführung finden im Freien statt.",
+      "summary_en": "Year-round science & research behind-the-scenes visit at Bayerische Volkssternwarte München (Munich). Year-round bookable public behind-the-scenes tours (online booking). Pricing: ~7 €.",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": "~7 €",
+      "sector": "science_research",
+      "venue_name": "Bayerische Volkssternwarte München",
+      "address": "Rosenheimer Straße 145h, 81671 München",
+      "city": "München",
+      "lat": 48.1243,
+      "lon": 11.6094,
+      "distance_km": 2.9,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://sternwarte-muenchen.de/regelmaessige-abendfuehrung/",
+      "source_urls": [
+        "https://sternwarte-muenchen.de/regelmaessige-abendfuehrung/"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_46200c45f003",
+      "title_de": "MPI für Plasmaphysik (IPP Garching) – Besucherführungen",
+      "title_en": "MPI für Plasmaphysik (IPP Garching) – Visitor Guided Tours",
+      "summary_de": "Wir bieten Gruppenführungen an; Einzelpersonen können sich einer Gruppe anschließen. Die Führungen dauern rund zwei Stunden und sind kostenfrei.",
+      "summary_en": "Year-round science & research behind-the-scenes visit at Max-Planck-Institut für Plasmaphysik (IPP Garching) (Garching bei München). Guided tours by advance registration, group request, or partner schedule (e.g. VHS). Pricing: Free.",
+      "schedule_summary_de": "Führungen nach vorheriger Anmeldung / Gruppenanfrage bzw. über Partner (z. B. VHS)",
+      "schedule_summary_en": "Guided tours by advance registration, group request, or partner schedule (e.g. VHS)",
+      "booking_mode": "group_request",
+      "price_info": "Free",
+      "sector": "science_research",
+      "venue_name": "Max-Planck-Institut für Plasmaphysik (IPP Garching)",
+      "address": "Boltzmannstraße 2, 85748 Garching bei München",
+      "city": "Garching bei München",
+      "lat": 48.2618,
+      "lon": 11.673,
+      "distance_km": 15.6,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://www.ipp.mpg.de/besucher",
+      "source_urls": [
+        "https://www.ipp.mpg.de/besucher"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_3d120511b11e",
+      "title_de": "FRM II / MLZ Garching – Besucherführungen (Neutronenquelle)",
+      "title_en": "FRM II / MLZ Garching – Visitor Guided Tours (Neutron Research Reactor)",
+      "summary_de": "Für Schulklassen und Studierendengruppen organisieren wir gerne Fachführungen. Unsere Besucherführungen sind ein kostenfreies Angebot im Rahmen der Öffentlichkeitsarbeit unserer Forschungseinrichtung und stehen nicht für kommerzielle oder kostenpflichtige Veranstaltungen zur Verfügung.",
+      "summary_en": "Year-round science & research behind-the-scenes visit at Forschungs-Neutronenquelle FRM II / MLZ (Garching) (Garching bei München). Guided tours by advance registration, group request, or partner schedule (e.g. VHS). Pricing: Free.",
+      "schedule_summary_de": "Führungen nach vorheriger Anmeldung / Gruppenanfrage bzw. über Partner (z. B. VHS)",
+      "schedule_summary_en": "Guided tours by advance registration, group request, or partner schedule (e.g. VHS)",
+      "booking_mode": "group_request",
+      "price_info": "Free",
+      "sector": "science_research",
+      "venue_name": "Forschungs-Neutronenquelle FRM II / MLZ (Garching)",
+      "address": "Lichtenbergstraße 1, 85748 Garching bei München",
+      "city": "Garching bei München",
+      "lat": 48.2659,
+      "lon": 11.6754,
+      "distance_km": 16.1,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required",
+        "free_entry"
+      ],
+      "primary_source_url": "https://mlz-garching.de/ueber-mlz/besucherfuehrungen.html",
+      "source_urls": [
+        "https://mlz-garching.de/ueber-mlz/besucherfuehrungen.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:17+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_629f03aa1713",
+      "title_de": "Stadtwerke München (SWM) – Kraftwerks- & Geothermiebesichtigungen",
+      "title_en": "Stadtwerke Munich (SWM) – Power & Geothermal Plant Visits",
+      "summary_de": "Wir bieten Besichtigungen und Veranstaltungen an, deren Inhalt sich eng am Lehrplan orientiert. Infos Besichtigungen der Energieerzeugung Laufwasserkraftwerk Isarwerk 2 High-Tech in historischem Gebäude: Seit über 100 Jahren erzeugt das Isarwerk 2 Strom durch Wasserkraft.",
+      "summary_en": "Year-round water & energy infrastructure behind-the-scenes visit at SWM Energieanlagen (Isarwerk 2 & Geothermie) (Munich). Open on scheduled recurring public days (check official calendar). Pricing: Free.",
+      "schedule_summary_de": "Regelmäßige ausgewählte Öffnungstage (siehe offiziellen Kalender)",
+      "schedule_summary_en": "Open on scheduled recurring public days (check official calendar)",
+      "booking_mode": "scheduled_open_days",
+      "price_info": "Free",
+      "sector": "water_energy_infra",
+      "venue_name": "SWM Energieanlagen (Isarwerk 2 & Geothermie)",
+      "address": "Isarwerk 2, 81379 München",
+      "city": "München",
+      "lat": 48.0977,
+      "lon": 11.5438,
+      "distance_km": 5.0,
+      "categories": [
+        "behind_the_scenes_tour",
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "primary_source_url": "https://www.swm.de/unternehmen/schule/besichtigungen-veranstaltungen",
+      "source_urls": [
+        "https://www.swm.de/unternehmen/schule/besichtigungen-veranstaltungen"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    },
+    {
+      "id": "tour_0eac35c4c97f",
+      "title_de": "Münchner Stadtentwässerung – Klärwerk Gut Großlappen",
+      "title_en": "Münchner Stadtentwässerung – Wastewater Treatment Plant Gut Großlappen",
+      "summary_de": "Münchner Stadtentwässerung – Klärwerk Gut Großlappen Stadtentwässerung in München – Landeshauptstadt München Münchner Stadtentwässerung Stadtentwässerung in München Vorlesen Informationen zu Geschichte, Kanalnetz, Klärwerken und weiteren Einrichtungen der Stadtentwässerung. Heute sichern ein rund 2.400 Kilometer langes Kanalnetz mit 141 Pumpwerken und den zwei Klärwerken Gut Gr",
+      "summary_en": "Year-round water & energy infrastructure behind-the-scenes visit at Klärwerk Gut Großlappen (Münchner Stadtentwässerung) (Munich). Year-round bookable public behind-the-scenes tours (online booking).",
+      "schedule_summary_de": "Ganzjährig regelmäßig buchbare öffentliche Führungen (Online-Buchung)",
+      "schedule_summary_en": "Year-round bookable public behind-the-scenes tours (online booking)",
+      "booking_mode": "online_booking",
+      "price_info": null,
+      "sector": "water_energy_infra",
+      "venue_name": "Klärwerk Gut Großlappen (Münchner Stadtentwässerung)",
+      "address": "Freisinger Landstraße 187, 80939 München",
+      "city": "München",
+      "lat": 48.2145,
+      "lon": 11.6352,
+      "distance_km": 9.7,
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "primary_source_url": "https://stadt.muenchen.de/infos/abwasserentsorgung-muenchen.html",
+      "source_urls": [
+        "https://stadt.muenchen.de/infos/abwasserentsorgung-muenchen.html"
+      ],
+      "confidence_score": 0.95,
+      "last_checked_at": "2026-12-19T09:19:16+00:00",
+      "schedule_type": "recurring",
+      "recurrence_weekdays": [],
+      "upcoming_dates": []
+    }
+  ],
+  "rejected": [
+    {
+      "url": "https://www.polizei.bayern.de/wir-ueber-uns/organisation/dienststellen/0900800000000.html",
+      "title": "Die Bayerische Polizei - Polizeipräsidium München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.muenchnerblaulicht.de/",
+      "title": "Münchner Blaulicht | Polizeiverein für Prävention & Bürgerbegegnungen e.V.",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://stadt.muenchen.de/infos/termine-veranstaltungen-events-feuerwehr-muenchen.html",
+      "title": "Termine und Veranstaltungen – Landeshauptstadt München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.ffw-muenchen.de/",
+      "title": "Freiwillige Feuerwehr München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.thw-muenchen-mitte.de/",
+      "title": "THW Ortsverband München-Mitte",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.thw-muenchen-ost.de/",
+      "title": "THW-Ortsverband München-Ost: THW OV München-Ost",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.thw-muenchen.de/",
+      "title": "THW Die Münchner Ortsverbände: Startseite",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Was-ist-aus-den-Klimazielen-der-Stadtwerke-Muenchen-geworden--SWM-Nachhaltigkeitsziele-erhalten-127561",
+      "title": "Antwort auf Stadtratsanfrage: Was ist aus den Klimazielen der Stadtwerke München geworden? + + + SWM-Nachhaltigkeitsziele erhalten!",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Preis-des-NS-Dokuzentrums-an-keine-erinnerungskultur-verliehen-127553",
+      "title": "Meldungen: Preis des NS-Dokuzentrums an keine.erinnerungskultur verliehen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Ausstellung-im-Stadtarchiv-Lieblingsarchivalien-der-Mitarbeitenden-127554",
+      "title": "Meldungen: Ausstellung im Stadtarchiv: Lieblingsarchivalien der Mitarbeitenden",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Weihnachtskonzerte-auf-den-Friedhoefen-127555",
+      "title": "Meldungen: Weihnachtskonzerte auf den Friedhöfen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Plinganserstrasse-1-127556",
+      "title": "Terminhinweis: 20. Dezember, 10.15 Uhr, Alte Sendlinger Kirche, Plinganserstraße 1",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Hans-Preissinger-Strasse-8-127557",
+      "title": "Terminhinweis: 20. Dezember, 19.30 Uhr, Isarphilharmonie, Gasteig HP8, Hans-Preißinger-Straße 8",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-18.pdf#page=19",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Schwimmen, Saunieren, Eislaufen rund um Weihnachten und den Jahreswechsel",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-18.pdf#page=20",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: SWM, MVG und M-net: Der Einsatz rund um die Feiertage",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Dauer-der-Bauarbeiten-an-der-Thalkirchner-Bruecke-127560",
+      "title": "Antwort auf Stadtratsanfrage: Dauer der Bauarbeiten an der Thalkirchner Brücke",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/244/Neue-Abbiegespuren-und-Ampel-Optimierung-Tram-18-und-Busse-puenktlicher-am-Altstadtring-127552",
+      "title": "Meldungen: Neue Abbiegespuren und Ampel-Optimierung: Tram 18 und Busse pünktlicher am Altstadtring",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Was-lernen-wir-aus-den-Hitzeschutzmassnahmen-beim-CSD-und-Munich-MASH-127545",
+      "title": "Antwort auf Stadtratsanfrage: Was lernen wir aus den Hitzeschutzmaßnahmen beim CSD und Munich MASH?",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Sanierung-U3-U6-Bahnhoefe-Poccistrasse-Goetheplatz-Bauteilwiederverwendung-127544",
+      "title": "Antwort auf Stadtratsanfrage: Sanierung U3/U6-Bahnhöfe Poccistraße & Goetheplatz: Bauteilwiederverwendung",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Feuerwerk-zum-Jahreswechsel-Diese-Regeln-gelten-in-Muenchen-127537",
+      "title": "Meldungen: Feuerwerk zum Jahreswechsel: Diese Regeln gelten in München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=35",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Deutsche Unternehmen wollen 2027 mehr in Innovationen investieren",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=32",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: ECMO -Behandlung von Intensivpatient*innen: Über - leben beginnt mit Messen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=30",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Münchner Wohnen erwirbt 286 zusätzliche Wohnungen in Neufreimann",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-17.pdf#page=27",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: SWM führen neues Fernwärme-Preissystem ein",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Hans-Preissinger-Strasse-8-127539",
+      "title": "Terminhinweis: 20. Dezember, 19.30 Uhr, Isarphilharmonie, Gasteig HP8, Hans-Preißinger-Straße 8",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Plinganserstrasse-1-127538",
+      "title": "Terminhinweis: 20. Dezember, 10.15 Uhr, Alte Sendlinger Kirche, Plinganserstraße 1",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Parklizenzgebiet-Scharfreiterplatz-geht-in-Betrieb-127536",
+      "title": "Meldungen: Parklizenzgebiet Scharfreiterplatz geht in Betrieb",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Stadtrat-beschliesst-Aenderung-der-Parkgebuehrenordnung-127535",
+      "title": "Meldungen: Stadtrat beschließt Änderung der Parkgebührenordnung",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Staedtischer-Jahresrueckblick-2026-erschienen-127534",
+      "title": "Meldungen: Städtischer Jahresrückblick 2026 erschienen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/243/Muenchen-bleibt-solidarisch-mit-der-Partnerstadt-Kyiv-127533",
+      "title": "Meldungen: München bleibt solidarisch mit der Partnerstadt Kyiv",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Radroute-Hauptbahnhof-Laim-Pasing-suedlich-der-Gleisachse-sichern-und-vorantreiben-127529",
+      "title": "Antwort auf Stadtratsanfrage: Radroute Hauptbahnhof Laim Pasing südlich der Gleisachse sichern und vorantreiben",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Gehwegparken-in-der-Newtonstrasse-127528",
+      "title": "Antwort auf Stadtratsanfrage: Gehwegparken in der Newtonstraße",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Haushalt-2027-Genehmigungsfaehig-dank-Anstrengungen-127519",
+      "title": "Meldungen: Haushalt 2027: Genehmigungsfähig dank Anstrengungen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Oberbuergermeister-Dominik-Krause-Rede-zum-Haushalt-2027-127518",
+      "title": "Meldungen: Oberbürgermeister Dominik Krause: Rede zum Haushalt 2027",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Muenchen-spart-mit-Open-Source-Software-jaehrlich-Millionen-127520",
+      "title": "Meldungen: München spart mit Open-Source-Software jährlich Millionen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Zukunftssicherungsprozess-Kuerzungen-um-eine-Million-Euro-reduziert-127521",
+      "title": "Meldungen: Zukunftssicherungsprozess: Kürzungen um eine Million Euro reduziert",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/EU-Finanzen-Bayerische-Grossstaedte-fordern-Mittel-fuer-Kommunen-ein-127522",
+      "title": "Meldungen: EU-Finanzen: Bayerische Großstädte fordern Mittel für Kommunen ein",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Strassenbaustellen-verabschieden-sich-in-die-Winterpause-127523",
+      "title": "Meldungen: Straßenbaustellen verabschieden sich in die Winterpause",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Zehn-Jahre-Hospiz-und-Palliativnetzwerk-Muenchen-127524",
+      "title": "Meldungen: Zehn Jahre Hospiz- und Palliativnetzwerk München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/127525",
+      "title": "Terminhinweis: 17. Dezember, 19 Uhr, NS-Dokumentationszentrum München, Max-Mannheimer-Platz 1",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-16.pdf#page=32",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Rüdiger zieht um: Plausch&Tauschschrank ab 21. Dezember 2026 im Ortskern Ramersdorf",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/242/Barrierefreiheit-im-oeffentlichen-Raum-Massnahmen-fuer-die-Verbesserung-der-Bedingungen-fuer-Menschen-mit-Behinderung-127527",
+      "title": "Antwort auf Stadtratsanfrage: Barrierefreiheit im öffentlichen Raum – Maßnahmen für die Verbesserung der Bedingungen für Menschen mit Behinderung",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Oeffnungszeiten-der-staedtischen-Dienststellen-an-Weihnachten-127504",
+      "title": "Meldungen: Öffnungszeiten der städtischen Dienststellen an Weihnachten",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Geaenderte-Muellabfuhrzeiten-ueber-Weihnachten-und-Neujahr-127505",
+      "title": "Meldungen: Geänderte Müllabfuhrzeiten über Weihnachten und Neujahr",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Schoenster-Stand-und-schoenste-Bude-des-Christkindlmarkts-praemiert-127506",
+      "title": "Meldungen: Schönster Stand und schönste Bude des Christkindlmarkts prämiert",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Stadtbibliothek-Milbertshofen-oeffnet-wieder-127507",
+      "title": "Meldungen: Stadtbibliothek Milbertshofen öffnet wieder",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Stadt-foerdert-Qualitaetsbegleitung-in-Kitas-fuer-das-Jahr-2027-127508",
+      "title": "Meldungen: Stadt fördert Qualitätsbegleitung in Kitas für das Jahr 2027",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Filmmuseum-Drei-Abende-mit-Werner-Herzog-127509",
+      "title": "Meldungen: Filmmuseum: Drei Abende mit Werner Herzog",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/pdf/2026/ru-2026-12-15.pdf#page=31",
+      "title": "Pressemitteilungen Städtischer Beteiligungsgesellschaften: Ist München fit für den Klimawandel?",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Ungererstrasse-191-127511",
+      "title": "Bürgerangelegenheit: 22. Dezember, 19.30 Uhr, Schulcampus Ungererstraße 191 (Zugang ist rollstuhlgerecht)",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/Ausbildung-der-Freiwilligen-Feuerwehr-staerken-127512",
+      "title": "Antwort auf Stadtratsanfrage: Ausbildung der Freiwilligen Feuerwehr stärken",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/241/CSD-2026-weg-vom-Marienplatz--Sperrung-der-Freischankflaechen-beim-CSD-127513",
+      "title": "Antwort auf Stadtratsanfrage: CSD 2026 weg vom Marienplatz? + + + Sperrung der Freischankflächen beim CSD",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/240/Stadtrats-Vollversammlung-im-Livestream-127493",
+      "title": "Meldungen: Stadtrats-Vollversammlung im Livestream",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/240/Workshop-zu-israelbezogenem-Antisemitismus-in-der-Literatur-127494",
+      "title": "Meldungen: Workshop zu israelbezogenem Antisemitismus in der Literatur",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/240/Filmmuseum-zeigt-The-Apartment-127495",
+      "title": "Meldungen: Filmmuseum zeigt „The Apartment“",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/240/Ausstellung-der-Wettbewerbsarbeiten-Holz-Stein-Gold-127496",
+      "title": "Meldungen: Ausstellung der Wettbewerbsarbeiten Holz-Stein-Gold",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://ru.muenchen.de/2026/240/Marienplatz-127497",
+      "title": "Terminhinweis: 15. Dezember, 11 Uhr, Christbaum auf dem Marienplatz",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.tum.de/en/news-and-events/events/open-day-garching",
+      "title": "Open House Research Campus Garching - TUM",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://event.dlr.de/",
+      "title": "DLR Events |",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.muenchner.de/museumsnacht/de",
+      "title": "Die Lange Nacht der Münchner Museen — Hundert Häuser, eine Nacht.",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9qQjFHZ0tfSjNvQ2hFRnlvZVpUQUFpdVRrWTRTaVRkbGVBQ1l5bW4zalh2R3p0RlBlQ0swLUNJdzRSVzlIc3d0Ujd0ekRmOV9EdXd5cUNpXzctWUtWRm9kOVJRdzhBN1Y0NFNmcGtQeW11UDlTQmJn?oc=5",
+      "title": "KW 27: Super Wochenendtipps – mit Kindern in München - München mit Kind",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQX1BRa21oX0t5aWIzbDF0MWlrQURMVWZlQzVsdzZ4Z29OMDl6WWlEZ0Nwa24zaUdsYU8wNEN3NnRLTEVNaWowVVZ3VXNYMlNZNndYakRJZkdUR3c0T0RQLWRYT1M5bDE2Z2xwWXhCVk9CU1UxUVF3WGVIYWpRZUpGbHdSLVZMTldSZ2xPbkxSb2ZQOEZZRHhzVU5VZDVzWjd4MmU4OE9OUXBxWHVGTGRXcXhrN2lfbFZxUU85a2gwWUlUcWVILWFobjFIcmJoZ1N5YzNLLUZ4T3pLS2xGMEI4?oc=5",
+      "title": "Germering: Große Bühne fürs Stadthallen-Comeback - SZ.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXJDRzZ0NlNWS2Q0LURRNEVidlNxTWdnNWNTRDdoWWZZLXZFOE82bWxoQXI3NnVTRnB4LXlBVmVOLWdUZlJMZGVVZU1PRnFrVnZBazdZS0RiVmxoalc0WVZQZ2VQRWxpZW81LUF2X1kwQXdDZ0dDa0pmTEg3YU9HVFVLVXVtLWQyQkRKUDA1cHNvbHc?oc=5",
+      "title": "Zehn Jahre Elphi - Elbphilharmonie feiert Jubiläum mit Weltstars - LEADERSNET.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTVVOV0s3TFduS21GdWlwNzF6NWFWd2FERzd5RVFJSE5WakpLdnlyUDdOaHphREF3YXg4ZWpzWXF0NG9QRHZ5dGZDOU5zcmlCalF2WGZEQjd3VlNTR2s3RmtuejFER2ZvU0ZSZWIyRXBLZFUtV0tTeVpuYkdNSnhYWGNxbjVBRVF1WWFuanhMUmNRVG15YUJJa0lvWWhJdklrUE16aXhEYndKNU5qQmc?oc=5",
+      "title": "München feiert 150 Jahre Tram: Das Programm am 17. und 18. Oktober - Nachrichten München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWnBQNW9NTWk4UWp4NWk2Q2pRTEdQbzBGZmNiR0xWT0JVSG9HbnVkOS1pMHB1aVNfLU5YVFA4M0F0LUZCTGMtUjVlZFVuMWZRSHNNUnhlU3liSmYwSjU2Ym55U2xEZ2RBUktNUU1iNld1RmZFaGRpdTF4TDAxVjUtWk4ybGptRlJaT0ZoQTBxbXpJUQ?oc=5",
+      "title": "Raum für Innovation & Zusammenarbeit - Handwerk + Bau",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9sanhqeExJY3AtUUsxX0dwY0NGaV93TV91VzZUQVV1NVhkRktudlJ0SVlZNi1oVThDUjdCWnNQWk8tVzc3czFtTUhyM2ZzOFNhdUdvLW9UbFRKbHZEc2NkZnVZOUZKNlV5UFE?oc=5",
+      "title": "Veranstaltungen - Helmholtz-Zentrum für Infektionsforschung (HZI)",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEQxSHJleWgzMWNMRjNldGxablM0NzdTazV1bGlVSGJpenVJbVhlVFp2NlFwemNRUHZsaWdLZlVCVXZUUnpLMEJtOEVDcUN6cDlac3FzWHJxc2Q1aGtPS3RLemNvSEdtNGJpQUhUTC00WXRqdUdsRTdZS3FNN2h3bg?oc=5",
+      "title": "Duales Studium - Bayerisches Staatsministerium für Ernährung, Landwirtschaft und Forsten",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQbDU4cjM1RTRjR2IzV3FWYmNqelpzZmpIbXRsb3kzMS1OTXRTZHRncUVDSlNvRU9Id3FpTTRDdmVCdjdxcmlBY1dTSzhNd1hvVkk0OWM1czhzNm1MSTNlVDJSR3k0UWhsemNSaXROMTlabkxlamt0d3V3bnJ4blZnODNJMlBDV0R0WDZwdUFlN2ZndGotQUh1SHRtUE5RMXlvclhxT1RvNXFZR1hPWEJSMG1SZGw4cXZENXpNLXcwWXltRnBlT0puc185MjE3ckp3bnVYODV6TzIyWmFILU1jUE5kWkxkbVZvNWhiUzF0TDZJZU9nQ3g4Nm1TdmlfeE5ONGRGaERZbDVDOG4tcVVZ?oc=5",
+      "title": "2. bis 5. Juli: Das Deutsche Museum und 1E9 laden zum 5. Festival der Zukunft mit Tech-Konferenz, Familienfest und Blicken hinter die Kulissen - Nachrichten München",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUzdmQzNkdk0ya1B1dEFQUkVvVDJ2bTlmbHVaQi1vMEZrUUlsc0RzdndTWE5naU8ybFFtNFZHNFRlc3hxS3RqYUMtbzMwWFFCRGoyTXI2UGhpRlNYZGQzTktqMVdwX1JoOW5YY0tKSjZsbTJXYlAwVG95Ny1yZ2hKRXJFWm1qZWNNbjZZNHdQNG54Rk5MZzlhYg?oc=5",
+      "title": "Die Höhepunkte der ESA für das Jahr 2026 - ESA",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZS2ZlSmJJOFZaWU1ES3JEMUpoRGFRNVJJSFhJTnJ0ajNoNk4wRW9SdkxteG5vekdMVEpvem42cGRpQ1Mya3lTd1ltQmppMnVwNmdVaXoxTmJlSmtVUVN1bGx2WWpsN2kzSnNmQ3BFT0VwMUxm?oc=5",
+      "title": "Wastl-Fanderl-Schule informiert - Samerberger Nachrichten",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzZtd1pzU3Bnamk3eEtsVmdLNG9qZWZfSk90bTNkRE4zckZ5RDNZVGlfMUJiRXBDQzdXa3hjeXl4RlV3VU9leVNXSnh2ZjhfSE5YdlROVjZnRWtieU9MelBjWm1ZNXdlaTlRb3JGUGhtWGtvbS1ycm1DNkhFdi1yLXlLNms2dDBxQ3l1ZzJLUTJsSHNfZWVVY1dvbUtQZDRUeGs0d0FrUHlRVUlkelNNdTd6bVpLdnJpajZ2WUx0NERuQmpMR28wNDJEVVdPQ003SUNnQ1Bn?oc=5",
+      "title": "Campus Garching: Einblick in Spitzenforschung bei Tag der offenen Tür - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lQZ09hd0VXd2xWNnhaVVc2OUhYNmlpUmEyYUpSckpDNUVuc1dpbXhMSm1ISDVPU2FwbE9DV2htcTF4QWc3eEJJWkRiVXFndGEyN3Y0YlZXZVRkcFZ1cTBVVW9YTE4zTEdDSzZpOXJwaTVvYTJNaDgwM05ZM3dWcElJQTNuZV9rYmZCcmFMZkM3b3dmS3VneWNORjJtdEtV?oc=5",
+      "title": "Polizei erleben – Ein Blick hinter die Kulissen - Polizei Hessen",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQlNEbU5hd0tjWVlHbHFvTHhfUlQ3cURZNUpCMDBTOW1RZXJOV1JidEVVRUZROGpxLVQwQ3VyTWpzM2h5c2NSdkZuVmtpa3NxMnVvVF9UZko0ZThFdURlUE0wUkhJUzY3VUdhcnhXeWxtek9LbkJMeHB6dGpDSTc0NFhmcmlGbUd4?oc=5",
+      "title": "Bayern stellt klar: Keine neue Bratwurststeuer ab 2027 - Presse Augsburg",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVVUUHVTSDNEa1NQeXVNMmVxNnRWVmVkS2dQaU9KOTgzNlh1cGF5OFFrbGxmdFE2Y290N1RkUEJxN1dnV3lPU2xfSmxCZ1FqVUp6S3BfWHZoSXIweXdaYkVsNldXUkQ4RVB1N242cWludmJFbnVHNzFXcXRGY1NZVnNydVBVU0VXUHdNVXVsYVFYTDFRSlhPOGpYR2tQQjNEbXhHbDhEOE82N1VxeGFzQVFIX21JNlUzRUQ4dHFPM3piNnNrNGR2VjV1RDA2SW1kTGRnZ1hvTDNya1U?oc=5",
+      "title": "Mobile Sirene und neues Gerätehaus: Spannendes Jahr für Feuerwehr Fischbachau - Merkur",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUWhnWHFxVEZQdUx2SkVaWXZOMnV1SlVfVW1QRTdTdzdfWkp6aGhZWG9KYW1ZTUZCSmlReFJ3a2JDZ3g5WGQxRU9GR1JtYll0V2RQLTZKYURRX2NnWGJ4clZjRFhzcjVKSkhzNG9IVG5ZbmJXc204el9VcGE4aGZEcGExdWVPbjBCRFd4LWJ2cS1MSnpoU1c0SGxBZjFrbm5UZzZSZkozcTZYQWpaTmFVUXgyX0RZU3djdUxDeFc3UVdqdlNBUUhaMGFUUnJuSmt6QmZfWkk1TkNYMUltVzR4REM5WDJZTHVm?oc=5",
+      "title": "Weltgrößte Feuerwehrparade in München - Staatszeitung",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR0txSldsREEtOTZvSXQtZlgwd0p4MzBmLUJlZXBCX0ZIbE0xeF82UlhfdFF2VzB0VlRvVkFLXzFKem1xX1lnYUdhU01YX2stWFpLeGNHLXVNN2JsNk5oMHhUWXVCbW45M3NSZWRJQTJlWU83RGt3TVZOdDBjVlV0QmQyVFVldnVjQ05jbE5FY0VYSDhBSHpZMkUxWFVNRXhQeWNRU2pDN1dGZFYwSUxIdVQ2c0lZZW5pdjhVM2ljNUJtR082UEFRT19B?oc=5",
+      "title": "Klinikum Bayreuth: Stadt und Landkreis gehen gemeinsam nach München - Bayreuther Tagblatt",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWmtvUXZyUnJvV0lOZkhHVmZPcVo4Y1NZZ3E4b2VMczZwWVU5SEV2bjJuZ2haZC1Bc3ZzZEJ3aGJNdzBWS0NVWTlKcnFCZktfdjNFbzlURmVUckI3b3lMSFltRkdqa1hsNkQwbXpDYWpzV0ZhbWRhWUQ0LXBsT0k3dzVZVXkwWThkUTAwX0wwYXk5alIxMjkzQWlESTdaMFpxdy1GRlpNeDVvS3l2OF9SRkMxM0tHWHpaNkFDNVBMamdJZF9VZ2lDY1hzRmNVZDYzR3poN0Q0cVZjTDcxT3JZZTVUclZFcllKcUo4QnVMMkxPeUozS3RXMTVsb3QxYzJsVUdBZ05sZFhpN0dvc29ZYnJEbnM?oc=5",
+      "title": "Klimaschutz trifft Landwirtschaft:Hightech-Gewächshaus auf dem Schneeberghof in Gerbach startet mit 100 Prozent Wind- und Solarenergie - Solarbranche",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdzBVUVg1bUtPa0ZFVXBHZ2k5YzZDU3ZUcW1IT3FIMzRpM0ljajMzQjQ5VFJzMEhYYUROMHlneWRMSXBURU5KZ2ZwWjFyeEtfSU0zcnUtckpMQ2EyVlhjWTE0ZW5GNXkzNDJ3Rld2NUtKRW5icDE4WVdUcGVPMy1fY1c0SVJ1dTYyRzFKMWhhektYWVJ2cjdUZ213?oc=5",
+      "title": "17.09.2025 - Deutsches Patent- und Markenamt - Deutsches Patent- und Markenamt",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUJ1aG8xSEs2OEN0SHVBcFlia1NLclp4dUI0T0V3YVlvRk5GYUh2M3ZkWXBEUlBnNzBDUTNOTVp4eG5wSmw2WGJ3T0Z6eDNfQk01TzFiMkN2aFRmNkhTLVpmQ0QtbzZEbWQwMm44X0NNeEVCTnhySVNqX1dNX0tMTHJIOUt4QmMwZ1RpYVZ4YWxTRlZjT3N3ZXF0TTIzSFNyblZkSnQzWUU2d2ViWXZRcm4xZ0huSkx1b2ZjY0pMV1lYVm1KeDhjaERrOWJxc1VodGo3a1ZB?oc=5",
+      "title": "Starnberg: Professionelle Verstärkung für die Feuerwehr - SZ.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUE5ZVXlfN2pRODZHcnF6QUxveERJbWlpYmJQcXoybFhqa1BON1RmVUhCSUs2QXpkS1BnS0xvLUZSaE9LQzZuSDZaR05kbGxXVnlCZzVENGF0Sk8yaFpkbDJJQkxwcnNEd2VRQ3RsbkFJMlJxOTZHRi1VMGxyX2E3SzdveVFGTUh4M09hbEZUUGpYZw?oc=5",
+      "title": "Führungen im Krematorium München am Ostfriedhof - muenchen.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORU1wZGQ5MmhUTGhQMTlScXd0cVdKelVabjhqUk5UNzBrRk8yN3FELVVmYjZXZTFsdlRwQzNwTzMxS256OTlyTTVzYXBISDR1YmJkdnJfLTU5Um1ZN1ZKcUdoM3g3YjNfWjhqWnJ6cnpXX3l2NXB3anVZSktoR21zS1JTTThpZ215cUtwWTh5cXllQlFHcTdjbHdoV0h0bm0wMk1zNjZJTnNINnI3ZHpsYQ?oc=5",
+      "title": "TUM und LMU: Zwei Spitzenmediziner übernehmen Führung der Münchner Unikliniken - SZ.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcUl4ZmR6Y0M4VjdtNjk5UFBKUzZBbWpNelcxalJJR1VtXzI0NTItYVVGUmVrZm9BYktiRmJZbGdCeTZha0FXV1d4Ml90d1dMOWhhSDRQblMxREh2bUJid3NxLTE2azR4SzR3Q0ptWUJNOXZpX1VQMUxJMGZkeXNIekJPb3ZTcHlPZXpEYUdnNU5qNVpBeGJkRzBDbEU0a0NhSERkMURXTnJlSGl2YTgzTWFGSF8wX3FEQWNTNk9vdw?oc=5",
+      "title": "Konzerte, Kabarett-Rückblicke und mehr: Welche Veranstaltungen sich in München lohnen - TZ",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wNnFNUnFhRS0tMW03SDJHM2VxckpZR2JmeHFaNGhKUXdVc0hzc0hlaXNxV0FtNFNPRHdXM2NOZG81aTFDVjVHSjZNOWg3eXVLUkl2YVJfb1A0bzBjQmlYRzFjaHh6M1lseXVneHhwYXZ3bWhMc2FF?oc=5",
+      "title": "MAN Werksführung in München - Landjugend Bayern",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYmllVlE0ZF9HVGs2WnBUSFNTdjllMVg3eFdGVFY0VHBrRVo0ejlCRjdmdlktcDY2UENlSjE0ZTB3a2FkWXdUVXFTSGQ3VXRkQlNEQWZ3VFg5RTJpM0cwdXdFalBWU08yc3VwckxhVFV5MFJFc0pkZ1RuRGtfRXRpYkVPSmhmODhkSnFUelVVWjY0d2tEb2J3ZHJVcS12aEpZdWNBcm5hNlpnRkk?oc=5",
+      "title": "Schwerer Unfall im Forschungszentrum bei München - Abendzeitung München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SSUl2bVNvakJIb0MyNDJmUFd3U2ZqTzFCYW12bTNobnhoTmJ6dzRoNTdETUU1R2VtajBhUlVYVDh1NGpmQ0xSeXpIckNmbGFrWFVmRUVoUGFyZlBzRVhncEJB?oc=5",
+      "title": "Biermuseum München: Eintritt, Führungen & Anfahrt - IN München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVi1wOUxKRnJaNl9STzB0emtpbWtERTBoMWZyMGIyWElLdlY3RGoxa1hFaGNSLXhUejNOcFJ0emg4MW5RWTZnV3k5ckVWNXVuaVdNNEQ0WHdtNHUzazhGVTdyTzVtZERjUTV5UEZjRFhBLVVkem1DTkZqVXJpa0poczRxM3doVk0?oc=5",
+      "title": "Im Planetarium: Tonelabs - Fragmented Frequencies am 04.12.2026 in Garching bei München - Rausgegangen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdnA2dGZLWjVZdURKMjh6UlQ3UGxSbzR2ckRBc1VWM3JYZmpPeFRsdmUwZUdlZHc4Y19OQXAyNHltRHg1c05fOFVPcVRtYi1GQ2h0aHZFSkdSRUxHQlpUaGxYMGNaVnd5Rkttb0lPNjhMZHVjQV8zbF82UC1GcXlMSkFyZlNhLWVqUFBxMGltN21vYlpma2h0eFJFOG8tYjl5aEduckxLRmtnbmhUVmdVQzl2RWdpRTdOR29jNkxkUE0ySlItNENfZ0FEQTFkWWYxSkZ0elpTZjRnb3hmWDQyY3lTTE8?oc=5",
+      "title": "Füh­run­gen durch Kirr­wei­ler: Mehr Ge­schich­ten als in Mün­chen oder Dres­den? - Die Rheinpfalz",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLUNhczRhVHZJd3lVS2dYVjNJMF9zcW94cU5EeURuV01vMWFVdDZhakI4a0hHSjNJNlk4SDRibG9Md1o5eUVad1htRkM0bVZEWXkyejZFczR3OE1EVWhOWkthMFFRaUlqYnJYWUw4R0hZU3JLN1E2SmpTUFpOQU95Y1U1X2pPQlpQWUo3SWlxUmo?oc=5",
+      "title": "München Tourismus: Führungen durch die Residenz - muenchen.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUlhhY25BdDVxR2NoX1RNb3J5OUl2eUR0MUtCRXlIem96R0NXdEU5VUFUdTNSdnZaYTJDMW1RUVhtUHFoVVRxUUZfdlJXZlE5V2swYy11ZGxySDJ3MEs5ZV9hR045amVEMmZWZjM0S2NCWHlEWFNHbmFCbXlGT3V3ZDBzN0R2VHU2X0xRSW55Y2RvSENIU3ZVZ1dTLWpPU1hIbTdWUGJVZlp6VTN2eGR3S0ZuMUU?oc=5",
+      "title": "Tag des offenen Denkmals: Die spannendsten Führungen in der Region München - Dachau - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNblBxRFRUM01DamxKeFNta1FRTF9zejhuTXo0dngybTNUb1F0SFV4cnNmU255SEg4alExcjhPV0FCN0NCNHY0Rl9uakxxell3azBsUWVaaWFNa19PTXJYNmpxRm9yempkRFNxMGltY2REaVVGUU9rb3BDWjIyNk9aME9zakN1Wng4UHU1YW9fNHozNDBMTXZoLTJJRTVVbXVldGc?oc=5",
+      "title": "KinderUni München an der TUM - TUM",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5PMzdiMko2ajZpQ1U2QWxVUldhMUdYcUZrMDQ5UnZ1NlhlUjZrZXk0ZXU4azB2dU1hbnlvVkpndlV0Wkk0WmsxRzBVZXNRVVhSMDFTZTE4Q3pSdlhVYzB0Xw?oc=5",
+      "title": "100 Jahre Quantenphysik - Max-Planck-Gesellschaft",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPenp3THoxQTRSa2tyMDNYRExFTXU3eDFKbFFMWHB1al9SeDVHaWlDR3ZORHBreTVtZUxLX2RKN0gwUzhQV1RQYmdFQW9qdnFPVWd6a3VWTUZlMWdiR3RYYXFtYWkwNnhabHd4X0p1Sk1JajJveF9uazN5MVJnOW02T1dVZ1FYcXdVTEVtSjBRQ3FQVjhHenNETWpoZmJ2UVFneXlQYy1nQjQ2dHFoYzdIMWNDNmt5TGFyN0tiYjJRQ0wxRW1sS3ljZUR0UWQwT2xxYUZUZjNCTTFXVlNpcjE2VDJTakxDaS1JOXR1aUl1Y1J5N05CVFplUFBDUldBb2lf?oc=5",
+      "title": "Nobelpreisträger in Garching: Realisieren, dass das Realität ist - Staatszeitung",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbjd5RHhHY0E4QzJ5bVV5cThvQUdTR1M3N1BuSXRVb1JYRnBpMzlwMVZfNlVEWWVFa2ZtU1k4SXVPNkZwRVVISWh5UXgxOHZIVllUdlZEbXFJRTE3R2tCV1BlTFRxaW9LbFhvWERTb2Q1STJuUHF0YVZrektCX2pIc2M2T3VaMnNZN3NDR2xPbw?oc=5",
+      "title": "Wissenschaft hautnah erleben - Brauwelt",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSlBMY3VTTEZaZklwQnY4M2lKWjJrcmxoMmpnTWVyLWhqTS10LTlJRzlLM3dfanBSLUwtTE1nUUgyT3pfWVFVVVEwN1JmY1l6d3E1WUN3X2ZDcU05TTVXZG9ORzBhOGQ2ZG1FbF9QLWhibnl0WVUwOWNYdTgtVGc3bGRTM21ITktvcXJPNGY0Y2tEekxLQTROM3MwR2psbGRtdjRIMnBRZE85ZmI3a0F0SGU5SEZsVXpYWGlUWG9BTFBsQU84WFl3?oc=5",
+      "title": "Garching: Tag der offenen Tür auf dem Campus - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQam5EMk5EYnF4YUEzQmdoODQ0LU5zZko1clBSLUVXakFBOXRFTlpsa0tXZllpdEg4X09rRExuLWdxalJFLUpZYVZNTGNRM202NndwN2NjSFVnbF9EWmdock14SXl6cWdreG55TTQ0Vm1ucGtHdDVaX1h4el9FQ091MmhFcUVfbXVIQkZtQ2xUNDBVTzdiWThHQ3E3XzRfd3RQU19DVWhDM0xFdw?oc=5",
+      "title": "Exkursion in die Forschungs-Neutronenquelle - TUM",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRU5FVjNMWWY3NU9EVHBRMFFCMThwWUZ5VVpRQmNYb01pYVYyZTdKd0JBSVdwYUdVQURSS1RVXzRnOFdCVkJ2eGdaYU1qQzdnQzUwSkhMSUhfcVBCNDh2UnlHWFB3aU5HeG8wM0doeFBhRkYwWTB0RDhKdG9OVjN1TzhNUFVBNTJ4UmpVTkJvX0ZmaWtuaFFGVFpFY1ZkTTJWcXZQa0RnVlJvQQ?oc=5",
+      "title": "Ausflüge zu Wissenschaftszielen rund um München - Abendzeitung München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTzY1cXBhUVFfTEhvX0lEeXEteEZLUkNMNkJaZlk2T0FBbFdyMlpQRjVDMjFaZ2lYX0xtaGpoNTczNE5tNDhTTnpXRktlajVSZmc1ci1LOGJvY1A1VE9pR3BjQlYxOFZ6Qko4dnJVbUNqSU5RcWFvUldmeE1qQzB1Yk5TbEtVNnlOT04yazdjazlVeUlrMlZ1ZUhVeG1vd3pxM1UxSWtxQVBGelNLdGR1S1REUnlYa0RlWmVQVDdHcGpxelBLZmlJ?oc=5",
+      "title": "Tag der offenen Tür an der TUM: Wissenschaft hautnah erleben am Campus Weihenstephan - nachrichten-muenchen.com",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPalhsMWduTDQtYWViMkZFTV9mZjR5Q0stYk9tNjNWTy1HczQzcGFTSUt0dUNWeGpTbFVpOUFLb1ZxV1gwSWJjQVdGaFBLVnNqTjFwczBhRnZTN2o1aWZUSDFTdHdIaXhFdk5qaHM5RXF0YmVPNEJzcHZ3N3UyRHhmb2o2dlBWOEdMUXdWd0dHN3lER0NXSFZFNFZJVE8yT0ExbHY0RVlNaWR4U3VYN0R5dW0tYlJZNlN2STRkZXZDa2dBU2VOOXk3Z2lGaVBBb2tJSjlSd1RpLXQ4Z2VrQnZlbmdyLUI5RGkzankyYkQ5UjRiVEFyR0YwcEwzMjYxbllHNmlYcGRrX2l0c1U?oc=5",
+      "title": "Eine halbe Milliarde Euro für das LRZ: Höchstleistungsrechenzentrum wird fit für die Zukunft gemacht - Wochenanzeiger",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcUUwZ2hGaW0tWlVFQmVkUHFjTzNZcm5IbzdsNU8tLTZoTHNnQUxEMWtDT1ZwdjRMeEZJRXhZeXBZVlNTREZqb2p1elVWUzNVX095ZDVWMERzV3JZaVd4ZUFDQU52X0d2SDdNdUFNWFc4bkN5S0xoTVNCU3IxM0VYWWI5cENuc1Bab0FjWUptaDB6NndsQ1hhMGx0Qmx4d3VJaGpLLVpmbDhYVndOV0cwUHhfZF9SaVl6QUQ0WHlBQXpYQVlwM1JoOUhWRGZrZERROUNZMk9KdkNxUnB2cUZTWDRQUTNCUQ?oc=5",
+      "title": "U-Bahn und Tram 2027: Diese Baustellen und Sperrungen kommen auf München zu - Abendzeitung München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdUtuWTBmcWFFRVd6RDFHTGZwZzBlU3FTUjdWbkFEREdzSXRvT2NvdldURmVwa1p6Nm5SNkJWdE1KNlpsbG96QzNsN25rWTVfV1phbzBrWFVIek9rTDZWR0N2WmptVGVHcWl5UTlkVU9xS0RoNTlsMjkyNmlKSXE4dFFFS0liWWxKVVpQc0FlaE1mSmxlYzhXMGctOVNSUG5teU9ELXZQSXdScGdpR29hQ0hDbGl1SEFpX29SbFlPOExKYVc0?oc=5",
+      "title": "Windkraft Onshore: Windpark Holzheim geht mehrheitlich an die Stadtwerke München - Energie & Management",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhRb0xSa3FHU21HNjh3dGRCTTBBcmJEZ0tCVzhjdkxVYzZIZS0tMVUzUEVaZHhHdWN6NEJPamNaaGlYYk50WGtqeUt6WnZzS2x6MUJfcFRhTllMYmtYc2NmSGZoRHBUcEJQandVWjlKSEdsMzcwU3VrWlhyWkZrZktuRmdFZkJtdUE5X2JIbmtxZ3RqZjQ0RHhMOXA?oc=5",
+      "title": "Ein Bahn-Profi für Münchens Verkehrswende - ZFK – Zeitung für kommunale Wirtschaft",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNllIaXZuVTJaLV9nUmpRaDNNOC1wc2lQRXBCRVB5SVF5eGNvSlNKLUVBai1HTVk0dVhiSUlEZ0cwaDE5dVFNSlJBeElURXNDbWZzSG5VVk5fUFlBdTVZdFNoa2lvMURkckl5eVhMZWNGOXhCOGczVU9vLVVBUXJaNGR2SWt2YUdCNWdJTVZGckJxNlZCWHM4bFJGYjQxZ1hSUkRHcWlUNzB6dktwendfUVBuSzFFbm9EVFEwM0VnV0FrUQ?oc=5",
+      "title": "Baustellenjahr 2027: Kritik am Schienenersatzverkehr bei U-Bahn und Tram - Abendzeitung München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VbDJtbWpTOEhBbVhYNXN4TWtNak5FTUNGcVVaeE9MVFZhZWRsTWJVV3ZlMTZ2ak9IUEt4eWk1UFVNa2ZwbTEtVmdCbUllZHRUSUhuOGJjRVo?oc=5",
+      "title": "PLÜCOM TRAINING startet Führungsprogramm 2027: neues Grundlagentraining und offene ... - Presseportal",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjRuSklsczlhLUpQQ1BTUGJQQW1xRENCSjZKUW5HbkNuVlVXdzFUZUg2bWtJdjFTbkktQk00Ti02NVhiQjM1QWl0eG0waktJb3YwemJkSi16VXZZUEJnZ0pTR01EY3FJTFcxeW9UUjFmQnViSEJYM1hBM1Y4WEhTVXN3MzZSUmZJbDBnME9LX0pXX3lrRkpWbUdoSTVPMGZsbURfd0RDVGg4SkxPNlNpMzEyUk1odw?oc=5",
+      "title": "Schaut euch die Ausstellung „Stonehenge“ an - muenchen.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUxOaUZfaE9BNEo0Vm95QU1mRHlFV3VfQ0gyNzlRYnpyRmFUWEVxNEU1RnB0TkZTb0MwMGtnRTVuWkJoRmV3RmdUY25ENWZoRDJzM2hZR1hCMlBBNGRfZ2hKam1wTjBzcER5TU81NGZRYmFjeWFTbVFCQmhpRjlJMXh6MnJmSHMwcEJGRHdfOXpjUndVYTRaN2dkX0ljRy1MY3N6N1BOWVhyYl9Tb1BXSkZXamZZMEJ3bHR3enp3?oc=5",
+      "title": "Personalie: Bahnmanager wechselt zu den Stadtwerken München - Energie & Management",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5sR0pHaUFFczhUYWQtWWhldktmTFNNT3g4cUl0X1R2U1VSN2wtRjBhOWZrbzN3VXE3VFdnM2o5UF9mNkVlOVkybThQNV85R2NlT245Qk9ldGE3OUs5dTEwV0RKQQ?oc=5",
+      "title": "Start der zweiten Staffel - ZFK – Zeitung für kommunale Wirtschaft",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbzZlRFYtVnVHa29mVjlTaXNieVUydXp6NFItc3A0ejRuOEYxeHBrNkdlTElmQmpwdHdrQ2hwYjVkekhXcU9ITlRXMG9fZTZnZGxHNnZoUHJ0dXlFN2EzSkFBMFUzazZVRmgwS05iVXFCd1BuWEZFMndEaXdGMmxPRUN4Q25DMVpSZUtTckgtVjJ5UGpIQmhib1NRWFFSN01pcFprekN1RE5LRzdvSmpUanpZOVU2c29CWmtJRGxUMA?oc=5",
+      "title": "Das gibt es nur heute: Geheime Orte in München öffnen ihre Tore - Abendzeitung München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX3doa0RtRlVDMWQ5VWRXN05aMEZkWEh5MVRnVElMRzBQNERPY1VnUEtJN2wyV1lmSU5LVUVuMTFKZURGSFNvVXZOcllaUGRMODB3d3ZkblNoY2pXSGd2bU1lT2E0dFR5Y2xHY3ZpWHF3TlJqT1U5OHpQZDlsQkJpNQ?oc=5",
+      "title": "Das zweite Oktoberwochenende 2023 wird toll // HIMBEER - München mit Kind",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBTZHVQOHpuTUh4WUsyckVOY28xYjZ5RUxrUDJ0STJsWEdrUUp6Y202Q1B6UVdUR1lIeDQ0WHZ5R2FIUDVLTlR0dC1laFNSUnBKblFpb3I3RzFLRXMtLTZpc21YYnJaRXBzYks3cHkzOGw?oc=5",
+      "title": "Mit deinem Team zur Handball-WM 2027 - Bayerischer Handball-Verband (BHV)",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmZ3ZjdJTDlKbUo0bVF4YWFiT0pxSGFPZzFZSVJtRzRGcXZGbFBUTzFjLXVOUVh2Qk5xeFVFM3FjaExWUHdSZEo5NVFEcUZ0MjZySGJPam40S0RCU3k3M2Z0Y0pvUFAzeWliaXc2ZlZvVU9zMmI4aW9aUE9Zd2R5LVhHakNPR0k3aTJfdnh6cmRNa1Ixb3FZ?oc=5",
+      "title": "Entdeckt historische Bauwerke in München neu - muenchen.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rQVhRTFYxUXFMaFdZNFlFSVhBZ0hWcktKU2xZVG84bmU0ZTJtaWpaZzk5X05lMHNjV0tuU2g1UDdidXQzU294X3VZXzVkNW91T1F1R216S2Y?oc=5",
+      "title": "Dreamscape am 16.02.2027 in München - Rausgegangen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTlphZ3ctbmNnQjM3b1JFN2RoZkpSMkd1cVBHeWlBcUZrRGVfbVdTdEJBQjZ1T1JucFJSMnNxWHNHM0JxNlA1NlU5YTdwSHhsVEpJSkFoM2pRSWljdEkteEV6OUVDelJYV3paRUVrWDFGZ1M4eGd4VU14VFA1WGo5TEkwMnZrWEVBcGpFQ29HQUNtdFBCdlQ2ZVIyRFB5aFprMWc3QlZ2OXRNNDFRT3NkdktyR3ctdi1tZmtZdE1ZOE5JU2JtQzZsLUlIbHJsWXJjRlBEeQ?oc=5",
+      "title": "Markenbotschafter stärken den Branchendialog für die Bau 2027 - Deutsches Handwerksblatt",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiU2NsLU1jcWRUcnFtbWYyWUR3WDNlY1JTaUNXWXVnR3FaVWVrcnoweFEyWlVmZExzbEM3cDBOWU9HZ2luek1DYVFoRlhGczZXd2UtVGhyV3pPekY3QTVheUdFb2dsWnA1SWdhM2VsTF9uYUU?oc=5",
+      "title": "Neuer Teaser weist auf Oasis-Rückkehr nach München hin - VISIONS.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XZjY2MzhndUtnWkhWQndXemtlakVEaWplUnpQNmVieGRmUVVyTDJ2V3ZjOHZPcjhLV3lGY2E0YVJ6OWw4VXd3VFY3cnBSN2tQQVVsV1NNVXFFZVd2MlVFU3JPOGgzbTBSNmxtTA?oc=5",
+      "title": "Handball-Familienfest zur WM 2027 - Bayerischer Handball-Verband (BHV)",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04YnJCRXN4aUhTVVYzUGdORUtuZzlUVGU5WmN4SjdIVmlJU0I1N3IyRDVMc01uV3VaX21lbm83YU8yQ0s2ZWMtNFJEbTNHWjhaU2kzblhGbFQwWDY2M1c2UGU0SzIwS1FLVzNDOXU2R3lveTI0WElV?oc=5",
+      "title": "Besichtigung Schloss Nymphenburg am 19.01.2027 in München - Rausgegangen",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVDRqYkV4YUdJSzloYlUxd3paMTlrajFnX3M2Nk9ZZ0VjZ1JCbnFIcDM5NnFTUEdCRl8xWmdPMmpVTVZadDl5UWtfM05zMWtrQWpHaTFUSF83Ym00YnRFSW50eEpsTHJaamMzQk9vaFBadENNVnJIc0RKSHFhTlZvVFFXTXJUR2plMDRUR2xYelE4eXdZaU1RQjBGYVJCelBHQ3V4UFZkLUtVSk9ySUdtQll5YWZINEl0bG1fTndIYXRNUUlqOTBxUTB6MG9jdnNOZzlKNEZBNUVTLUlpdGJtTEdlUQ?oc=5",
+      "title": "233 Wohnungen in Feldmoching: Erste Bewohner ziehen Ende 2027 ein - Merkur.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMm51Zmgzd1dTbHRrZWRJdklhT2s4VHZMWkRVYXJnbDlWNVFRMkZOSDZhc0oteXg4X19LZ3R6WFlPd01FdWhxem5nS1RXN3Y4b0F3N25kS3RDcG9Jci1xQlRZdHJUZk9JbXdWT1Z5a2ZScWNoY2VlUEg2NU95S1Y2Ym0tUS1wQXVOTUE?oc=5",
+      "title": "Ausschreibung zu möglichen FDDH-Förderungen im Jahr 202 - Bayerischer Handball-Verband (BHV)",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GOHFfMUxoTjRnLTV6SDhNUHB1ZC1oUzNTZjdvMHZVWFFKUEJreXpJSld0V1M3YTh0aURMeTlDT3oxZ1loR0VGOEdEbnpybEp5N2h5VGF3NnM1N29qQktaNw?oc=5",
+      "title": "Die Mini-WM 2026 startet in die ersten Runden! - Bayerischer Handball-Verband (BHV)",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNTY1bElJZ0dQeHNZS2cxTDE2N0pHVzQxdFgyM2E5TVhaMDJmbHFtQ25qeENncmIxak5iQ3JiR0t1UjA3WERfZnBMMnE1NGgzWFZRSnpXa0lIak5ZMVNoOFdsS3QxVkNQenNGT0tMUVRGT3puRXE3ekVraGJqYTJIU0VaN3lCTEdMaVVVdmtfbFFXLW9GOVVBeGd3VHIta0Y0THIzT28yNDh5WHZfeWRaM3M2cThnNlN3TlV0cmRwbVo0YlNmbFh2U0pnenNjUQ?oc=5",
+      "title": "Astronauten-Training in NRW: Hier beginnt die nächste Mondmission 2027 - RUHR24",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWkxhT1JSYWFNRGxNNTEwQ3dnX3RWdk8yLThHQl9jQnVva2gwbDIzS0tnNDlnUjdleFRyc01QM2ZlY3g5a3h6Y2V6TjZCb01ZZFJLVTZiOS1jZTRvTVlJdDdvSWRpS2VtV3R5Z1dsWW9ka0R1ZWlDWHBYcHNjeUxyQlowMDFXeHptbFMxaQ?oc=5",
+      "title": "Heißmann & Rassau erobern Wien - Abendzeitung München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE53S2FxNExzelcwX3hkUU55STZDYVV3VE1NRndBakJOUU43WkdvRE1xa0pTbG9zWC13OXJYb0NUbUszV3A1VEtHUHRLZnRPVHB5UXZyYg?oc=5",
+      "title": "Themenführungen & philosophische Gespräche - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9uOHJFMnZOOXVHMWVHUGFONEFWWWl5UDE4b3JnN0ZWMjExaVRra0ZNTEQxaU5WaVVXNXpOOU5XaUJOdWo2M2RvS05vLWt1TGZFU1J2Mw?oc=5",
+      "title": "Führungen & Verkostungen - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8wdDI0NGRaX0c2SE54UENlNkRGd01sNWM2dnFnc19HeGh2dkwxcW1HVGNKanZPTDV0cXNWYU9FZE9MNkNveENmMkNQVHozYXpYM1VsQg?oc=5",
+      "title": "Museum Villa Stuck - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1PQ0ZaUmh3VWxjbTFTYW5YNEgxa2p1aTFfeUhSZEdnUEhqNnVMS29mVVhvUlhtV3o5RF8zcW0xS2VQSURvNzVrMThRYUFBNzRYbEtPSw?oc=5",
+      "title": "Kunsthalle München - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12TXE0U2c4cUU2NFZDQ1huS201eDhMUUp3dWp0OGJfX1Q2aHRCT3RhYWlyVzVmTFpCRlRwRlNvU1Y0eUUxQ0dsakE5dzdLcUdxcExv?oc=5",
+      "title": "Führungskompetenz - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5HcWFiLWVPSEZManFRX2dRaUs2a01SYVRSNktXYWFnMnJaUmY4UzVnVGh4OXg3RmV5MUtKT2RHWEV5QmxNOG45eEpCT3cxTENvWDl1eg?oc=5",
+      "title": "Von Pasing bis Giesing: Spannende Stadtteilführungen in München - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5oalNzQlZhVmk4UmxDd0VuNXZWOVR6TnU4THVmRFo3WXRvWFFhelNMZldwdWFNWTF4SUlNdlh6bHdPejN6cGtvODRDMDhwNk5k?oc=5",
+      "title": "Positive Führung - Wie stärkenorientiertes Leadership Motivation, Resilienz und Leistung sichert - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9vcjZBLUtFSHctV0phV2JsbFJuZkl3bzg2YzU5MjBQcWN3MnhXMUpYdm1sRU5FRFJfYVZRUks5UTFTTWtNTl9JbUNiU3BRWVowY2c2Zw?oc=5",
+      "title": "Naturkundliche Exkursionen in und um München - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE11Z3VVenN1S3lfYmszNEtlaWVJUFZYTmlvdGhKVVZXQnByc2c1dGFPN09pNVBPczJ1dklOWEVGN2hSeXlPcmxkTWIydl9jY05nY0wyMw?oc=5",
+      "title": "Alte Pinakothek - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50a3o2enZJVS1ELXhhOFRMd2hNSy1LeWhWWUZTVjNLdndKQnpNcnY1Smx4RXFDTU40RWdsMElYRU13a29DaDR6YXQ3S0pkaEpyZUpv?oc=5",
+      "title": "Kunstführungen München – Spannende Führungen und kreative Angebote in Münchens Museen - Münchner Volkshochschule",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaWs4bHFsQnZHdWk4ZXlUbnhUQ190bU5UeTRsMFhBQ1lHeVlaRE5JOHJMYXhFZ3hkWnJiYjRTR1FjblpkQUlJMWJPUjFaakZEVUV5SlNNLTZZdENOa3BTLWNCN2Fyd05DTWxZUEJlSkdwbThtd050bE8wa2hIMHdnM1h5eDhIV2VlODhrSERFWFpYY1pybWs2VHlCUnd6Q2VC?oc=5",
+      "title": "Lange Nacht der Museen München 2026: Tipps zu Tickets, Programm und Routen - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeXVkZTdYWHBmUHpDRkxzcnlaNHZ3R3VIVV9rSVpEdjBmSHU2cl9KaG1XNHBSbGFFMnF3djRyS082Zk1kTU1hTUhhblJVZlY2SU44MW81ZmwwUjl4anZQZjdfUUtxdkZ5WGwtSno5WjJxeDB2SG9WbU9RSlpKcGpiNQ?oc=5",
+      "title": "So war die Lange Nacht der Museen 2026 in München - Stadtmagazin München 24",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQnB4QU5sZUdyc0xFSVNYWHNFYkxaU2lrSm95SmlkOE1TMGptM2hGcF9OQWNKNWxSZWxfc0VYb3RmR1dlTTFIS3FlSUxDVnkwT0djampNYTZlM3FBWjljeDBmZk9ESi1oNVU5S2p6QmhCRmowbnlJUmRaMnl5RkxJZW0yOEpLVDVJUmFQblJwNEQ1amh1RWRXSFpPVEVieEdsc0xBMGtiRjFlWG1JMWRBZ3hzQ2EwMVVEM3NmendsYWYydkNVcG5lUUZiUQ?oc=5",
+      "title": "27. Lange Nacht der Museen in München - Tickets gewinnen - Wochenanzeiger",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNFQwTGhyMG1ySzdaYWFsSFdCTkJMMEVoaXdaV3UwOGFlcjdWMmFuVWplWDJsTGo5dS0xRl96NVFxVlBNM19XZEJ6d011ZEJvSmRkWllvdWxpSHpoSF9PU0pyb2gyWlphUWVhYnU0cGtPMzUzR2pUU3U3eDdfbWswck8wXzlyVFRyOVJTMzVZWmtpWkF3bzB0eXk5aElsa2hnSzVxeWVSNEZaSDZydmlPZXlBMF9wUWNDLXFSTQ?oc=5",
+      "title": "München nachts im Museum: Die besten Stadtviertel-Tipps für die „Lange Nacht“ ohne lange Wege - Merkur",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTTkyc2MxdGFNeUZISFBTM2tGdFIyeGlObG9KaS1qZmIxZE9JdlFpR2JKZGlXdDFKYnpBTGpObGZSU3lPbWp4aFhFRXA5S3p6MFcwNDVrR2tnejhuSnJVcS1fckR3VmItU0ljaEdoUVVWOC1DU3ZfNkxPUDdlLThDQ0toYlNYc1VZVnJGRWlsVGNHcC1McV9vU2xZa21iZXU5MGg1Skl4TGZ3dGljdE1XYXh3aFVRWUxrcUE?oc=5",
+      "title": "Lange Nacht der Museen in München: Das sind die Tipps der AZ - Abendzeitung München",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5JRmYwRG55Tzc0MVktekxneUsydDBmYXh2eUx5QTZJRGt1S3o2MVdDMGVEdG43M1cwNmlwZmgzM1NwM1B3WGtXdEh5SGhTNmJZaTIxc01sQ0ZnNWRyalg3UEpKcGJFMHd5RGJtdFdMN093QQ?oc=5",
+      "title": "BLfD: Tag des offenen Denkmals - Samerberger Nachrichten",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ0Y4bEhMNkM3V2E1NERUNHU0b3JxTWFzR1FLanpwam5UNUNfV3dDUnBwWGlRRFNRaVhMNFR1RTVaT09ZM3k2Ti1KemhYb0tnLUlobmVzTjRDWl91b0pPNDVTOG1nd2tJcndoUlRnVHhEWGhHUXZqcFFLdVdyWHRyR3NZeGpSWW9jNzRpcUkzS3AyM2p3VFVSSXc2M05wenZJaDdmcjhRb3MtRElRWF8xVUVwTkZVZw?oc=5",
+      "title": "Von der historischen Tram bis zur großen Kunst: Münchens Museumsnacht 2026 - ganz-muenchen.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuLWF5czAwNUVrc2QtVFNReDI4WnYwRmx0cGUwN2RteFNhaU1abjRROE5SS2xxR1czLTdRLW0zbXBtVzdLbno3Sndlcm4xaFoxTW1GYXNWMFlOMG9ta0xKYThrYU45WDVmaFZFSlYwWGVOSmsyZkN2cHBrbjJmZw?oc=5",
+      "title": "Lange Nacht der Museen 2026: Neues und Highlights - Stadtmagazin München 24",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbWJaaE1FMmQxcnpHZXJLekhpdVllTmcxM0hqRzl6eE1pbm9VQVBLcjhJNWM1bGllQkR6NGdjQ3Z6RFJXazBITEpMSC02VGw2NXhYa0ZBQk5YYXRVRVJqSG9mZWtMTkFpR1IwcVFpdVVTYkIxbkJlcnhrY0lVanNjTlpZeVpwTGNTNWF3LVJtQWJiR1FfNXVIS2lSOV9QNDlhRDZhSEJYdjhKNDVkMVVF?oc=5",
+      "title": "Lange Nacht der Museen in München: 35 000 Besucher kamen - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbjFUbDRpRmRuY0Y2b19LZ3Ricm9TZ1lYdGRPN0paRFlRY2hic1JSUnpwbHNjUzNYX0x5ZWNteVBTclktZXdmMzVMTnBCLWNRRmltR1JTdUNUaExWWG5HcGQxcnRxX3U2RlNISExpUmJYY2VOWG9HWnQ2SUtzeHQ5OU9RNFROcWFMYmpXMzFpd1gzV011Nm9vZkdpSWdIaDNrLTE2UzFn?oc=5",
+      "title": "München Tourismus: Exklusive Baustellen-Führungen auf der Wiesn - muenchen.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUkRxX0JOWFNPMGUxLTZGM28zcWNKcExTOUl2a0lXVGJoWXFNVVdRUEt6dkJiM2paZ05wNjJobnF0aGxUZlJuTVJsT1kwSVZYQVVrZTRXR1Y3ZDNwZ2FtekJ3dmxvRThBWGN0bXk0S09XZGpKQ0ZNejQ0WTBQMXBETm1MWG01bjBM?oc=5",
+      "title": "Wiesn 2026: Baustellenführung übers Oktoberfest-Gelände – Sightseeing mit Schutzhelm und Sicherheitsweste - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdUVkXzhCWFNSdHRxMzI0T3gwbEpUclFrX0VDZDZSMUVIVUdseE04S2U3NDFRcWg5QkQxcFItMVB4NzYtc1E4M19HWEVFaXc2emVYTXNTZzJ3Um9DNGR2WFBuSHJGRjFhYzluck5hYTlVck1XS202TW9KdWdPWlhqMzVzWVpJNVhzTU4tN3BjY0JURW0xc2hWeTBUVkxaRUVCbUw2WnZLRVlIX1pISXVzb2hZcjdjemtT?oc=5",
+      "title": "Für tz-Leser: Exklusive Führung über die Baustelle des Deutschen Museums - TZ",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ1c0MkJrM1BIRklWMDNBYVlHNHpCTTJmS2dnWTRoRGZmMHVmRXh4cnZWbk45bzZBSTc3eFRRMjJ4eFdzYWpNM1czZjhNYjhiMDdTUVhYa1pBS19EN3ZzWjV4RDlfZ1FmT3Z1MWQzQnJ4bHBxMmtuWlZRcUlsekl0REJ0dTNwUXhKWl9fRE1CTDVZUFFLVXNRU05RbTJ5RExHU0V4RnR3dw?oc=5",
+      "title": "U5 Verlängerung nach Pasing: Projektvorstellung & Baustellenführung - muenchen.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaV9ORExMYl8ycUJ3NkpyNHlyUVA0dVBLQWNNUXN0cDNpZFMwelVuVGxpT3RWNFczd0ZocnV0Z2trVUNGNHMwWkR3Um12bW50N0hzbU02UTJXcW9FR24xcFJNTnhrMlNnSVpnR0dlZjJMdHdxTHRiSVdCc2gxVVk0YmZ0SmNSY09hUVJfSk1KWFowWVBmbUpZSWJuWkdMNWx2a0lZ?oc=5",
+      "title": "Flughafen München: Eröffnungstermin für Terminal 1 Pier steht - airportzentrale.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWtLeGlJczVFZGVaMkFQOUpEOHlPZUswMV9YQy1QWVNwYi1QZy1VM291WnpkUnhhWXBtdHNTNmRESWJJRy1NNERUcTVSX3cwb1lQRjhsT1VNZzEtVWlOVDhuaWE1cFRHYUlwUDgyM3puZHJTcTVoTXUxNS03MEgzUXRDN3JTTmVKNFFLaWJwVFpvbHpLTWEwRHN3?oc=5",
+      "title": "Tag der Schiene - Siemens Mobility Global",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVJ2UEk5ajV3bGdtZWhOSzkzakk4ZzlSSWpiZHBsU2hnaDhpdFJTWDZmZk9UWHR0ZTNRVG8zZUV0R2MyT0NSZExRSTJoX212Z2dIRlFwZ2lDWi02U1c3NW5ZSEc5dUVjUXhxQzVkLUF4OEJoM09kblh4bmhWbEtlZXo3WkZDS0w2?oc=5",
+      "title": "Tag der Schiene – Berufe rund um die S-Bahn - S-Bahn München",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQmVfSmxPeDJaTnZUOFNhRTRxN3BPN3AzX0tHVG8temFGZ2ZHVTFtQnJuQUdJV21yUHU4UHp2V0RYeDlGcVN3RWg1T1FUOXM4N0VfYjhWWkI3LVFPeUVPcFRDYlR4ZFktUW5rREZSYUNZeDNLazZlQWVEQzh1TU9nYmtZbnI4MjUycDRRNjdXY3Q?oc=5",
+      "title": "Flughafen München startet Probebetrieb im November - aero.de",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNSlNFVWhiYmVqdjR6WUlnaU0zck4yeXBkNGhlaGRPQ04zOXYtTVNUcWZDWVhmYjB2UUIxc0E4ZUJwS3c2MGlTdHlHV1JDSjFPdkswOTlYZTFHdzNXeWJCam1SZFFjNTJwLVNGYURDeU5Vd1hzcjlINlhrVVNWZ0FXbXhXcFFUTGEyYVVteUFnbWRFRmVLaGNhLTE2bDlVa3RNeTcwZjVYRnNoMEsxOWVPWjl1cjFFa1dWNjRlUHVKREtpVVhIaG94bGRKbThjc215TkNkenFiQVBKUlJ4OXBBSTBCSEU5UzFOWmd3TG5KckJ2Qzc2dVE?oc=5",
+      "title": "Münchner Flughafen sucht Freiwillige für Tests: „Einmaliger Blick hinter die Kulissen“ - Merkur.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORi1XLThtMU85d0FmOG9wNWVSRmJ3aVNmcUlORlA1WWlSc3Bkek1La3JvaC1rTm1uMEpTazhRZGwzMldRS28wTHBwX1JHUXJBZDNRRlpzX2JPRHdEU05HOE5iQVpfRUZxdjVuRTZJUjhOQjFhOGxCV1lfTHRkMW1VcTZqWE5WLVVUZUxUTEszclc0amRXOHZ3akVYd3B6dEN5a2t1OTY1UWNLRGtDeWQzYUlUY0RXSjUyb1FnTnk0NFRjQlRSSWd2Z25UVk5GQVk?oc=5",
+      "title": "Von der Sicherheitskontrolle bis zum Boarding: Komparsen testen neuen Flugsteig in München - t-online – München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbElIRjhsM3llZlQxYnY0eU9OV2pJZ2FMaWFfeEdxWXBGS0pHU2tXYnhzZEFpNGVFQi1uUTdFUjdPYk9Lajd0ZWhuSXpad0I0QWtNaUtsN2lJR3NWUVpIRkpZUHJfajZ3eFltemJwSEFoUlIyc2RsMHAwSHY2bEdOV1pwemNkYWNWSUdRR0F5cVVFNUw2RmVPOG5paw?oc=5",
+      "title": "Tag der Archive: Stadtarchiv und Monacensia sind mit dabei - muenchen.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84b1U0R0hZM1VoeHJVam0wMC1iQ1FvUi1XZzlOaEpIUXFseHNwQW5Na0NBYmpiVDhLRkJ4blJTczQzZ0MwMVBjTXlOb2ZQZXlMSEpMQUYyQjZ1ajhBcmtjWXhDc081TkE5UjNpd0IwWU5lTGlidnJ4bw?oc=5",
+      "title": "Tag der Archive 2026 - Bayerischer Landtag",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSE9XOTZPN2pGeXdCeU1IV05VRFdvRFVuWG83X1lqR1RjQ3RVN1MxNlVJa2E0bGhtcGduZXgzMUE5YTVDNFN6Yi1Yek5WSzljUGk0Nnc5V0ZkMFJjQ2kxUUZXWV83UVZOUU5XMW5WU3RHOVFhSm4ybjhIc1l3SklSXzdDMno3bUVRZ2R1LUxNMzJzazF6c2c?oc=5",
+      "title": "Tag der Archive 2026: Ausstellungen und Führungen in und um München - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWXBYQmJrQXAwcmpNQmJYRUxUbENpYVFsVTRBWWJHZ0FjN0UxN1FvempscGNCUFhBQ3huQ2U5QmZvQkk1eF9WNHlFT3UyLW03SDZjWW1lRHhITjVhS0tKMW9hcHZUdEtzdDFxWnZzTmhENlJWWm1rd1JDZVRjQWpGYnhIdjRQUnRVdlR0QXNmdTdZYXlzeWNXTUpNTWhmQk5UeWRqTkQyMEgxX205VUNGNjVqSk1id09OYU5Fd1RoSDl4VkE?oc=5",
+      "title": "Tag der Archive: Stadtarchiv und Monacensia öffnen ihre Bestände für Bürger - TZ",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMnlkekh3dm5oUDJxdGkta3FFWGF4RjltRE5uSUNKOHJQV3lYWF9iMy1EaWxMamtzQjd0SnBPdnJGLS1kSDZfWXYwcUlERU1FcnpmdkJSUURwZlh4S2pOZ0w0UHY3MUdsNC12SFlqTGtoS2JnbDhFOGhodEh4R3RqLUVSajZjd3hjUU1FbXlDblNnaGZfc29XaFMzelJYX3hhVDEtbFpBZVJjNW9vTG5jQkczNU1fZ1F3YzZxWG9xNDY5cHFYODdSdVJoeUh2LVlp?oc=5",
+      "title": "Noch keine Pläne am Samstag? Kostenlose Einblicke in Münchens bewegte Geschichte - Abendzeitung München",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOd21VUlhRNHB0WTRaZDE3ZlNIcUYtOS1OSi1HZ2RaRnFZUE9nQWQ1bTNLLUk2Y2dQN2Z2al9sYkFrWmRiQkp2alh4R2lldGtsejdFOVRnc2RuaktGY3N4V2Y1bndpWTFoLVhuRkNmZnlfbjRNYUEyNTVQNnBSQjhzWDBOSnVQc2U4OVlRT2RmaExSVFZSbWlFZ3ptaGR0Z2xkYUY2Rg?oc=5",
+      "title": "Was es bei den Architektouren 2026 zu sehen gibt. - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNvb1d6UGpCenlERmdxNFhhbXJmeXEtTV9XWTVsR0JKUjV1dC0xaXIxb2NtUXlHaDI2OHJmNmlmUU0yQlNmM0NYX0d0a0VpQVNPdFpKVkJvdWRjVEoweE96SjBraE1PTV9UXzl3Ulh3VkloeFhBZnhUdExJRk15UWtEaG9EdGlSejRTSFVSemdDSlpSQVNQQnU1X2JfTzZ2VGNCUlc1QWFYb0JhTEtkcWF0UndyZnFGVW8zWQ?oc=5",
+      "title": "„Offene Ateliers“ in Starnberg, Pöcking und Feldafing: Raumgreifende Kunst mit Tierwesen - SZ.de",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUZYMUZ6Nnk0Nk1KUkpLYlJxZW5qWEJ1RTl2cXpqMnJyVzFfTW1sc2pvemEwdnlVaElzN21DajVsTURHYUVnX2NyQzlTcnpPRXV3WjdYalhCRE9BWHpaN0kwMUJ4NEJLcjNSaTYzR3pCZm01R0oxNElYQnNuZXpNR0VsUVdFQlpLMmJqN045Q0tMN0dEZUNKbndZYnBQRWtuZ05waGJWX2N4WHYxVEs3eEZB?oc=5",
+      "title": "Offene Ateliers im Münchner Süden - Wochenanzeiger",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qeXV4QWI4YTVoWmcxd3NTUnZoZ0NSaEk5WlptMlltUDAyalh2VEJTM2dObE5USVQ5Y1Q5MU1HcFF5QjJnVk5HQlJJSk1OMXowd1QybkdqTGhzcWotUlYwZ1dWdEVyVUZ6X1pIUUN3?oc=5",
+      "title": "Open Westend 2027: offene Ateliers im Münchner Westend - ISARBLOG",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFVfYW1BdWZSNENzZHRRZlBQMnpaWkxHbUNTQ0hwRXVsZWVncEVDMGNncGdMNGZNRlZ0QmpVVlBydWcxbElfU2M2OEhHV3IxQmxVWUtfYW01TDl0QXRuQVg0NGNBWXJ5UUhJTGhQbGt3d1cyVkpUamY0b0FUSkg3N1lheG13SktIR09BZUxIdHA4YXJTWGhMLW1lTW5FUzU4VUE?oc=5",
+      "title": "„Offene Ateliers” geplant - Wochenanzeiger",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPR3R3SmVucWp4elF2M0tIeHNMUjg3VVp3WlJYVnhaU1B3dmlxNVBxdkFTRXRZZi0zRnFvQ0QyRkh4NFAzOEZ3U1VBRjBhOGExa1ROT3dHbEUzc1pZb3RVMDVrRG4wbTJ6VU5ZS1hqYUEzeWZPZFVlNE9vRlE2VWpxVHpETDV5ZDdyLWJ1bGRJekR2bW1ydkxHZWc3TVBkWVJjVGNmNTJkWkF2Tkx3ZHF1cUZiVmFKQWpLNnFlZ3RmRTh6QU9TU2g3UDVVQWR3bjhvSV9aSXpNbw?oc=5",
+      "title": "Frauengeschichten, Lichtschau und Mitmachstationen: Alle Infos zur Landesausstellung 2027 - Augsburger Allgemeine",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdEZfMGplOFhJUzNxajZTWkdNck81aTRqVGZtRTltb0lKOWoxbkxCMngtUXlkM0NWdGJFRHl0LTZhZmZPVXRHWUVTV2dad0E5a09nY3hXbng2SEdoSnMwRDdyUDFYNXlsc1AyTHNRZk14dEp4UjdoUE1OVEVlcW1kS0s3c2ZmZGdmVTFNZkEtVU1zOUVpR19mZlBOMVFfb1lXV0hqQUljT1NJNTN4RDhfelRLYWpZbXFMekZGci12SUVPZTBmRlJiSTZzeU42T1ZUYXpGQll3?oc=5",
+      "title": "Win-Win-Deal in Türkenfeld: Platz für Gewerbe und ein neues Zuhause für den Hundesport - Kreisbote",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOTnFtdWFwOFkzNWxqdGlhSU95Qnd3N0Ribm83ZmZQYzFoZTAzcnhqMXF6Y3AzWkJJUXN1Nkp1RkdHc3A1UlE5Mm92RFpIMlhTSWJzdFZBaGdJMTVzcnRLX0RFSk5aMUJhNFk0NHFTVFI4RGhSVXhBRVM0YVJtaUVwNWR6NWRWX0hicklmWUpOdUtPU2theTVwRVB6dU1fNFQ2bk9BODFQam9tbUpWWldnZTd1LXQwaUExeFJqbF82Q3pfaWU4Rkd3QzU5SUE0WVl1ZDlIdlhxaTZoUVVpcVM0bGM2WkxhYkMwU3A5c1l5NlUzeGNsQVVaWXFWa2E?oc=5",
+      "title": "Türkenfeld tauscht Hundesportgelände gegen Gewerbe – und macht Gewinn - Merkur",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVlZLMXB3ZVMtLUJMZzRncndlTDd1ZGpvSC1lOWpNQXVFbjkwd0xsUVIyRWlsdWtoTlA2NUFGOVpzMHcwSmxxUWxGYUNTaW8tVWRmUF9xRnF3eVFIeGhuWjJnNmVDcnh1anl6MUpuMjNtR1hJd25ZUUxmMm5aeXdaWXdVNGhNU3RNRmRxOHkzeDNPSERrRXRRb1ljWWpTdnMzUVUtWQ?oc=5",
+      "title": "Tickets für den ESA-ESOC Tag der offenen Tür 2026 - ESA",
+      "reason": "no_explicit_date",
+      "detail": "No explicit full event date (day + month + year) found"
+    },
+    {
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVUNSMlZOV184eUs2cnpJbW9rck5FQTFHQjJsZkJQcXZVODV5TkpVSnN3b0FLaXRGRkRJMEZOZUZyX0VQX0xuUHpSeHVqMFY4WlNCRkFZdGhvUUFiRlJtUFM1Rk1nSzh5dnRPUGJWOUdhRWxhS1FQT2lpamlLMzVZN2Y2azM5N3ZQYUl3eEhLVTAyMXpLY0oyNlVPLXJ4Z1ljamlvN3VaZDR3U25Tcy1CeEVXelp0TDZqbV9sYUxBb3lFQXF3eDRZT28xbHVkaXNRaXpTMXd5N2JLXzNEQkFv?oc=5",
+      "title": "Warum Kabarett die Stadthalle rettet – aber nicht alles tragen kann - Merkur",
+      "reason": "not_open_doors_event",
+      "detail": "No open-doors / behind-the-scenes / open-campus keywords detected"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag (Ostersonntag)",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-03-28 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-04-11 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-05-09 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-05-23 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-06-13 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-06-27 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-07-11 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvg.de/ueber-die-mvg/mvg-museum.html",
+      "title": "MVG Museum München – Öffnungstag",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-07-25 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.2.stammstrecke-muenchen.de/termine.html",
+      "title": "Termine - 2. Stammstrecke München",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-06-13 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/",
+      "title": "Bayerischer Landtag (Maximilianeum) – Abendführung für Einzelbesucher",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-05-03 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.bayern.landtag.de/besuch-im-landtag/abendfuehrungen/",
+      "title": "Bayerischer Landtag (Maximilianeum) – Abendführung für Einzelbesucher",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-07-28 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/info-tour-durch-das-stadtteilzentrum-hasenbergl-nordhaide-460-C-X122799",
+      "title": "Info-Tour durch das Stadtteilzentrum Hasenbergl-Nordhaide (MVHS)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-09-01 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.mvhs.de/kurse/natur-wissenschaft-technik/orte-der-wissenschaft/science-oder-fiction/besuch-im-zukunftsmuseum-nuernberg-mit-kuratoren-gespraech-460-C-X316167",
+      "title": "Science oder Fiction? – Besuch im Zukunftsmuseum Nürnberg mit Kuratoren-Gespräch (MVHS)",
+      "reason": "outside_radius",
+      "detail": "Nürnberg is 150.7 km from Marienplatz (limit: 30.0 km)"
+    },
+    {
+      "url": "https://forschungscampus-garching.de/",
+      "title": "Forschungscampus Garching - Tag der offenen Tür - Forschungscampus Garching",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-03 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.lrz.de/open-lab-day-26",
+      "title": "Open Lab Day 2026: Reality is Optional - Leibniz-Rechenzentrum",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-12-03 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.bi.mpg.de/tdot",
+      "title": "Tag der offenen Tür | Max-Planck-Institut für biologische Intelligenz",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-11-20 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.muenchen.de/veranstaltungen/freizeit/ausstellungen/tag-des-offenen-denkmals",
+      "title": "Tag des offenen Denkmals in München 2027: Das Programm",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-09-13 (before 2026-12-19)"
+    },
+    {
+      "url": "https://tag-der-schiene.de/",
+      "title": "Tag der Schiene | 18.-20. September 2026",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-09-20 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.byak.de/planen-und-bauen/architektur-baukultur/architektouren.html",
+      "title": "Architektouren - Bayerische Architektenkammer",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-12-03 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.tag-der-staedtebaufoerderung.de/",
+      "title": "Tag der Städtebauförderung: Start",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-06-12 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.vda.archiv.net/tag-der-archive.html",
+      "title": "Tag der Archive (VdA)",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2028-03-04 (after 2027-03-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-01-18 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-02-15 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-04-19 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-05-17 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-06-21 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-07-19 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-08-16 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-09-20 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-17 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-10-18 (before 2026-12-19)"
+    },
+    {
+      "url": "https://www.domagkateliers.com/veranstaltung-uebersicht",
+      "title": "DomagkAteliers – KunstSonntag (Offene Ateliers & Führungen)",
+      "reason": "past_event",
+      "detail": "Event ended on 2026-11-15 (before 2026-12-19)"
+    },
+    {
+      "url": "https://openwestend.de/",
+      "title": "openWestend – openWestend",
+      "reason": "beyond_horizon",
+      "detail": "Event starts on 2027-04-09 (after 2027-03-19)"
+    },
+    {
+      "url": "https://kunst-im-karree.de/",
+      "title": "Kunst im Karrée",
+      "reason": "past_event",
+      "detail": "Event ended on 2025-07-12 (before 2026-12-19)"
+    },
+    {
+      "url": "https://kunst-in-sendling.de/",
+      "title": "Freiheit – Sichtbar.Verknüpft.Frei.",
+      "reason": "long_running_exhibition",
+      "detail": "Multi-month span (2026-05-21 to 2027-05-21) is not a time-limited open-doors event"
+    }
+  ]
+}

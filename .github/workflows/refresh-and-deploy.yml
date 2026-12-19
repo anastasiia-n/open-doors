@@ -1,0 +1,343 @@
+name: Refresh Open Doors & Deploy Pages
+
+on:
+  schedule:
+    # Twice weekly: Mondays & Thursdays at 05:00 UTC (06:00 CET / 07:00 CEST)
+    - cron: "0 5 * * 1,4"
+  workflow_dispatch:
+    inputs:
+      city:
+        description: "City slug to refresh ('all' to refresh every registered city)"
+        type: string
+        default: "all"
+      force_publish:
+        description: "Bypass last-known-good publish guard if a sharp event drop is expected"
+        type: boolean
+        default: false
+      radius_km:
+        description: "Optional radius override in km (leave blank to use each city's configured radius)"
+        type: string
+        default: ""
+  push:
+    branches: ["main"]
+    paths:
+      - "web/**"
+      - "data/*/events.json"
+      - "cities/*/annual_anchors.json"
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "open-doors-pages"
+  cancel-in-progress: false
+
+jobs:
+  refresh-and-monitor:
+    runs-on: ubuntu-latest
+    outputs:
+      publish_allowed: ${{ steps.health.outputs.publish_allowed }}
+      critical: ${{ steps.health.outputs.critical }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install optional zero-quota dependencies
+        env:
+          HAS_GEMINI: ${{ secrets.GEMINI_API_KEY != '' }}
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install beautifulsoup4 ddgs
+          if [ "$HAS_GEMINI" = "true" ]; then
+            pip install google-genai
+          fi
+
+      - name: Run unit tests before live refresh
+        run: |
+          python3 -m unittest discover -s tests -v
+
+      - name: Resolve target city list from cities/ plugin registry
+        id: cities
+        env:
+          INPUT_CITY: ${{ inputs.city || 'all' }}
+        run: |
+          python3 - <<'PY'
+          import os
+          from cities import get_city_config, list_city_slugs
+
+          requested = os.environ.get("INPUT_CITY", "all").strip().lower()
+          if not requested or requested == "all":
+              slugs = list_city_slugs()
+          else:
+              slugs = [get_city_config(requested).slug]
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"slugs={' '.join(slugs)}\n")
+          print("Resolved target cities:", ", ".join(slugs))
+          PY
+
+      - name: Run live multi-city discovery collector
+        if: github.event_name != 'push'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TARGET_CITIES: ${{ steps.cities.outputs.slugs }}
+          FORCE_PUBLISH: ${{ inputs.force_publish }}
+          RADIUS_KM: ${{ inputs.radius_km }}
+        run: |
+          FORCE_FLAG=""
+          if [ "$FORCE_PUBLISH" = "true" ]; then
+            FORCE_FLAG="--force-publish"
+          fi
+          RADIUS_ARGS=""
+          if [ -n "$RADIUS_KM" ]; then
+            RADIUS_ARGS="--radius-km $RADIUS_KM"
+          fi
+          for CITY in $TARGET_CITIES; do
+            echo "=== Refreshing city: ${CITY} ==="
+            python3 -m collector \
+              --city "$CITY" \
+              --provider free \
+              --allow-nominatim \
+              --gemini-interval 4.5 \
+              ${RADIUS_ARGS} \
+              ${FORCE_FLAG}
+          done
+
+      - name: Read per-city health status flags
+        id: health
+        env:
+          TARGET_CITIES: ${{ steps.cities.outputs.slugs }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          cities = os.environ.get("TARGET_CITIES", "").split()
+          any_alerts = False
+          any_critical = False
+          allowed_cities = []
+          summaries = []
+
+          for city in cities:
+              p = Path(f"data/{city}/health_status.json")
+              if p.exists():
+                  s = json.loads(p.read_text(encoding="utf-8"))
+              else:
+                  s = {"has_alerts": False, "critical": False, "publish_allowed": True, "summary": "push deploy"}
+              if s.get("has_alerts"):
+                  any_alerts = True
+              if s.get("critical"):
+                  any_critical = True
+              if s.get("publish_allowed", True):
+                  allowed_cities.append(city)
+              summaries.append(f"{city}: {str(s.get('summary', '')).replace(chr(10), ' ')}")
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as fh:
+              fh.write(f"has_alerts={str(any_alerts).lower()}\n")
+              fh.write(f"critical={str(any_critical).lower()}\n")
+              fh.write(f"publish_allowed={str(len(allowed_cities) > 0).lower()}\n")
+              fh.write(f"allowed_cities={' '.join(allowed_cities)}\n")
+              fh.write(f"summary={' | '.join(summaries)}\n")
+          PY
+
+      - name: Sync allowed cities into web/data/ and regenerate cities.json
+        if: steps.health.outputs.publish_allowed == 'true'
+        env:
+          ALLOWED_CITIES: ${{ steps.health.outputs.allowed_cities }}
+        run: |
+          SYNC_ARGS=""
+          for CITY in $ALLOWED_CITIES; do
+            SYNC_ARGS="$SYNC_ARGS --city $CITY"
+          done
+          python3 scripts/sync_web_data.py ${SYNC_ARGS}
+
+      - name: Commit updated data as github-actions[bot] (no personal email)
+        if: github.event_name != 'push'
+        env:
+          TARGET_CITIES: ${{ steps.cities.outputs.slugs }}
+          ALLOWED_CITIES: ${{ steps.health.outputs.allowed_cities }}
+          HEALTH_SUMMARY: ${{ steps.health.outputs.summary }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          for CITY in $TARGET_CITIES; do
+            for F in \
+              "data/${CITY}/source_health.json" \
+              "data/${CITY}/health_status.json" \
+              "data/${CITY}/health_alert.md" \
+              "data/${CITY}/geocode_cache.json" \
+              "data/${CITY}/report.md" \
+              "data/${CITY}/llm_cache.json"; do
+              if [ -f "$F" ]; then
+                git add "$F"
+              fi
+            done
+          done
+
+          for CITY in $ALLOWED_CITIES; do
+            if [ -f "data/${CITY}/events.json" ]; then
+              git add "data/${CITY}/events.json"
+            fi
+            if [ -f "web/data/${CITY}/events.json" ]; then
+              git add "web/data/${CITY}/events.json"
+            fi
+            if [ -f "web/data/${CITY}/annual_anchors.json" ]; then
+              git add "web/data/${CITY}/annual_anchors.json"
+            fi
+          done
+          if [ -f "web/data/cities.json" ]; then
+            git add "web/data/cities.json"
+          fi
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(data): refresh Open Doors ($HEALTH_SUMMARY)"
+            git push
+          fi
+
+      - name: Private alert via auto-managed per-city GitHub Issues
+        if: always() && github.event_name != 'push'
+        uses: actions/github-script@v7
+        env:
+          TARGET_CITIES: ${{ steps.cities.outputs.slugs }}
+        with:
+          script: |
+            const fs = require("fs");
+            const cities = (process.env.TARGET_CITIES || "").split(/\s+/).filter(Boolean);
+            const { data: openIssues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: "open",
+              per_page: 50,
+            });
+
+            for (const city of cities) {
+              const statusPath = `data/${city}/health_status.json`;
+              const alertPath = `data/${city}/health_alert.md`;
+              const status = fs.existsSync(statusPath)
+                ? JSON.parse(fs.readFileSync(statusPath, "utf8"))
+                : { has_alerts: false, summary: "" };
+              const hasAlerts = Boolean(status.has_alerts);
+              const summary = status.summary || "";
+              const issueTitle = `⚠️ Open Doors Health Alert (${city})`;
+              const alertBody = fs.existsSync(alertPath)
+                ? fs.readFileSync(alertPath, "utf8")
+                : `Health alert triggered for ${city}, but ${alertPath} was not generated.`;
+
+              const existing = openIssues.find((i) => i.title === issueTitle);
+              if (hasAlerts) {
+                if (existing) {
+                  await github.rest.issues.update({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: existing.number,
+                    body: alertBody,
+                  });
+                  await github.rest.issues.createComment({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    issue_number: existing.number,
+                    body: `Updated health check for ${city} (${summary}). See issue body for current failing sources.`,
+                  });
+                } else {
+                  await github.rest.issues.create({
+                    owner: context.repo.owner,
+                    repo: context.repo.repo,
+                    title: issueTitle,
+                    body: alertBody,
+                  });
+                }
+              } else if (existing) {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: existing.number,
+                  body: `✅ All monitored sources for ${city} recovered (${summary}). Auto-closing this alert.`,
+                });
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: existing.number,
+                  state: "closed",
+                });
+              }
+            }
+
+      - name: Optional direct email via encrypted GitHub Secrets (Resend free tier)
+        if: always() && steps.health.outputs.has_alerts == 'true' && secrets.RESEND_API_KEY != '' && secrets.ALERT_EMAIL != ''
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
+          TARGET_CITIES: ${{ steps.cities.outputs.slugs }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from urllib.request import Request, urlopen
+
+          for city in os.environ.get("TARGET_CITIES", "").split():
+              status_path = Path(f"data/{city}/health_status.json")
+              alert_path = Path(f"data/{city}/health_alert.md")
+              if not status_path.exists() or not alert_path.exists():
+                  continue
+              status = json.loads(status_path.read_text(encoding="utf-8"))
+              if not status.get("has_alerts"):
+                  continue
+              body_md = alert_path.read_text(encoding="utf-8")
+              payload = {
+                  "from": os.getenv("RESEND_FROM_EMAIL", "Open Doors <onboarding@resend.dev>"),
+                  "to": [os.environ["ALERT_EMAIL"]],
+                  "subject": f"⚠️ Open Doors Health Alert ({city})",
+                  "text": body_md,
+              }
+              req = Request(
+                  "https://api.resend.com/emails",
+                  data=json.dumps(payload).encode("utf-8"),
+                  headers={
+                      "Authorization": f"Bearer {os.environ['RESEND_API_KEY']}",
+                      "Content-Type": "application/json",
+                  },
+                  method="POST",
+              )
+              with urlopen(req, timeout=15) as resp:
+                  print(f"Direct alert email sent for {city}, HTTP", resp.status)
+          PY
+
+      - name: Fail job on critical publish-guard block (after sending alerts)
+        if: steps.health.outputs.critical == 'true'
+        run: |
+          echo "Critical publish guard triggered for at least one city — last-known-good events.json preserved."
+          exit 1
+
+  deploy-pages:
+    needs: refresh-and-monitor
+    if: needs.refresh-and-monitor.outputs.publish_allowed == 'true'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout latest main
+        uses: actions/checkout@v4
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload static web/ artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "web"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

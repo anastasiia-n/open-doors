@@ -1,0 +1,24 @@
+{
+  "generated_at": "2026-12-19T09:19:17+00:00",
+  "city": "Munich",
+  "city_slug": "munich",
+  "has_alerts": true,
+  "critical": false,
+  "publish_allowed": true,
+  "healthy_sources": 55,
+  "total_sources": 56,
+  "alert_count": 1,
+  "failing_source_count": 1,
+  "preserved_tours_count": 0,
+  "publish_guard": {
+    "publish_allowed": true,
+    "critical_alert": false,
+    "reason": "Publish guard passed",
+    "prev_dated_count": 35,
+    "new_dated_count": 34,
+    "prev_recurring_count": 22,
+    "new_recurring_count": 20,
+    "forced": false
+  },
+  "summary": "55/56 sources healthy · 1 source(s) failing >= 2 runs"
+}
