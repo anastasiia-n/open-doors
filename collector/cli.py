@@ -115,16 +115,16 @@ def _parse_args(argv: Optional[list[str]] = None) -> argparse.Namespace:
     )
     parser.add_argument(
         "--gemini-model",
-        default="gemini-2.5-flash-lite",
-        help="Gemini model name when LLM extraction is enabled (default: gemini-2.5-flash-lite)",
+        default="gemini-3.5-flash-lite",
+        help="Gemini model name when LLM extraction is enabled (default: gemini-3.5-flash-lite)",
     )
     parser.add_argument(
         "--gemini-interval",
         type=float,
-        default=4.5,
+        default=4.2,
         help=(
             "Minimum seconds between Gemini API calls to stay inside free-tier RPM limits "
-            "(default: 4.5)"
+            "(default: 4.2)"
         ),
     )
     parser.add_argument(
@@ -558,8 +558,8 @@ def run_collector(
     rotation_slot: Optional[int] = None,
     max_results_per_query: int = 10,
     use_llm: str = "auto",
-    gemini_model: str = "gemini-2.5-flash-lite",
-    gemini_interval: float = 4.5,
+    gemini_model: str = "gemini-3.5-flash-lite",
+    gemini_interval: float = 4.2,
     llm_cache_path: Optional[str | Path] = None,
     allow_nominatim: bool = False,
     health_ledger_path: Optional[str | Path] = None,
