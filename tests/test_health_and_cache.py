@@ -413,6 +413,9 @@ class TestGitHubWorkflowHygiene(unittest.TestCase):
         self.assertIn("list_city_slugs", text)
         self.assertIn("deploy-pages", text)
         self.assertNotIn("@gmail.com", text)
+        for line in text.splitlines():
+            if line.lstrip().startswith("if:"):
+                self.assertNotIn("secrets.", line, "GitHub Actions step/job `if:` cannot reference `secrets` directly")
 
 
 if __name__ == "__main__":

@@ -273,12 +273,16 @@ jobs:
             }
 
       - name: Optional direct email via encrypted GitHub Secrets (Resend free tier)
-        if: always() && steps.health.outputs.has_alerts == 'true' && secrets.RESEND_API_KEY != '' && secrets.ALERT_EMAIL != ''
+        if: always() && steps.health.outputs.has_alerts == 'true'
         env:
           RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
           ALERT_EMAIL: ${{ secrets.ALERT_EMAIL }}
           TARGET_CITIES: ${{ steps.cities.outputs.slugs }}
         run: |
+          if [ -z "$RESEND_API_KEY" ] || [ -z "$ALERT_EMAIL" ]; then
+            echo "RESEND_API_KEY or ALERT_EMAIL not configured; skipping direct email alert."
+            exit 0
+          fi
           python3 - <<'PY'
           import json
           import os
