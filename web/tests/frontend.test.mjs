@@ -460,13 +460,14 @@ test("filters.js: parses real synced web/data/cities.json & web/data/munich/even
   assert.ok(defaultFiltered.events.length <= dataset.events.length);
   assert.equal(defaultFiltered.recurringTours.length, dataset.recurring_tours.length);
 
-  // Turning all categories & sectors ON shows every item
+  // Turning all active categories & sectors ON shows every non-school Locked-Door item
   const allOn = applyFilters(dataset, {
     ...createDefaultFilters(dataset.city.radius_km),
     categories: [...CATEGORY_IDS],
     sectors: [...SECTOR_IDS],
   });
-  assert.equal(allOn.events.length, dataset.events.length);
+  const expectedEligibleEvents = dataset.events.filter((e) => !isSchoolOrKitaItem(e));
+  assert.equal(allOn.events.length, expectedEligibleEvents.length);
   assert.equal(allOn.recurringTours.length, dataset.recurring_tours.length);
 });
 

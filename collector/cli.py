@@ -538,6 +538,8 @@ def _build_output_payload(
             "llm_calls_made": llm.calls_made if llm else 0,
             "llm_cache_hits": llm.cache_hits if llm else 0,
             "llm_prefilter_skips": llm.prefilter_skips if llm else 0,
+            "llm_errors": llm.errors_count if llm else 0,
+            "llm_cached_entries": len(llm._cache) if llm else 0,
             "publish_allowed": guard.publish_allowed,
             "health_summary": health_summary,
         },
@@ -768,7 +770,8 @@ def main(argv: Optional[list[str]] = None) -> int:
     print(
         f"Extractor: {stats['extractor_mode']} "
         f"(llm_calls={stats['llm_calls_made']}, cache_hits={stats['llm_cache_hits']}, "
-        f"prefilter_skips={stats['llm_prefilter_skips']})"
+        f"cached_entries={stats.get('llm_cached_entries', 0)}, "
+        f"errors={stats.get('llm_errors', 0)}, prefilter_skips={stats['llm_prefilter_skips']})"
     )
     print(
         f"Candidates: {stats['raw_candidates']} raw -> "

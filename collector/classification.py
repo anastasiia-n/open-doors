@@ -102,7 +102,8 @@ _SCHOOL_UNI_RE = re.compile(
 # Locked-Door collector guard: reject schools, Kitas, music schools, and student-recruitment
 # info days before they reach events.json (while preserving genuine research labs & archives).
 _SCHOOL_KITA_EXCLUDE_RE = re.compile(
-    r"\b(?:kita|kindergarten|integrationskindergarten|kinderkrippe|kindertageseinrichtung|hort|"
+    r"\b(?:kita|kindergarten|integrationskindergarten|kinderkrippe|kindertageseinrichtungen?|"
+    r"kinderhaus|kinderh[äa]user|kinderladen|elterninitiative|tagespflege|kinderschutz|zwergerl|hort|"
     r"grundschule|realschule|gymnasium|fachoberschule|berufsschule|berufsfachschule|"
     r"berufsbildungswerk|montessori|schulkalender|lyc[eé]e|musikschule|freies\s+musikzentrum|"
     r"campustag|open\s+campus|studieninfotag|hochschultag)\b",

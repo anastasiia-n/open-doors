@@ -14,6 +14,8 @@ from .classification import (
     NON_EVENT_REJECT_PATTERNS,
     NO_PUBLIC_TOURS_PATTERNS,
     OPEN_DOOR_POSITIVE_PATTERNS,
+    _LOCKED_DOOR_RESEARCH_EXEMPT_RE,
+    _SCHOOL_KITA_EXCLUDE_RE,
     _classify_event_sector,
     _translate_title_to_en,
 )
@@ -60,6 +62,10 @@ class GeminiExtractor:
         self.calls_made: int = 0
         self.cache_hits: int = 0
         self.prefilter_skips: int = 0
+        self.errors_count: int = 0
+        self.last_error: Optional[str] = None
+        self._disabled_reason: Optional[str] = None
+        self._consecutive_rate_limits: int = 0
         if self.cache_path and self.cache_path.exists():
             self._load_cache()
 
@@ -138,15 +144,16 @@ class GeminiExtractor:
             f"Discovery window: {from_date.isoformat()} + {horizon_days} days.\n"
             "Rules:\n"
             "1. Only mark is_valid_open_doors_event=true if this page describes a real public "
-            "open-doors, behind-the-scenes tour, city-wide open event, or school/university open "
-            "campus day.\n"
+            "open-doors event, behind-the-scenes tour, or city-wide open event at a place "
+            "normally closed to walk-in visitors (infrastructure, factories, labs, civic/backstage, "
+            "studios). Reject schools, Kitas, music schools, and student-recruitment info fairs.\n"
             "2. Extract ONLY an explicit full calendar date (YYYY-MM-DD) for the event itself. "
             "Do NOT use application deadlines, copyright years, or vague '2027' placeholders. "
             "If no explicit date exists, set start_date=null.\n"
-            "3. Preserve original German title_de and summary_de, and provide accurate English "
+            "3. Preserve original title_de and summary_de, and provide accurate, natural English "
             "title_en and summary_en.\n"
             "4. Categories must be a subset of: open_doors_classic, city_wide_open_event, "
-            "behind_the_scenes_tour, school_uni_info_day.\n"
+            "behind_the_scenes_tour.\n"
             "5. Tags must be a subset of: registration_required, free_entry, kid_friendly, "
             "city_wide_event.\n"
             "Return strict JSON with keys: is_valid_open_doors_event (bool), "
@@ -169,7 +176,7 @@ class GeminiExtractor:
         horizon_days: int,
     ) -> Optional[dict[str, Any]]:
         """Extract structured event JSON via Gemini, consulting cache and retrying HTTP 429s."""
-        if not self.is_available():
+        if not self.is_available() or self._disabled_reason:
             return None
 
         cache_key = self._make_cache_key(candidate.url, cleaned_text, from_date, horizon_days)
@@ -192,6 +199,7 @@ class GeminiExtractor:
                 )
                 parsed = json.loads(resp.text)
                 if isinstance(parsed, dict):
+                    self._consecutive_rate_limits = 0
                     self._cache[cache_key] = {
                         "url": candidate.url,
                         "cached_at": _utc_now_iso(),
@@ -207,6 +215,38 @@ class GeminiExtractor:
                     backoff = max(self.min_interval_seconds, 10.0) * (attempt + 1)
                     self._sleep(backoff)
                     continue
+                self.errors_count += 1
+                self.last_error = f"{type(exc).__name__}: {str(exc)[:220]}"
+                if self.errors_count <= 5:
+                    print(
+                        f"[Gemini] error #{self.errors_count} on {self.model}: {self.last_error}",
+                        flush=True,
+                    )
+                if any(
+                    fatal in msg
+                    for fatal in (
+                        "404",
+                        "not_found",
+                        "not found",
+                        "api_key_invalid",
+                        "api key not valid",
+                        "permission_denied",
+                        "403",
+                    )
+                ):
+                    self._disabled_reason = self.last_error
+                    print(
+                        f"[Gemini] disabling LLM for remainder of run (fatal error): {self._disabled_reason}",
+                        flush=True,
+                    )
+                elif is_rate_limit:
+                    self._consecutive_rate_limits += 1
+                    if "perday" in msg or "daily" in msg or self._consecutive_rate_limits >= 3:
+                        self._disabled_reason = self.last_error
+                        print(
+                            f"[Gemini] quota exhausted; falling back to rules for remainder of run.",
+                            flush=True,
+                        )
                 return None
         return None
 
@@ -288,6 +328,29 @@ def _extract_event_via_llm(
     event_sector = _classify_event_sector(
         f"{title_de}\n{venue}\n{combined_text[:2500]}", cats, candidate.sector_hint
     )
+
+    title_venue_block = f"{title_de}\n{venue}"
+    is_locked_door_exempt = event_sector in (
+        "water_energy_infra",
+        "factory_industry",
+        "brewery_food",
+        "aviation_transit",
+        "emergency_civic",
+    ) or bool(_LOCKED_DOOR_RESEARCH_EXEMPT_RE.search(title_venue_block))
+    if not is_locked_door_exempt and (
+        _SCHOOL_KITA_EXCLUDE_RE.search(title_venue_block)
+        or cats == ["school_uni_info_day"]
+    ):
+        return (
+            True,
+            None,
+            RejectedCandidate(
+                candidate.url,
+                title_de,
+                "school_or_kita_excluded",
+                "Excluded by Locked-Door policy (school, Kita, or applicant info day)",
+            ),
+        )
 
     event = Event(
         id=make_event_id(start_d, venue, title_de),

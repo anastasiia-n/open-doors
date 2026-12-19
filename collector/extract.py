@@ -232,6 +232,11 @@ def extract_event_from_candidate(
     )
 
     title_venue_block = f"{title_de}\n{venue_name}"
+    school_probe_block = (
+        f"{title_venue_block}\n{candidate.url}\n{combined_text[:400]}"
+        if event_sector == "education_community"
+        else f"{title_venue_block}\n{candidate.url}"
+    )
     is_locked_door_exempt = event_sector in (
         "water_energy_infra",
         "factory_industry",
@@ -240,7 +245,7 @@ def extract_event_from_candidate(
         "emergency_civic",
     ) or bool(_LOCKED_DOOR_RESEARCH_EXEMPT_RE.search(title_venue_block))
     if not is_locked_door_exempt and (
-        _SCHOOL_KITA_EXCLUDE_RE.search(title_venue_block)
+        _SCHOOL_KITA_EXCLUDE_RE.search(school_probe_block)
         or categories == ["school_uni_info_day"]
     ):
         return None, RejectedCandidate(
