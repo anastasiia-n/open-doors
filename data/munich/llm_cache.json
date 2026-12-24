@@ -1227,5 +1227,1229 @@
       "tags": [],
       "confidence_score": 0.0
     }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.ffw-muenchen.de/aktuelles/veranstaltungen/details/tag-der-offenen-tuer-der-abteilung-waldtrudering|bc310e9154f560eb": {
+    "url": "https://www.ffw-muenchen.de/aktuelles/veranstaltungen/details/tag-der-offenen-tuer-der-abteilung-waldtrudering/",
+    "cached_at": "2026-12-24T12:17:55+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Tag der offenen Tür der Abteilung Waldtrudering",
+      "title_en": "Open Doors Day of the Waldtrudering Fire Department",
+      "summary_de": "Traditioneller Tag der offenen Tür der Freiwilligen Feuerwehr München, Abteilung Waldtrudering, mit Fahrzeugausstellung, Fettbrandvorführung, Live-Übertragung des Wiesnanstiegs und Bewirtung.",
+      "summary_en": "Traditional open house event of the Munich Volunteer Fire Department, Waldtrudering section, featuring vehicle exhibitions, grease fire demonstrations, live broadcast of the Oktoberfest keg tapping, and food/drinks.",
+      "start_date": "2027-09-18",
+      "end_date": "2027-09-18",
+      "start_time": "11:00",
+      "end_time": "16:00",
+      "venue_name": "Gerätehaus Abteilung Waldtrudering",
+      "address": "Wasserburger Landstraße 202, 81827 München",
+      "city": "München",
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.swm.de/unternehmen/schule/besichtigungen-veranstaltungen|6828ff4e9de4fc1a": {
+    "url": "https://www.swm.de/unternehmen/schule/besichtigungen-veranstaltungen",
+    "cached_at": "2026-12-24T12:18:00+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The page describes educational tours and programs specifically tailored for school classes (Schulen) rather than a general public open doors event with a specific calendar date.",
+      "title_de": "Stadtwerke München (SWM) – Kraftwerks- & Geothermiebesichtigungen",
+      "title_en": "Municipal Utilities Munich (SWM) – Power Plant & Geothermal Tours",
+      "summary_de": "Angebote für Schulklassen zur Besichtigung von Energieerzeugungs-, Trinkwasser- und Verkehrsanlagen der Stadtwerke München.",
+      "summary_en": "Offerings for school classes to tour energy generation, drinking water, and transport facilities of Munich's municipal utilities.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Stadtwerke München",
+      "address": "Emmy-Noether-Straße 2",
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.vda.archiv.net/tag-der-archive.html|2f159dc3ec9a9a2a": {
+    "url": "https://www.vda.archiv.net/tag-der-archive.html",
+    "cached_at": "2026-12-24T12:18:08+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event date is in 2028, which falls outside the discovery window (2026-12-24 + 90 days).",
+      "title_de": "Tag der Archive (VdA)",
+      "title_en": "Day of the Archives",
+      "summary_de": "Bundesweiter Aktionstag mit Sonderführungen durch sonst unzugängliche Magazine und Einblicken hinter die Kulissen deutscher Archive.",
+      "summary_en": "Nationwide action day featuring special tours through normally inaccessible archives and behind-the-scenes insights.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Verschiedene Archive",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly",
+        "city_wide_event"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.tag-der-offenen-toepferei.de|2111673c21c228ce": {
+    "url": "https://www.tag-der-offenen-toepferei.de/",
+    "cached_at": "2026-12-24T12:18:12+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Tag der offenen Töpferei",
+      "title_en": "Open Pottery Day",
+      "summary_de": "Zahlreiche Keramikwerkstätten in ganz Deutschland öffnen im Rahmen des bundesweiten Tags der offenen Töpferei ihre Türen für Besucher.",
+      "summary_en": "Numerous pottery workshops across Germany open their doors to visitors as part of the nationwide Open Pottery Day.",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-14",
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "venue_name": "Verschiedene Keramikwerkstätten",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "open_doors_classic",
+        "city_wide_open_event"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly",
+        "city_wide_event"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://openwestend.de|b967b8d219652937": {
+    "url": "https://openwestend.de/",
+    "cached_at": "2026-12-24T12:18:16+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "openWestend – Offene Ateliers im Münchner Westend",
+      "title_en": "openWestend – Open Studios in Munich's Westend",
+      "summary_de": "Künstler und Ateliers im Münchner Westend öffnen ihre Türen für Besucher und präsentieren Ausstellungen, Musik, Malerei, Fotografie und Performances.",
+      "summary_en": "Artists and studios in Munich's Westend open their doors to visitors, presenting exhibitions, music, painting, photography, and performances.",
+      "start_date": "2027-04-09",
+      "end_date": "2027-04-11",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Verschiedene Ateliers im Westend",
+      "address": "Westend",
+      "city": "München",
+      "categories": [
+        "open_doors_classic",
+        "city_wide_open_event"
+      ],
+      "tags": [
+        "free_entry",
+        "city_wide_event",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://kunst-in-sendling.de|536002c64f595826": {
+    "url": "https://kunst-in-sendling.de/",
+    "cached_at": "2026-12-24T12:18:20+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The main event 'Offene Ateliers' took place in October 2026, which is outside the discovery window (2026-12-24 + 90 days). The page only lists past dates or unrelated ongoing exhibitions.",
+      "title_de": "Kunst in Sendling – Offene Ateliers",
+      "title_en": "Art in Sendling – Open Studios",
+      "summary_de": "Die offenen Ateliertage in Sendling fanden vom 9. bis 11. Oktober 2026 statt.",
+      "summary_en": "The open studio days in Sendling took place from October 9 to 11, 2026.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Verschiedene Ateliers in Sendling",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "city_wide_open_event"
+      ],
+      "tags": [
+        "free_entry",
+        "city_wide_event"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMingFBVV95cUxQR29UYzB1R1JWdnNQRFFZOHBxSjRZeHhBSFk5SXdYaUoyY25VY3VoQmdCcklzNEs2Y0d3MXRNUFAyT3lud3hWMWs5R3dldFk4bFNDWkNCQTNsVmNGNjRlbC1MOUVYSlpFUmhpTi1saFRVVjY2V0huRm9aa3J6NmpMZUo4Y2pqOFZiSzlIQVVkWXVNRExsQUdObDlQQld6Zw?oc=5|9794c442b010fbf1": {
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR29UYzB1R1JWdnNQRFFZOHBxSjRZeHhBSFk5SXdYaUoyY25VY3VoQmdCcklzNEs2Y0d3MXRNUFAyT3lud3hWMWs5R3dldFk4bFNDWkNCQTNsVmNGNjRlbC1MOUVYSlpFUmhpTi1saFRVVjY2V0huRm9aa3J6NmpMZUo4Y2pqOFZiSzlIQVVkWXVNRExsQUdObDlQQld6Zw?oc=5",
+    "cached_at": "2026-12-24T12:18:24+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is a career and study information day at a school (FOS Karlsfeld), which is explicitly excluded by the rules (reject schools, Kitas, and student-recruitment info fairs).",
+      "title_de": "Berufs- und Studieninfotag an der FOS Karlsfeld",
+      "title_en": "Career and Study Information Day at FOS Karlsfeld",
+      "summary_de": "Ein Berufs- und Studieninformationstag an der FOS Karlsfeld.",
+      "summary_en": "A career and study information day at FOS Karlsfeld.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "FOS Karlsfeld",
+      "address": null,
+      "city": "Karlsfeld",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 1.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMic0FVX3lxTE5IOW5oOGRjMlpTQ1RHQ0dLVHZ5aDVIY1FRTjBPajQ3RVVsdTJ3cGZqTVo5RTM5MjFsTGREejQtSl9CNTRxODdGVTNfZ1M5dXp2TVlHSGlESGJUTUtnUkU3cENGbW1qQ3lFUWw0OFByX0xHamc?oc=5|43a0b046d4e1cd6e": {
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5IOW5oOGRjMlpTQ1RHQ0dLVHZ5aDVIY1FRTjBPajQ3RVVsdTJ3cGZqTVo5RTM5MjFsTGREejQtSl9CNTRxODdGVTNfZ1M5dXp2TVlHSGlESGJUTUtnUkU3cENGbW1qQ3lFUWw0OFByX0xHamc?oc=5",
+    "cached_at": "2026-12-24T12:18:29+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is hosted by diversity München e.V., a youth center and association for LGBTQ+ youth. According to the rules, youth centers, community clubs, and similar organizations do not qualify as infrastructure, factories, labs, or civic backstage venues, and the page lacks an explicit date within the discovery window.",
+      "title_de": "diversity München: Tag der offenen Tür",
+      "title_en": "diversity München: Open House",
+      "summary_de": "Tag der offenen Tür bei diversity München, dem Jugendzentrum für queer Jugendliche.",
+      "summary_en": "Open house event at diversity München, the youth center for queer youth.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "diversity München",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzZtd1pzU3Bnamk3eEtsVmdLNG9qZWZfSk90bTNkRE4zckZ5RDNZVGlfMUJiRXBDQzdXa3hjeXl4RlV3VU9leVNXSnh2ZjhfSE5YdlROVjZnRWtieU9MelBjWm1ZNXdlaTlRb3JGUGhtWGtvbS1ycm1DNkhFdi1yLXlLNms2dDBxQ3l1ZzJLUTJsSHNfZWVVY1dvbUtQZDRUeGs0d0FrUHlRVUlkelNNdTd6bVpLdnJpajZ2WUx0NERuQmpMR28wNDJEVVdPQ003SUNnQ1Bn?oc=5|422d79419f1ea39a": {
+    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQMzZtd1pzU3Bnamk3eEtsVmdLNG9qZWZfSk90bTNkRE4zckZ5RDNZVGlfMUJiRXBDQzdXa3hjeXl4RlV3VU9leVNXSnh2ZjhfSE5YdlROVjZnRWtieU9MelBjWm1ZNXdlaTlRb3JGUGhtWGtvbS1ycm1DNkhFdi1yLXlLNms2dDBxQ3l1ZzJLUTJsSHNfZWVVY1dvbUtQZDRUeGs0d0FrUHlRVUlkelNNdTd6bVpLdnJpajZ2WUx0NERuQmpMR28wNDJEVVdPQ003SUNnQ1Bn?oc=5",
+    "cached_at": "2026-12-24T12:18:33+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "Insufficient specific date and event detail provided in the text snippet.",
+      "title_de": "Campus Garching: Einblick in Spitzenforschung bei Tag der offenen Tür",
+      "title_en": "Garching Campus: Insight into Cutting-Edge Research at Open House",
+      "summary_de": "Einblick in Spitzenforschung beim Tag der offenen Tür am Campus Garching.",
+      "summary_en": "Insight into cutting-edge research during the open house at the Garching campus.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Campus Garching",
+      "address": "Garching bei München",
+      "city": "München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry"
+      ],
+      "confidence_score": 0.4
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lQZ09hd0VXd2xWNnhaVVc2OUhYNmlpUmEyYUpSckpDNUVuc1dpbXhMSm1ISDVPU2FwbE9DV2htcTF4QWc3eEJJWkRiVXFndGEyN3Y0YlZXZVRkcFZ1cTBVVW9YTE4zTEdDSzZpOXJwaTVvYTJNaDgwM05ZM3dWcElJQTNuZV9rYmZCcmFMZkM3b3dmS3VneWNORjJtdEtV?oc=5|09864a1463ca7227": {
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQd3lQZ09hd0VXd2xWNnhaVVc2OUhYNmlpUmEyYUpSckpDNUVuc1dpbXhMSm1ISDVPU2FwbE9DV2htcTF4QWc3eEJJWkRiVXFndGEyN3Y0YlZXZVRkcFZ1cTBVVW9YTE4zTEdDSzZpOXJwaTVvYTJNaDgwM05ZM3dWcElJQTNuZV9rYmZCcmFMZkM3b3dmS3VneWNORjJtdEtV?oc=5",
+    "cached_at": "2026-12-24T12:18:38+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "Event is located in Hessen, outside the Munich target metro area (30.0 km radius).",
+      "title_de": "Polizei erleben – Ein Blick hinter die Kulissen - Polizei Hessen",
+      "title_en": "Experience Police – A Look Behind the Scenes - Hessen Police",
+      "summary_de": "Ein Blick hinter die Kulissen der Polizei Hessen.",
+      "summary_en": "A look behind the scenes of the Hessen Police.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Polizei Hessen",
+      "address": null,
+      "city": "Hessen",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMinAFBVV95cUxPT3hPUHFleF9QTUhxV0FfNktRNmdUelRuTk9ETkY3V3N0RTJDVUhuTUNUdGVQeGY3YVNKeDZtVGRjdWctcE5ncVNXTVZrZTlIU2dtSlp3cTYwNFVNRXhtbUt4ZWljeE80WC16bG1zQk1laG9UX056QzZXbjh5S0ZZM212UTB4VjRsczh1bS1PUlQ1Z0lNSzNZdmRTcEQ?oc=5|71d683590d085bc3": {
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT3hPUHFleF9QTUhxV0FfNktRNmdUelRuTk9ETkY3V3N0RTJDVUhuTUNUdGVQeGY3YVNKeDZtVGRjdWctcE5ncVNXTVZrZTlIU2dtSlp3cTYwNFVNRXhtbUt4ZWljeE80WC16bG1zQk1laG9UX056QzZXbjh5S0ZZM212UTB4VjRsczh1bS1PUlQ1Z0lNSzNZdmRTcEQ?oc=5",
+    "cached_at": "2026-12-24T12:18:41+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The provided text is merely a generic headline and snippet mentioning 'Tag der offenen Türen' without any specific event details, venue, or valid date within the discovery window.",
+      "title_de": "Ein Tag der offenen Türen",
+      "title_en": "An Open House Day",
+      "summary_de": "Ein Tag der offenen Türen - Abendzeitung München",
+      "summary_en": "An Open House Day - Abendzeitung München",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "München",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMid0FVX3lxTE4wNnFNUnFhRS0tMW03SDJHM2VxckpZR2JmeHFaNGhKUXdVc0hzc0hlaXNxV0FtNFNPRHdXM2NOZG81aTFDVjVHSjZNOWg3eXVLUkl2YVJfb1A0bzBjQmlYRzFjaHh6M1lseXVneHhwYXZ3bWhMc2FF?oc=5|fa6861a450c982fd": {
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wNnFNUnFhRS0tMW03SDJHM2VxckpZR2JmeHFaNGhKUXdVc0hzc0hlaXNxV0FtNFNPRHdXM2NOZG81aTFDVjVHSjZNOWg3eXVLUkl2YVJfb1A0bzBjQmlYRzFjaHh6M1lseXVneHhwYXZ3bWhMc2FF?oc=5",
+    "cached_at": "2026-12-24T12:18:45+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit date provided within the discovery window; the text is merely a generic landing stub for an organization's tour offering without a specific scheduled open day.",
+      "title_de": "MAN Werksführung in München",
+      "title_en": "MAN Factory Tour in Munich",
+      "summary_de": "Werksführung bei MAN in München organisiert für die Landjugend Bayern.",
+      "summary_en": "Factory tour at MAN in Munich organized for Landjugend Bayern.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "MAN Werk München",
+      "address": "Dachauer Str. 667",
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [],
+      "confidence_score": 0.2
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMixwFBVV95cUxNTzY1cXBhUVFfTEhvX0lEeXEteEZLUkNMNkJaZlk2T0FBbFdyMlpQRjVDMjFaZ2lYX0xtaGpoNTczNE5tNDhTTnpXRktlajVSZmc1ci1LOGJvY1A1VE9pR3BjQlYxOFZ6Qko4dnJVbUNqSU5RcWFvUldmeE1qQzB1Yk5TbEtVNnlOT04yazdjazlVeUlrMlZ1ZUhVeG1vd3pxM1UxSWtxQVBGelNLdGR1S1REUnlYa0RlWmVQVDdHcGpxelBLZmlJ?oc=5|da4c2d6ec4cc7220": {
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTzY1cXBhUVFfTEhvX0lEeXEteEZLUkNMNkJaZlk2T0FBbFdyMlpQRjVDMjFaZ2lYX0xtaGpoNTczNE5tNDhTTnpXRktlajVSZmc1ci1LOGJvY1A1VE9pR3BjQlYxOFZ6Qko4dnJVbUNqSU5RcWFvUldmeE1qQzB1Yk5TbEtVNnlOT04yazdjazlVeUlrMlZ1ZUhVeG1vd3pxM1UxSWtxQVBGelNLdGR1S1REUnlYa0RlWmVQVDdHcGpxelBLZmlJ?oc=5",
+    "cached_at": "2026-12-24T12:18:49+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is a university open house (TUM Campus Weihenstephan), which falls under educational institutions and student-recruitment info events, explicitly excluded by the rules.",
+      "title_de": "Tag der offenen Tür an der TUM: Wissenschaft hautnah erleben am Campus Weihenstephan",
+      "title_en": "Open Doors Day at TUM: Experience Science Firsthand at Weihenstephan Campus",
+      "summary_de": "Ein Tag der offenen Tür an der Technischen Universität München, Campus Weihenstephan, bei dem Besucher Wissenschaft hautnah erleben können.",
+      "summary_en": "An open doors day at the Technical University of Munich, Weihenstephan Campus, where visitors can experience science firsthand.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "TUM Campus Weihenstephan",
+      "address": "Weihenstephan",
+      "city": "Freising",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMifkFVX3lxTFBuLWF5czAwNUVrc2QtVFNReDI4WnYwRmx0cGUwN2RteFNhaU1abjRROE5SS2xxR1czLTdRLW0zbXBtVzdLbno3Sndlcm4xaFoxTW1GYXNWMFlOMG9ta0xKYThrYU45WDVmaFZFSlYwWGVOSmsyZkN2cHBrbjJmZw?oc=5|f21bdcf958874e89": {
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuLWF5czAwNUVrc2QtVFNReDI4WnYwRmx0cGUwN2RteFNhaU1abjRROE5SS2xxR1czLTdRLW0zbXBtVzdLbno3Sndlcm4xaFoxTW1GYXNWMFlOMG9ta0xKYThrYU45WDVmaFZFSlYwWGVOSmsyZkN2cHBrbjJmZw?oc=5",
+    "cached_at": "2026-12-24T12:18:54+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is 'Lange Nacht der Museen', which is a museum night rather than a dedicated 'Tag der offenen Tür' behind-the-scenes or infrastructure open-doors event.",
+      "title_de": "Lange Nacht der Museen 2026: Neues und Highlights",
+      "title_en": "Long Night of Museums 2026: News and Highlights",
+      "summary_de": "Neues und Highlights zur Langen Nacht der Museen 2026 in München.",
+      "summary_en": "News and highlights for the Long Night of Museums 2026 in Munich.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Verschiedene Orte",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWtLeGlJczVFZGVaMkFQOUpEOHlPZUswMV9YQy1QWVNwYi1QZy1VM291WnpkUnhhWXBtdHNTNmRESWJJRy1NNERUcTVSX3cwb1lQRjhsT1VNZzEtVWlOVDhuaWE1cFRHYUlwUDgyM3puZHJTcTVoTXUxNS03MEgzUXRDN3JTTmVKNFFLaWJwVFpvbHpLTWEwRHN3?oc=5|d6abaacbe0dac8e3": {
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWtLeGlJczVFZGVaMkFQOUpEOHlPZUswMV9YQy1QWVNwYi1QZy1VM291WnpkUnhhWXBtdHNTNmRESWJJRy1NNERUcTVSX3cwb1lQRjhsT1VNZzEtVWlOVDhuaWE1cFRHYUlwUDgyM3puZHJTcTVoTXUxNS03MEgzUXRDN3JTTmVKNFFLaWJwVFpvbHpLTWEwRHN3?oc=5",
+    "cached_at": "2026-12-24T12:18:58+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit event date within the discovery window was provided in the snippet or page text.",
+      "title_de": "Tag der Schiene - Siemens Mobility Global",
+      "title_en": "Rail Day - Siemens Mobility Global",
+      "summary_de": "Tag der Schiene bei Siemens Mobility Global.",
+      "summary_en": "Rail Day at Siemens Mobility Global.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Siemens Mobility",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.2
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVJ2UEk5ajV3bGdtZWhOSzkzakk4ZzlSSWpiZHBsU2hnaDhpdFJTWDZmZk9UWHR0ZTNRVG8zZUV0R2MyT0NSZExRSTJoX212Z2dIRlFwZ2lDWi02U1c3NW5ZSEc5dUVjUXhxQzVkLUF4OEJoM09kblh4bmhWbEtlZXo3WkZDS0w2?oc=5|8aeec6f2f3acd5a7": {
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbVJ2UEk5ajV3bGdtZWhOSzkzakk4ZzlSSWpiZHBsU2hnaDhpdFJTWDZmZk9UWHR0ZTNRVG8zZUV0R2MyT0NSZExRSTJoX212Z2dIRlFwZ2lDWi02U1c3NW5ZSEc5dUVjUXhxQzVkLUF4OEJoM09kblh4bmhWbEtlZXo3WkZDS0w2?oc=5",
+    "cached_at": "2026-12-24T12:19:03+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit date within the discovery window found in the text; appears to be a career info event regarding rail jobs rather than a general public behind-the-scenes open doors event.",
+      "title_de": "Tag der Schiene – Berufe rund um die S-Bahn - S-Bahn München",
+      "title_en": "Rail Day – Careers around the S-Bahn - S-Bahn Munich",
+      "summary_de": "Tag der Schiene – Berufe rund um die S-Bahn bei der S-Bahn München.",
+      "summary_en": "Rail Day – Careers around the S-Bahn at S-Bahn Munich.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "S-Bahn München",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.2
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMieEFVX3lxTE84b1U0R0hZM1VoeHJVam0wMC1iQ1FvUi1XZzlOaEpIUXFseHNwQW5Na0NBYmpiVDhLRkJ4blJTczQzZ0MwMVBjTXlOb2ZQZXlMSEpMQUYyQjZ1ajhBcmtjWXhDc081TkE5UjNpd0IwWU5lTGlidnJ4bw?oc=5|ea859298c78cb6c2": {
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE84b1U0R0hZM1VoeHJVam0wMC1iQ1FvUi1XZzlOaEpIUXFseHNwQW5Na0NBYmpiVDhLRkJ4blJTczQzZ0MwMVBjTXlOb2ZQZXlMSEpMQUYyQjZ1ajhBcmtjWXhDc081TkE5UjNpd0IwWU5lTGlidnJ4bw?oc=5",
+    "cached_at": "2026-12-24T12:19:11+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "Insufficient event details and missing explicit date (only year 2026 is mentioned without month and day).",
+      "title_de": "Tag der Archive 2026 - Bayerischer Landtag",
+      "title_en": "Day of the Archives 2026 - Bavarian Parliament",
+      "summary_de": "Tag der Archive 2026 beim Bayerischen Landtag.",
+      "summary_en": "Day of the Archives 2026 at the Bavarian Parliament.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Bayerischer Landtag",
+      "address": "Max-Planck-Straße 1",
+      "city": "München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry"
+      ],
+      "confidence_score": 0.3
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNvb1d6UGpCenlERmdxNFhhbXJmeXEtTV9XWTVsR0JKUjV1dC0xaXIxb2NtUXlHaDI2OHJmNmlmUU0yQlNmM0NYX0d0a0VpQVNPdFpKVkJvdWRjVEoweE96SjBraE1PTV9UXzl3Ulh3VkloeFhBZnhUdExJRk15UWtEaG9EdGlSejRTSFVSemdDSlpSQVNQQnU1X2JfTzZ2VGNCUlc1QWFYb0JhTEtkcWF0UndyZnFGVW8zWQ?oc=5|e1757033aab73568": {
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdDNvb1d6UGpCenlERmdxNFhhbXJmeXEtTV9XWTVsR0JKUjV1dC0xaXIxb2NtUXlHaDI2OHJmNmlmUU0yQlNmM0NYX0d0a0VpQVNPdFpKVkJvdWRjVEoweE96SjBraE1PTV9UXzl3Ulh3VkloeFhBZnhUdExJRk15UWtEaG9EdGlSejRTSFVSemdDSlpSQVNQQnU1X2JfTzZ2VGNCUlc1QWFYb0JhTEtkcWF0UndyZnFGVW8zWQ?oc=5",
+    "cached_at": "2026-12-24T12:19:19+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit event date provided in the text; it is a general news article about 'Offene Ateliers' without specific upcoming dates within the discovery window.",
+      "title_de": "„Offene Ateliers“ in Starnberg, Pöcking und Feldafing: Raumgreifende Kunst mit Tierwesen",
+      "title_en": "“Open Studios” in Starnberg, Pöcking and Feldafing: Immersive Art with Animal Creatures",
+      "summary_de": "Ein Zeitungsartikel über die offenen Ateliers in Starnberg, Pöcking und Feldafing mit raumgreifender Kunst.",
+      "summary_en": "A newspaper article about the open studios in Starnberg, Pöcking and Feldafing featuring immersive art.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Verschiedene Ateliers",
+      "address": null,
+      "city": "Starnberg",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.1
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUZYMUZ6Nnk0Nk1KUkpLYlJxZW5qWEJ1RTl2cXpqMnJyVzFfTW1sc2pvemEwdnlVaElzN21DajVsTURHYUVnX2NyQzlTcnpPRXV3WjdYalhCRE9BWHpaN0kwMUJ4NEJLcjNSaTYzR3pCZm01R0oxNElYQnNuZXpNR0VsUVdFQlpLMmJqN045Q0tMN0dEZUNKbndZYnBQRWtuZ05waGJWX2N4WHYxVEs3eEZB?oc=5|08183c3a2644c4dc": {
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeUZYMUZ6Nnk0Nk1KUkpLYlJxZW5qWEJ1RTl2cXpqMnJyVzFfTW1sc2pvemEwdnlVaElzN21DajVsTURHYUVnX2NyQzlTcnpPRXV3WjdYalhCRE9BWHpaN0kwMUJ4NEJLcjNSaTYzR3pCZm01R0oxNElYQnNuZXpNR0VsUVdFQlpLMmJqN045Q0tMN0dEZUNKbndZYnBQRWtuZ05waGJWX2N4WHYxVEs3eEZB?oc=5",
+    "cached_at": "2026-12-24T12:19:23+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "Insufficient details and lack of an explicit event date within the target window.",
+      "title_de": "Offene Ateliers im Münchner Süden",
+      "title_en": "Open Studios in Munich South",
+      "summary_de": "Offene Ateliers im Münchner Süden, bei Einblicken in Künstlerateliers.",
+      "summary_en": "Open studios in the south of Munich, offering insights into artists' workspaces.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Verschiedene Ateliers",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry"
+      ],
+      "confidence_score": 0.2
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.med.lmu.de/bmc/de/news/tag-der-offenen-tuer|8544888d4328c54a": {
+    "url": "https://www.med.lmu.de/bmc/de/news/tag-der-offenen-tuer/",
+    "cached_at": "2026-12-24T12:19:27+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Tag der offenen Tür - Biomedizinisches Centrum - LMU München",
+      "title_en": "Open House - Biomedical Center - LMU Munich",
+      "summary_de": "Das Biomedizinische Centrum (BMC) der LMU München öffnet seine Türen für einen Blick hinter die Kulissen der biomedizinischen Forschung mit Laborführungen, Vorträgen und Mitmachangeboten.",
+      "summary_en": "The Biomedical Center (BMC) at LMU Munich opens its doors to offer a behind-the-scenes look at biomedical research with lab tours, lectures, and interactive activities.",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-20",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Biomedizinisches Centrum (BMC) der LMU München",
+      "address": "Grosshaderner Str. 9",
+      "city": "Planegg-Martinsried",
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly",
+        "registration_required"
+      ],
+      "confidence_score": 1.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://mos-muenchen.de/2025/12/09/tag-der-offenen-tuer-2027|c1f0779321b35748": {
+    "url": "https://mos-muenchen.de/2025/12/09/tag-der-offenen-tuer-2027/",
+    "cached_at": "2026-12-24T12:19:32+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is a school open house (Montessori Fachoberschule München), which is explicitly excluded according to the rules.",
+      "title_de": "Tag der offenen Tür 2027 – MOS München",
+      "title_en": "Open House 2027 – MOS Munich",
+      "summary_de": "Tag der offenen Tür der Montessori Fachoberschule München mit Einblicken in das Konzept und die Fachrichtungen.",
+      "summary_en": "Open house of the Montessori Fachoberschule Munich providing insights into the school concept and programs.",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "start_time": "10:00",
+      "end_time": "15:00",
+      "venue_name": "Montessori Fachoberschule München",
+      "address": "Langfeldstr. 6",
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.eventbrite.de/e/neueroffnung-tag-der-offenen-tur-multiball-playroom-munchen-tickets-2005462712960|f9645ac6495c4da8": {
+    "url": "https://www.eventbrite.de/e/neueroffnung-tag-der-offenen-tur-multiball-playroom-munchen-tickets-2005462712960",
+    "cached_at": "2026-12-24T12:19:37+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Neueröffnung & Tag der offenen Tür: Multiball Playroom München",
+      "title_en": "Grand Opening & Open House: Multiball Playroom Munich",
+      "summary_de": "Tag der offenen Tür zur Neueröffnung am Frankfurter Ring! Testet von 10–20 Uhr kostenlos über 50 Spiele an unseren Multiball-Wänden.",
+      "summary_en": "Open house for the grand opening at Frankfurter Ring! Test over 50 games for free on our Multiball walls from 10 AM to 8 PM.",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "start_time": "10:00",
+      "end_time": "20:00",
+      "venue_name": "Multiball Playroom München",
+      "address": "Frankfurter Ring 127",
+      "city": "München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly",
+        "registration_required"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://mos-muenchen.de|3b75c0c48e72423c": {
+    "url": "https://mos-muenchen.de/",
+    "cached_at": "2026-12-24T12:19:44+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is a Tag der offenen Tür at a school (Montessori Fachoberschule München), which is explicitly excluded by the rules.",
+      "title_de": "Tag der offenen Tür",
+      "title_en": "Open House",
+      "summary_de": "Tag der offenen Tür an der Montessori Fachoberschule München.",
+      "summary_en": "Open house event at the Montessori Fachoberschule München.",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Montessori Fachoberschule München",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.pfennigparade.de/veranstaltung/offene-tuer-2027|cf71d182b7f89e4f": {
+    "url": "https://www.pfennigparade.de/veranstaltung/offene-tuer-2027/",
+    "cached_at": "2026-12-24T12:19:49+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is an open day for schools, daycare centers (Kitas), and educational institutions, which explicitly violates rule 1.",
+      "title_de": "Tag der Offenen Tür am 30. Januar 2027 – Pfennigparade",
+      "title_en": "Open House Day on January 30, 2027 – Pfennigparade",
+      "summary_de": "Die Bildungs- und Rehabilitationseinrichtungen der Pfennigparade laden zu einem Tag der offenen Tür mit Einblicken und Beratungen von der Krippe bis zum Abitur ein.",
+      "summary_en": "The educational and rehabilitation facilities of Pfennigparade invite visitors to an open house day with insights and consultations ranging from daycare to high school graduation.",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "start_time": "10:00",
+      "end_time": null,
+      "venue_name": "Stiftung Pfennigparade",
+      "address": "Barlachstr. 36, 80804 München",
+      "city": "München",
+      "categories": [],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AS7b37X5Nex5ay0NPAHfuMnHmbPc0oafc1Hf-fRtgdQ2dN2oLyLit2M2DZBipTGH6d-xyUcmJAL6EyP0ogrg2ZR-kzLd4eIwjG-Ks_0HadQC9gWNLFUKBXVKtXUWFJCCqccs0v7b1SuiHL7RDDMqWMTQij6T-9_9Rj4teiRwokJlWVPWMum5yaXIfpnGJiwfBDBli6j6LtJTcRDxE2qs1oKqFmI_d8erpT8L5gjiqkFwCjUA|d7319b610f78fab3": {
+    "url": "/go/v1/AS7b37X5Nex5ay0NPAHfuMnHmbPc0oafc1Hf-fRtgdQ2dN2oLyLit2M2DZBipTGH6d-xyUcmJAL6EyP0ogrg2ZR-kzLd4eIwjG-Ks_0HadQC9gWNLFUKBXVKtXUWFJCCqccs0v7b1SuiHL7RDDMqWMTQij6T-9_9Rj4teiRwokJlWVPWMum5yaXIfpnGJiwfBDBli6j6LtJTcRDxE2qs1oKqFmI_d8erpT8L5gjiqkFwCjUA",
+    "cached_at": "2026-12-24T12:19:57+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit full calendar date (YYYY-MM-DD) is provided for the event itself, only a vague 'Januar 2027' range.",
+      "title_de": "Kunst im Turm München: Tag der offenen Tür 2027",
+      "title_en": "Art in the Tower Munich: Open Doors Day 2027",
+      "summary_de": "Tag der offenen Tür im ‚Kunst im Turm‘ in den Räumen des Kirchturms von St. in München.",
+      "summary_en": "Open doors day at 'Art in the Tower' in the church tower rooms of St. in Munich.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Kunst im Turm (St. ...)",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry"
+      ],
+      "confidence_score": 0.3
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AS7b37X5Nex5ay0NPAHfuMnHmbPc0oafc1Hf-fRtgm7xm-SRX9hardwHWZKJp8YdL_UWY4d4ymk_uBRTeor4LdJUiaf0q7RkDj7Bf__csvmKuB10qtUQeAwsmDJClAtyH4P1afw5Qse690e9z3gWdqR7KA8sEKjWIt9qtIR-ALuQDIWAlLArZO_TUDugylW8Huww4yOMyn6gH0hOuhAU134JKcc-jmWvEErBsk2l21uwOfkI|9c2b7c16b5f46d0d": {
+    "url": "/go/v1/AS7b37X5Nex5ay0NPAHfuMnHmbPc0oafc1Hf-fRtgm7xm-SRX9hardwHWZKJp8YdL_UWY4d4ymk_uBRTeor4LdJUiaf0q7RkDj7Bf__csvmKuB10qtUQeAwsmDJClAtyH4P1afw5Qse690e9z3gWdqR7KA8sEKjWIt9qtIR-ALuQDIWAlLArZO_TUDugylW8Huww4yOMyn6gH0hOuhAU134JKcc-jmWvEErBsk2l21uwOfkI",
+    "cached_at": "2026-12-24T12:20:01+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "Pfennigparade is a social welfare organization focusing on people with disabilities, schools, therapies, and rehabilitation facilities, which falls under social/educational/health facilities rather than eligible infrastructure, factories, labs, or civic backstage venues.",
+      "title_de": "Pfennigparade München: Tag der offenen Tür 2027",
+      "title_en": "Pfennigparade Munich: Open House 2027",
+      "summary_de": "Tag der offenen Tür der Pfennigparade am Samstag, 30. Januar 2027.",
+      "summary_en": "Open house event at Pfennigparade on Saturday, January 30, 2027.",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Pfennigparade München",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.85
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AS7b37X5Nex5ay0NPAHfuMnHmbPc0oafc1Hf-fRtg8TJcXyj9dX9eK3EnVyo6hErz8DgDg3ksSbuZ3g_pCPgEJBglmnvJSXN1MjSryqSyQ6qZU-zbF5vXHPFLwpNlS96A8MK0x6CEqA5S_kbiCPpzZBMvxWjCOymRlDdK--7GVEsVnkGJIslcKwdcblDELhewY0RHc-FbOZLhkGmHKZCH2885z1iALlkbkMWr_hqjLFWQaQ3ceslU1BOfuT8iJZVvgIr9u59fG4qEsQK7_cFnGySBg|6b8e002d167d3615": {
+    "url": "/go/v1/AS7b37X5Nex5ay0NPAHfuMnHmbPc0oafc1Hf-fRtg8TJcXyj9dX9eK3EnVyo6hErz8DgDg3ksSbuZ3g_pCPgEJBglmnvJSXN1MjSryqSyQ6qZU-zbF5vXHPFLwpNlS96A8MK0x6CEqA5S_kbiCPpzZBMvxWjCOymRlDdK--7GVEsVnkGJIslcKwdcblDELhewY0RHc-FbOZLhkGmHKZCH2885z1iALlkbkMWr_hqjLFWQaQ3ceslU1BOfuT8iJZVvgIr9u59fG4qEsQK7_cFnGySBg",
+    "cached_at": "2026-12-24T12:20:05+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event is an open house for a film school study program / workshop (Drehbuchwerkstatt München at HFF), which falls under the exclusion rule for schools and student-recruitment info fairs.",
+      "title_de": "HFF: Tag der offenen Tür! – Drehbuchwerkstatt München",
+      "title_en": "HFF: Open Doors Day! – Screenplay Workshop Munich",
+      "summary_de": "Tag der offenen Tür der Drehbuchwerkstatt München an der HFF München im Kino 1 oder online am 16. Januar 2027 um 9:45 Uhr.",
+      "summary_en": "Open doors day of the Munich Screenplay Workshop at HFF Munich in Kino 1 or online on January 16, 2027 at 9:45 AM.",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "start_time": "09:45",
+      "end_time": null,
+      "venue_name": "HFF München | Kino 1",
+      "address": "Bernd Eichinger Platz 1, 80333 München",
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSgjQu65ftEaK8WDROONXCqyh0OW5RiIoyVsJ-KQfQnYMFbDYnSdSSDWN0joNbzNRfQIIy0ZlQYE6HjYD4dVGBHe34qRCG4XYP0GdJinOE76XqW_GWOoCv4JShy7DKytnCl1i4DAXdqXRAILvLNTckKkgsRLx0rrUQDP_-ixFdd8NfaVSoheC1B1BJigtwu-Q_4knTLspRMzMR-RbJTwhkjZQ_e2gsTQM|84df10ce226b5752": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSgjQu65ftEaK8WDROONXCqyh0OW5RiIoyVsJ-KQfQnYMFbDYnSdSSDWN0joNbzNRfQIIy0ZlQYE6HjYD4dVGBHe34qRCG4XYP0GdJinOE76XqW_GWOoCv4JShy7DKytnCl1i4DAXdqXRAILvLNTckKkgsRLx0rrUQDP_-ixFdd8NfaVSoheC1B1BJigtwu-Q_4knTLspRMzMR-RbJTwhkjZQ_e2gsTQM",
+    "cached_at": "2026-12-24T12:20:09+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "This is a university open campus event aimed at student recruitment (prospective students learning about bachelor's programs), which is explicitly excluded.",
+      "title_de": "TUM Open Campus Garching 2027",
+      "title_en": "TUM Open Campus Garching 2027",
+      "summary_de": "Die Campusse der TUM in München, Garching, Weihenstephan und Straubing öffnen im März 2027 ihre Türen für studieninteressierte Personen.",
+      "summary_en": "The TUM campuses in Munich, Garching, Weihenstephan, and Straubing will open their doors to prospective students in March 2027.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "TUM Campus Garching",
+      "address": "Boltzmannstraße 15",
+      "city": "Garching bei München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSg4-lDcISYIMsxja9MxpeyKYAmEiiLwYMX0sSXGLUn9bdSO6oq2acC9KB2RmDN7nAbHBievm5eGcSRutNElAkcEkBc8KIOc5zPL9kQ5sAJMtARR7PwZNJfi3u3eB7bZNlZLYAYv9USMBgMGauZkR1tPGYa1rrKhogrc1214fx10SA3tdvsoyHrgY9cYA8oUesnpQO|421e26e16b32032f": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSg4-lDcISYIMsxja9MxpeyKYAmEiiLwYMX0sSXGLUn9bdSO6oq2acC9KB2RmDN7nAbHBievm5eGcSRutNElAkcEkBc8KIOc5zPL9kQ5sAJMtARR7PwZNJfi3u3eB7bZNlZLYAYv9USMBgMGauZkR1tPGYa1rrKhogrc1214fx10SA3tdvsoyHrgY9cYA8oUesnpQO",
+    "cached_at": "2026-12-24T12:20:14+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Tag der offenen Tür Forschungscampus Garching - TUM",
+      "title_en": "Open House Research Campus Garching - TUM",
+      "summary_de": "Am Tag der offenen Tür am 3. Oktober 2026 erleben Besucher Wissenschaft hautnah auf dem Forschungscampus Garching bei Vorträgen und Führungen.",
+      "summary_en": "On Open Day on October 3, 2026, visitors to the Garching Research Campus will experience science up close in lectures and guided tours.",
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-03",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Forschungscampus Garching",
+      "address": "Boltzmannstraße 15, 85748 Garching bei München",
+      "city": "Garching bei München",
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsShOKndLnKF-QJnY87rbw98QPyuIRS0QKUjHjjJiGQodezGIsKlx5OpqDp0skg4vEBx6vx4piQVL6--EJXPP2mzgUJLEAqglDXJOIFlk2xRbZnoRg7OLC_Vt_xeWTOFycY2nCJLOqxI5NzRcM6auCptGBTsPq7xYPd7KcZTPCCRNaIzamxe3UelGq0N02JAOJbdykav5wNuSxqdN__OCxH5fWYEYlPelQkj5BHOf_JJxDwcC60QkPDJ9_1BKdY1h3fsGppCweRPWCiHIzxTMjzwmgUwc6D681dn0aRfhM9gxszCw|52a63428a410f280": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsShOKndLnKF-QJnY87rbw98QPyuIRS0QKUjHjjJiGQodezGIsKlx5OpqDp0skg4vEBx6vx4piQVL6--EJXPP2mzgUJLEAqglDXJOIFlk2xRbZnoRg7OLC_Vt_xeWTOFycY2nCJLOqxI5NzRcM6auCptGBTsPq7xYPd7KcZTPCCRNaIzamxe3UelGq0N02JAOJbdykav5wNuSxqdN__OCxH5fWYEYlPelQkj5BHOf_JJxDwcC60QkPDJ9_1BKdY1h3fsGppCweRPWCiHIzxTMjzwmgUwc6D681dn0aRfhM9gxszCw",
+    "cached_at": "2026-12-24T12:20:18+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "Event date (2026-10-03) is outside the discovery window (2026-12-24 to 2027-03-24).",
+      "title_de": "Tag der offenen Tür Forschungscampus Garching - TUM",
+      "title_en": "Open House Garching Research Campus - TUM",
+      "summary_de": "Am Tag der offenen Tür am 3. Oktober 2026 erleben Besucherinnen und Besucher am Forschungscampus Garching Wissenschaft in Vorträgen und Führungen hautnah.",
+      "summary_en": "At the open house day on October 3, 2026, visitors can experience science up close through lectures and guided tours at the Garching Research Campus.",
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-03",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Forschungscampus Garching",
+      "address": "Boltzmannstraße 15",
+      "city": "Garching bei München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsShXbqyJclanbJhnmFnk_3mv5DZfIYWwjlts57o7K_mP0_dfR0cCbvwiP0wPdQBGWJVQhTPWw-cOtRkDVNvCzCEc_reA-Mwg4HQayrrDbfTKMLUOcSclhfxui30WJBQ9uu-ybdTRMFUKpTY80GqoKTvS21GjHAq0tsWqlOztqZXxtZhvYHRTXyYJPGpmnALWARTKC87-vk9jRI_cMMzxcSpmaYucPjYKKQaws|2bf6d64a5c08ebab": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsShXbqyJclanbJhnmFnk_3mv5DZfIYWwjlts57o7K_mP0_dfR0cCbvwiP0wPdQBGWJVQhTPWw-cOtRkDVNvCzCEc_reA-Mwg4HQayrrDbfTKMLUOcSclhfxui30WJBQ9uu-ybdTRMFUKpTY80GqoKTvS21GjHAq0tsWqlOztqZXxtZhvYHRTXyYJPGpmnALWARTKC87-vk9jRI_cMMzxcSpmaYucPjYKKQaws",
+    "cached_at": "2026-12-24T12:20:22+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No matching open doors event found on the page; search results returned empty.",
+      "title_de": "Tag der offenen Tür in Garching b. München 2026 - Termine & Infos",
+      "title_en": "Open Doors Day in Garching near Munich 2026 - Dates & Info",
+      "summary_de": "Zu deinen Kriterien haben wir leider nichts gefunden.",
+      "summary_en": "Unfortunately, we found nothing matching your criteria.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Garching b. München",
+      "address": null,
+      "city": "Garching bei München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 1.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsShsW8Qs14BogwpYI0fU72tDbGqFnyxZlf5_d3cWJXTUET-1l0UnuGQQPn83kj2BgaJt1uqFgqlM62eeh9nuHoAB5rpic-y86AOCVsS4wAnZUUTtxFXSamq_VPHl9xFbJVBCEljjts7GYQn3a8vW8XXy7l59x3LmTmLHFdn0WoKLVMMws4cn8FoK4O-ReC8SBr0F8UimzXtXEAER75Z0SkNp-bU0unl6JEuQL1l4IPCg|943206edf47e4e78": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsShsW8Qs14BogwpYI0fU72tDbGqFnyxZlf5_d3cWJXTUET-1l0UnuGQQPn83kj2BgaJt1uqFgqlM62eeh9nuHoAB5rpic-y86AOCVsS4wAnZUUTtxFXSamq_VPHl9xFbJVBCEljjts7GYQn3a8vW8XXy7l59x3LmTmLHFdn0WoKLVMMws4cn8FoK4O-ReC8SBr0F8UimzXtXEAER75Z0SkNp-bU0unl6JEuQL1l4IPCg",
+    "cached_at": "2026-12-24T12:20:26+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event date (2026-10-03) falls outside the discovery window (2026-12-24 to 2027-03-24).",
+      "title_de": "Forschungscampus Garching - Tag der offenen Tür",
+      "title_en": "Garching Research Campus - Open Doors Day",
+      "summary_de": "Der Tag der offenen Tür im Forschungszentrum Garching bei München bietet viele interessante Einblicke.",
+      "summary_en": "The Open Doors Day at the Garching Research Center near Munich offers many interesting insights.",
+      "start_date": "2026-10-03",
+      "end_date": "2026-10-03",
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "venue_name": "Forschungszentrum Garching",
+      "address": "Boltzmannstraße",
+      "city": "Garching bei München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.0
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSh9_WtM1EM7ODE1SR_HJBMvHj9mu1hHHpULzKJ1YranBD-7Dcbil-7bes0RQ8DIhdQsV-Vg4RCiYGsMY-SVrY2mNCVda6nOchipaT8rW8RopMWqFFJNZhjISwveImt7or9jcnKUN-LEQG-xxddDkSlMiZNzD7Ffg-4vkO_StabJy3bxx7DDNMEGloYEKF2s1ixxN32xtFcupbENBTFxKe_lQKCynJnC-yODsRiAlqthuqtho5qbgCE3QQBQ|8b4e39de64a54a1b": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSh9_WtM1EM7ODE1SR_HJBMvHj9mu1hHHpULzKJ1YranBD-7Dcbil-7bes0RQ8DIhdQsV-Vg4RCiYGsMY-SVrY2mNCVda6nOchipaT8rW8RopMWqFFJNZhjISwveImt7or9jcnKUN-LEQG-xxddDkSlMiZNzD7Ffg-4vkO_StabJy3bxx7DDNMEGloYEKF2s1ixxN32xtFcupbENBTFxKe_lQKCynJnC-yODsRiAlqthuqtho5qbgCE3QQBQ",
+    "cached_at": "2026-12-24T12:20:30+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event date (September/October 2024) is outside the discovery window (2026-12-24 to 2027-03-24).",
+      "title_de": "Tag der offenen Tür am Forschungscampus Garching",
+      "title_en": "Open House at Garching Research Campus",
+      "summary_de": "Der Forschungscampus in Garching öffnet seine Türen für Besucher.",
+      "summary_en": "The research campus in Garching opens its doors to visitors.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "venue_name": "Forschungscampus Garching",
+      "address": null,
+      "city": "Garching bei München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.3
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSiPKt85VKH-YY30oL0BieSYPxfCPd3YgES1DrYbitggt9KgoRyLmAPkewT6mYstCW-4KvEpTpZPxft9iFjhc9wR-Wanr7ARRNWECOZWHa-qw2OpeaidU209gx5f55wrSK5OXfhiWXD4PpRd9jOf38hI7_LmEKpH3dVgNEMomNSW_LBQ8|18f7e18c998318d0": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSiPKt85VKH-YY30oL0BieSYPxfCPd3YgES1DrYbitggt9KgoRyLmAPkewT6mYstCW-4KvEpTpZPxft9iFjhc9wR-Wanr7ARRNWECOZWHa-qw2OpeaidU209gx5f55wrSK5OXfhiWXD4PpRd9jOf38hI7_LmEKpH3dVgNEMomNSW_LBQ8",
+    "cached_at": "2026-12-24T12:20:35+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit event date (YYYY-MM-DD) is provided within the discovery window.",
+      "title_de": "Tag der offenen Tür auf dem Forschungscampus Garching",
+      "title_en": "Open House at the Garching Research Campus",
+      "summary_de": "Tag der offenen Tür auf dem Forschungscampus Garching in der Walther-Von-Dyck Str. 6, 85748 Garching bei München.",
+      "summary_en": "Open house event at the Garching Research Campus located at Walther-Von-Dyck Str. 6, 85748 Garching near Munich.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Forschungscampus Garching",
+      "address": "Walther-Von-Dyck Str. 6, 85748 Garching bei München",
+      "city": "Garching bei München",
+      "categories": [
+        "open_doors_classic"
+      ],
+      "tags": [],
+      "confidence_score": 0.3
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSiqxbwS2eb22AoIjf_yemGSpCoZMDj_1gkEosu0T8rq3VQYLgiWIadF6AN4-FqJaUJYzechxrAM3Yy5a3VzHpN_SF-ybt-Ad948FgEIlGUmM9uBQ74rKUssRrG3dV7rCquLnN110t9rRdCi2p96zx6dGVSXLL54IYmhl66im6yQRc1OqmGf0kuJRoJupfuZoydCmg4hB4UvByFpYNMVSvR8o2NjNvaHbLQpYYSuoW81qiH2wCP0tEozZGUClSgkHp29W2WUYLFY-mi4FHnQaVLAo|1e0dd90da71d7377": {
+    "url": "/go/v1/AQQcgI8pP-J1ay0NPAFuhQOzXOcaFdx-DvAFdnsSiqxbwS2eb22AoIjf_yemGSpCoZMDj_1gkEosu0T8rq3VQYLgiWIadF6AN4-FqJaUJYzechxrAM3Yy5a3VzHpN_SF-ybt-Ad948FgEIlGUmM9uBQ74rKUssRrG3dV7rCquLnN110t9rRdCi2p96zx6dGVSXLL54IYmhl66im6yQRc1OqmGf0kuJRoJupfuZoydCmg4hB4UvByFpYNMVSvR8o2NjNvaHbLQpYYSuoW81qiH2wCP0tEozZGUClSgkHp29W2WUYLFY-mi4FHnQaVLAo",
+    "cached_at": "2026-12-24T12:20:39+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event date falls outside the discovery window (2026-12-24 to 2027-03-24). The snippet mentions 'Oktober', which does not fall within the specified date range.",
+      "title_de": "Tag der offenen Tür auf dem Forschungscampus Garching",
+      "title_en": "Open Doors Day at the Garching Research Campus",
+      "summary_de": "Oktober öffnet der Forschungscampus in Garching von 10-17 Uhr seine Türen. Geboten werden Mitmachaktionen, Führungen, Science Slams, Vorträge und mehr.",
+      "summary_en": "In October, the research campus in Garching opens its doors from 10 am to 5 pm. Activities, guided tours, science slams, lectures, and more are offered.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": "10:00",
+      "end_time": "17:00",
+      "venue_name": "Forschungscampus Garching",
+      "address": "Boltzmannstraße, 85748 Garching bei München",
+      "city": "Garching bei München",
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.8
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66gLQAYcaQ3s58xDL-MzviXkeLowr6jS1z33PnV9DCFUyoR5yjTjtCFO3AO8IgXqtJRca-MKhVYSU_tuf2xs5JDTcsWScrrZCp6tRF9ySsaHYAdLfw1uiKYZVt1nsQgBXDUjT75U45nWa0X-JEyN2CxEyUwfJUAAtq8Bm1LHaiXlnUMhBA588ABzdAmK09NLRb8Aw|894f5f6c5325af61": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66gLQAYcaQ3s58xDL-MzviXkeLowr6jS1z33PnV9DCFUyoR5yjTjtCFO3AO8IgXqtJRca-MKhVYSU_tuf2xs5JDTcsWScrrZCp6tRF9ySsaHYAdLfw1uiKYZVt1nsQgBXDUjT75U45nWa0X-JEyN2CxEyUwfJUAAtq8Bm1LHaiXlnUMhBA588ABzdAmK09NLRb8Aw",
+    "cached_at": "2026-12-24T12:20:47+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit specific date is provided for the event; it only mentions regular tours without a calendar date within the discovery window.",
+      "title_de": "Brauerei Hofbräu München",
+      "title_en": "Hofbräu München Brewery",
+      "summary_de": "Das Hofbräu München bietet regelmäßig Führungen an, die informative und erlebnisreiche Einblicke hinter die Kulissen der Münchner Traditionsbrauerei ermöglichen.",
+      "summary_en": "Hofbräu München regularly offers guided tours providing informative and exciting behind-the-scenes insights into the traditional Munich brewery.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Brauerei Hofbräu München",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [],
+      "confidence_score": 0.2
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66gTiB7iiZTqyOM4GsoU0fwJpFBTwy927vuhlX4_krF4AfK6JGqBBUcJLChDNVVup5E1Ijck5Y7SgFHhgIfHbBgpX_0_hNPG-kkAotT5zcn9-7HVOA4g1ZoHYqoZQrRkY0r3ZP1ZLGqgiT7ZvTHxNJymnGodg5BVMNwVMGOg_uhBf92W6oGb9vXaid7iPVOXu42fZzDVaioRxuDA|879ff3e61663f7b3": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66gTiB7iiZTqyOM4GsoU0fwJpFBTwy927vuhlX4_krF4AfK6JGqBBUcJLChDNVVup5E1Ijck5Y7SgFHhgIfHbBgpX_0_hNPG-kkAotT5zcn9-7HVOA4g1ZoHYqoZQrRkY0r3ZP1ZLGqgiT7ZvTHxNJymnGodg5BVMNwVMGOg_uhBf92W6oGb9vXaid7iPVOXu42fZzDVaioRxuDA",
+    "cached_at": "2026-12-24T12:20:51+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "Commercial brewery tour and tasting requiring booking, not a specific single-day public open doors event (Tag der offenen Tür) with a concrete date within the discovery window.",
+      "title_de": "Bier- und Brauereiführung München: Infos & buchen",
+      "title_en": "Beer and Brewery Tour Munich: Info & Booking",
+      "summary_de": "Erleben Sie eine Brauereiführung mit Blick hinter die Kulissen und Bierverkostung im Brauereiturm.",
+      "summary_en": "Experience a brewery tour with a behind-the-scenes look and beer tasting in the brewery tower.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Brauereiturm München",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [
+        "registration_required"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66gssQfLAIKOVgXS5HqiC7OnbMBAY7Q-ZZvyP_YQJbjt07T3m0JfD4E1eu6D_q3qiUqmUklmKnCRVekUKt6277vXGwrWaxtyULn-x03ek9WzPMeNBPY9fDRkJG_gY2Y85EnpVp-tqQaM5Mjziv9i0lBWdjWSSAMa61g-X9iThOxN8Ejk7qHIAhFeZQdVFc2tV2KNMiUZUFucbvaaWZ05IPNJIP|210041448439bdfa": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66gssQfLAIKOVgXS5HqiC7OnbMBAY7Q-ZZvyP_YQJbjt07T3m0JfD4E1eu6D_q3qiUqmUklmKnCRVekUKt6277vXGwrWaxtyULn-x03ek9WzPMeNBPY9fDRkJG_gY2Y85EnpVp-tqQaM5Mjziv9i0lBWdjWSSAMa61g-X9iThOxN8Ejk7qHIAhFeZQdVFc2tV2KNMiUZUFucbvaaWZ05IPNJIP",
+    "cached_at": "2026-12-24T12:20:59+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit event date provided in the text or snippet.",
+      "title_de": "Führung durch die Spatenbrauerei",
+      "title_en": "Guided Tour of the Spaten Brewery",
+      "summary_de": "Erleben Sie eine Brauereiführung mit Blick hinter die Kulissen und Bierverkostung im Brauereiturm.",
+      "summary_en": "Experience a brewery tour with a look behind the scenes and beer tasting in the brewery tower.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Spatenbrauerei",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "confidence_score": 0.2
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66g4sZOOv1rxpPFV_SrQ_8rvLiMiahmDJHw-SiCBbJywchAH7YHUfVtscysTJH1bEjXw2zUnVI6IqXkHMy5ll_Eo96PhXZhrPsdnQKwIoCvAM4G3Vylubp_mDvlnoVEXJTty92tYXpgjMyZc65IIzzl1rbl_IwqUSk0lgvIt3m2fsH5YEYfRmrXv761zq7GrbPZLniPLM5Bu_Sc-x20NaXCJQRW0D66egLzfcDHdILEO-ATLoDpxXHd5M3WaGUcRfOrALZNh3x0O8rVehT5NzSrrHby_jLWzUtsIRE8t7brp5fGNL0GjRf651uzots3YYNuk7_Rdta0JsKTRym8EDSwf1s1_cLiHEOFKAXHgWmjkDmH9btp3OSZR6NX52U5OhNd3zweYKpk4SZ44UHMXSiLNl0RcoyOtqFD5JXVE5UDLpps38O8j4DApg2YA_gdcK6QzGKw9TtjZu3w1_OteO96mCt4wYldsSbw8OIglLvX_8KcHMXQHuZ2iR0QoVTvfNBFEil1EdnUu6bUvUH|9f5041cd72b9cbb5": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66g4sZOOv1rxpPFV_SrQ_8rvLiMiahmDJHw-SiCBbJywchAH7YHUfVtscysTJH1bEjXw2zUnVI6IqXkHMy5ll_Eo96PhXZhrPsdnQKwIoCvAM4G3Vylubp_mDvlnoVEXJTty92tYXpgjMyZc65IIzzl1rbl_IwqUSk0lgvIt3m2fsH5YEYfRmrXv761zq7GrbPZLniPLM5Bu_Sc-x20NaXCJQRW0D66egLzfcDHdILEO-ATLoDpxXHd5M3WaGUcRfOrALZNh3x0O8rVehT5NzSrrHby_jLWzUtsIRE8t7brp5fGNL0GjRf651uzots3YYNuk7_Rdta0JsKTRym8EDSwf1s1_cLiHEOFKAXHgWmjkDmH9btp3OSZR6NX52U5OhNd3zweYKpk4SZ44UHMXSiLNl0RcoyOtqFD5JXVE5UDLpps38O8j4DApg2YA_gdcK6QzGKw9TtjZu3w1_OteO96mCt4wYldsSbw8OIglLvX_8KcHMXQHuZ2iR0QoVTvfNBFEil1EdnUu6bUvUH",
+    "cached_at": "2026-12-24T12:21:00+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The page describes an ongoing art/cultural exhibition in Pasinger Fabrik rather than a specific open-doors event or behind-the-scenes tour with an explicit date.",
+      "title_de": "Betriebsführungen in München – Kultur, Technik & Innovation erleben",
+      "title_en": "Company Tours in Munich – Experiencing Culture, Technology & Innovation",
+      "summary_de": "Ausstellungsdauer in der Pasinger Fabrik vom 9.10.2026 bis 14.3.2027",
+      "summary_en": "Duration of the exhibition at Pasinger Fabrik from October 9, 2026 to March 14, 2027",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Pasinger Fabrik",
+      "address": "August-Exter-Straße 1",
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.1
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66hCPgMvPOxoV618M_Kf3Gjx2ZxcjNo4RBGqcFCigIV_ZYp40IecVPkiK8k--3xrdYGUbBkJFpSHH6Bh7wRSrhL_UdpMvhmptxSXl7FtnSty02CeA-YvMHC8jQN2gV2-uf4AZiPsNqm8MICBl1IIMgfW1y5-X54uDIh1bXs_Ec6KM_6FQ-Vak8PSd_05fKXLj_Tj59f_UsbI7czPI9wlL_tGQ4Ag|cf8cbdc2f2d4a69c": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66hCPgMvPOxoV618M_Kf3Gjx2ZxcjNo4RBGqcFCigIV_ZYp40IecVPkiK8k--3xrdYGUbBkJFpSHH6Bh7wRSrhL_UdpMvhmptxSXl7FtnSty02CeA-YvMHC8jQN2gV2-uf4AZiPsNqm8MICBl1IIMgfW1y5-X54uDIh1bXs_Ec6KM_6FQ-Vak8PSd_05fKXLj_Tj59f_UsbI7czPI9wlL_tGQ4Ag",
+    "cached_at": "2026-12-24T12:21:05+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Führung durch die Spaten-Brauerei",
+      "title_en": "Guided Tour through the Spaten Brewery",
+      "summary_de": "Werfen Sie einen Blick hinter die Kulissen der Spaten-Brauerei und erfahren Sie Wissenswertes zur Firmengeschichte.",
+      "summary_en": "Take a look behind the scenes of the Spaten brewery and learn interesting facts about the company's history.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Spaten-Brauerei",
+      "address": "Marsstraße 46-48",
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "confidence_score": 0.85
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66hXQ0nOYMW7u3earlgFmgYBi-gT6KyqWdkJf-6_887A9jAaG5uJaTd9Kml0esxvapAz-xY-dZE3XY-lINuh_VFFxsuj80tnBn4i7_m9a3H4VRAL00_njJGCrlHXCYQ1_1FVOVPYs9MLD7FrrHbJzDlNNfojdFpIag4-lj1EMLYTi4KVAM72kEN5powaK62Q4|5a287d217555eb46": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66hXQ0nOYMW7u3earlgFmgYBi-gT6KyqWdkJf-6_887A9jAaG5uJaTd9Kml0esxvapAz-xY-dZE3XY-lINuh_VFFxsuj80tnBn4i7_m9a3H4VRAL00_njJGCrlHXCYQ1_1FVOVPYs9MLD7FrrHbJzDlNNfojdFpIag4-lj1EMLYTi4KVAM72kEN5powaK62Q4",
+    "cached_at": "2026-12-24T12:21:09+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Blick hinter die Kulissen - Eventfabrik München",
+      "title_en": "Behind the Scenes Tour - Eventfabrik München",
+      "summary_de": "Begleitet uns auf einen Blick hinter die Kulissen und entdeckt, wie echtes Bier entsteht.",
+      "summary_en": "Join us for a look behind the scenes and discover how real beer is made.",
+      "start_date": "2026-09-07",
+      "end_date": "2026-09-07",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Eventfabrik München",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour",
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry"
+      ],
+      "confidence_score": 0.85
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66hwgE1Np13WrZokG4bawUU2yu7QA--nC12nSdAVycpXujldsaXGIRtq251h_xJYjaNO_tKj3_CVuaZM2OpvTBt0d3kroLFXS8IMm5zScwoktJMhVM5t6wSwjd-LbviiBzRG4k_JiPSPVxH3TBG09pX-uoXXXYDJutI6wOUFpwKlawfdd_KZ5gQeI2o6IH9Gx-fLNQPNM6Lk8ThW4PkgM|2782d0428de21419": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66hwgE1Np13WrZokG4bawUU2yu7QA--nC12nSdAVycpXujldsaXGIRtq251h_xJYjaNO_tKj3_CVuaZM2OpvTBt0d3kroLFXS8IMm5zScwoktJMhVM5t6wSwjd-LbviiBzRG4k_JiPSPVxH3TBG09pX-uoXXXYDJutI6wOUFpwKlawfdd_KZ5gQeI2o6IH9Gx-fLNQPNM6Lk8ThW4PkgM",
+    "cached_at": "2026-12-24T12:21:13+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit event date provided in the text or snippet, only a general description of a brewery tour.",
+      "title_de": "Münchner Bierkalender",
+      "title_en": "Munich Beer Calendar",
+      "summary_de": "Erleben Sie eine Brauereiführung mit Blick hinter die Kulissen und Bierverkostung im Brauereiturm.",
+      "summary_en": "Experience a brewery tour behind the scenes and beer tasting in the brewery tower.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Brauereiturm München",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [],
+      "confidence_score": 0.2
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66iT0JfnJ08R5HUKrhoUprBD4Af83pWPB0_vwnVyohbxL48NRwGlDXDtG0Oyek1zYYlRsBILd_QL_O2NoMeX7D4kgkF7u4XruqwtaNYRKethrUTgCNZcgEz__51WwZA3dv5rshES4VDIdznpIvMNtKQ3rBcHiD0VwbUBh-owmKRUd7zm2CuLSPIh85BaqRFimFn3xFW2y-fejaDw|bac387520eeeafc5": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66iT0JfnJ08R5HUKrhoUprBD4Af83pWPB0_vwnVyohbxL48NRwGlDXDtG0Oyek1zYYlRsBILd_QL_O2NoMeX7D4kgkF7u4XruqwtaNYRKethrUTgCNZcgEz__51WwZA3dv5rshES4VDIdznpIvMNtKQ3rBcHiD0VwbUBh-owmKRUd7zm2CuLSPIh85BaqRFimFn3xFW2y-fejaDw",
+    "cached_at": "2026-12-24T12:21:17+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit calendar date is provided for the brewery tour.",
+      "title_de": "Bier- und Brauereiführungen",
+      "title_en": "Beer and Brewery Tours",
+      "summary_de": "Erleben Sie eine Brauereiführung bei Spaten mit Blick hinter die Kulissen, Wissenswertem zur Firmengeschichte und Bierverkostung im…",
+      "summary_en": "Experience a brewery tour at Spaten with a look behind the scenes, interesting facts about the company history, and beer tasting in...",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Spaten-Brauerei",
+      "address": "Marsstraße 46-48",
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [],
+      "confidence_score": 0.4
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66iglaX9Hsx6OhPBkBJ2tLxOpchKTroRIzwOqTouNQgOpFLXnFez2u00fo8ot1b537O80S5U9HZ6b2IHaJPahw0sdy8ZP2AmPO4sEzXyJr13gn_rbobDRKeM9UF4KAOxfLYzyXB1t-LyGnuhkJk36fV3TqTMKyo5zQgIh0qnOe_chccSmJR3OAMsV2rzzF72bAeQc|7aa7fadd30117cd4": {
+    "url": "/go/v1/ASl6EPxUnHKMay0NPAE5RVnhTjgpQoQ-A9pVVe66iglaX9Hsx6OhPBkBJ2tLxOpchKTroRIzwOqTouNQgOpFLXnFez2u00fo8ot1b537O80S5U9HZ6b2IHaJPahw0sdy8ZP2AmPO4sEzXyJr13gn_rbobDRKeM9UF4KAOxfLYzyXB1t-LyGnuhkJk36fV3TqTMKyo5zQgIh0qnOe_chccSmJR3OAMsV2rzzF72bAeQc",
+    "cached_at": "2026-12-24T12:21:24+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "No explicit event date provided in the text or snippet.",
+      "title_de": "Brauerei Führung München",
+      "title_en": "Brewery Tour Munich",
+      "summary_de": "Blick hinter die Kulissen der Münchner Brauereien mit Verkostung.",
+      "summary_en": "Behind-the-scenes look at Munich breweries with beer tasting.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Münchner Brauereien",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "registration_required"
+      ],
+      "confidence_score": 0.4
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.sueddeutsche.de/muenchen/muenchen-s-bahn-stammstrecke-tunnelbohrer-donna-maria-li.3545449|6d3ce1cc20abefe5": {
+    "url": "https://www.sueddeutsche.de/muenchen/muenchen-s-bahn-stammstrecke-tunnelbohrer-donna-maria-li.3545449",
+    "cached_at": "2026-12-24T12:21:25+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Tag der offenen Baustelle: Zweite S-Bahn-Stammstrecke München",
+      "title_en": "Open Construction Site Day: Second S-Bahn Main Line Munich",
+      "summary_de": "Erster 'Tag der offenen Baustelle' an der Donnersbergerbrücke für die zweite S-Bahn-Stammstrecke mit Besichtigung des riesigen Tunnelbohrers 'Donna Maria'.",
+      "summary_en": "First 'Open Construction Site Day' at Donnersbergerbrücke for the second S-Bahn main line, featuring a visit to the giant tunnel boring machine 'Donna Maria'.",
+      "start_date": "2026-09-12",
+      "end_date": "2026-09-12",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Bauplatz Donnersbergerbrücke",
+      "address": "Donnersbergerbrücke",
+      "city": "München",
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.2.stammstrecke-muenchen.de/neuigkeiten-reader/tag-der-offenen-baustelle-2026-am-marienhof.html|4672d4be45b13fd2": {
+    "url": "https://www.2.stammstrecke-muenchen.de/neuigkeiten-reader/tag-der-offenen-baustelle-2026-am-marienhof.html",
+    "cached_at": "2026-12-24T12:21:30+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Tag der offenen Baustelle 2026 am Marienhof",
+      "title_en": "Open Construction Site Day 2026 at Marienhof",
+      "summary_de": "Am Samstag, 13. Juni 2026, öffnen wir von 10 bis 18 Uhr unsere Baustelle am Marienhof für alle großen und kleinen Baustelleninteressierten zum Tag der offenen Baustelle. Keine Anmeldung notwendig.",
+      "summary_en": "On Saturday, June 13, 2026, from 10 am to 6 pm, the construction site at Marienhof opens its doors to all interested visitors for an Open Construction Site Day. No registration required.",
+      "start_date": "2026-06-13",
+      "end_date": "2026-06-13",
+      "start_time": "10:00",
+      "end_time": "18:00",
+      "venue_name": "Baustelle Marienhof",
+      "address": "Marienhof",
+      "city": "München",
+      "categories": [
+        "behind_the_scenes_tour",
+        "open_doors_classic"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://tag-der-schiene.de/event/herzlich-willkommen-in-der-betriebszentrale-muenchen|20ebc7226e7c7360": {
+    "url": "https://tag-der-schiene.de/event/herzlich-willkommen-in-der-betriebszentrale-muenchen/",
+    "cached_at": "2026-12-24T12:21:34+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The event date (2026-09-18) is outside the discovery window (2026-12-24 to 2027-03-24).",
+      "title_de": "Herzlich Willkommen in der Betriebszentrale München!",
+      "title_en": "Welcome to the Munich Operations Control Center!",
+      "summary_de": "Am 18.09.2026 öffnen wir die Türen unserer Betriebszentrale in München und geben exklusive Einblicke in das Herzstück des Bahnbetriebs.",
+      "summary_en": "On September 18, 2026, we open the doors of our operations control center in Munich and provide exclusive insights into the heart of railway operations.",
+      "start_date": "2026-09-18",
+      "end_date": "2026-09-18",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Betriebszentrale München",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "open_doors_classic",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.sueddeutsche.de/muenchen/tag-der-archive-2026-muenchen-ausstellungen-li.3385888|ba14667165fbbc17": {
+    "url": "https://www.sueddeutsche.de/muenchen/tag-der-archive-2026-muenchen-ausstellungen-li.3385888",
+    "cached_at": "2026-12-24T12:21:38+00:00",
+    "result": {
+      "is_valid_open_doors_event": true,
+      "rejection_reason": null,
+      "title_de": "Tag der Archive 2026: Ausstellungen und Führungen in München",
+      "title_en": "Archive Day 2026: Exhibitions and Tours in Munich",
+      "summary_de": "Der bundesweite Tag der Archive findet in München am 7. März 2026 statt und bietet spannende Einblicke hinter die Kulissen, Ausstellungen und Führungen in Archiven, die normalerweise für die Öffentlichkeit oft nicht zugänglich sind.",
+      "summary_en": "The nationwide Archive Day takes place in Munich on March 7, 2026, offering exciting behind-the-scenes insights, exhibitions, and tours in archives that are usually not open to the general public.",
+      "start_date": "2026-03-07",
+      "end_date": "2026-03-07",
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Verschiedene Archive in München",
+      "address": null,
+      "city": "München",
+      "categories": [
+        "open_doors_classic",
+        "city_wide_open_event",
+        "behind_the_scenes_tour"
+      ],
+      "tags": [
+        "free_entry",
+        "kid_friendly",
+        "city_wide_event"
+      ],
+      "confidence_score": 0.95
+    }
+  },
+  "gemini-3.5-flash-lite|2026-12:90|https://www.stbam2.bayern.de|9f481546ade20e24": {
+    "url": "https://www.stbam2.bayern.de/",
+    "cached_at": "2026-12-24T12:21:42+00:00",
+    "result": {
+      "is_valid_open_doors_event": false,
+      "rejection_reason": "The page only mentions general participation in the statewide 'Architektouren 2026' without providing a specific, verifiable open doors event for this exact venue with an explicit calendar date.",
+      "title_de": "Staatliches Bauamt München 2 - Architektouren 2026",
+      "title_en": "State Building Authority Munich 2 - Architecture Tours 2026",
+      "summary_de": "Teilnahme an den Architektouren 2026 der Bayerischen Architektenkammer am letzten Juni-Wochenende.",
+      "summary_en": "Participation in the 2026 Architecture Tours of the Bavarian Chamber of Architects on the last weekend of June.",
+      "start_date": null,
+      "end_date": null,
+      "start_time": null,
+      "end_time": null,
+      "venue_name": "Staatliches Bauamt München 2",
+      "address": null,
+      "city": "München",
+      "categories": [],
+      "tags": [],
+      "confidence_score": 0.2
+    }
   }
 }
