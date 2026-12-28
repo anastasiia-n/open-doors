@@ -1,10 +1,10 @@
 # Open Doors Discovery Report — Munich (München)
 
-- **Generated at (UTC):** 2026-12-24T12:21:42+00:00
-- **Discovery window (dated events):** `2026-12-24` to `2027-03-24` (90 days)
+- **Generated at (UTC):** 2026-12-28T14:04:36+00:00
+- **Discovery window (dated events):** `2026-12-28` to `2027-03-28` (90 days)
 - **Geographic scope:** Marienplatz (`48.1372, 11.5756`), radius ≤ **30.0 km**
 - **Provider / Extractor:** `free_composite` / `gemini (gemini-3.5-flash-lite)`
-- **Pipeline funnel:** `235` raw candidates → `68` dated extracted → **`32` verified upcoming dated events** (`3` one-off + `29` concrete recurring/adapter instances) + **`20` verified year-round behind-the-scenes visits** (`232` rejected)
+- **Pipeline funnel:** `206` raw candidates → `63` dated extracted → **`32` verified upcoming dated events** (`2` one-off + `30` concrete recurring/adapter instances) + **`20` verified year-round behind-the-scenes visits** (`204` rejected)
 
 ## 1. Verified Upcoming Dated Open-Doors Events
 
@@ -30,7 +30,7 @@
 | 2027-02-19 | 14:00 | `recurring_instance` | `media_culture` | **Atelierbesuch bei Jörg Herz – Wie entsteht eine Holzskulptur? (MVHS)**<br>_Studio Visit with Jörg Herz – Wie entsteht eine Holzskulptur? (MVHS)_ | Atelierbesuch bei Jörg Herz (München) | 4.4 km | `registration_required` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/atelierbesuch-bei-joerg-herz/wie-entsteht-eine-holzskulptur-460-C-X123710) |
 | 2027-02-19 | 17:00 | `recurring_instance` | `media_culture` | **Das Haus der Eigenarbeit (HEi) in Haidhausen – Offene Werkstätten, Werkzeugverleih, Treffpunkt u.v.m. (MVHS)**<br>_Das Haus der Eigenarbeit (HEi) in Haidhausen – Open Workshops, Werkzeugverleih, Treffpunkt u.v.m. (MVHS)_ | Haus der Eigenarbeit (HEi) (München) | 2.2 km | `registration_required, free_entry` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-haus-der-eigenarbeit-hei-in-haidhausen/offene-werkstaetten-werkzeugverleih-treffpunkt-u-v-m-460-C-X121890) |
 | 2027-02-20 | 10:00 | `recurring_instance` | `media_culture` | **Kino hinter den Kulissen - Führung durch das Rex-Kino in Laim – Auf Wunsch mit Übersetzung in die Gebärdensprache (MVHS)**<br>_Kino Behind the Scenes - Guided Tour of Rex-Kino in Laim – Auf Wunsch mit Übersetzung in die Gebärdensprache (MVHS)_ | Rex-Filmtheater (Laim) (München) | 5.7 km | `registration_required` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/kino-hinter-den-kulissen-fuehrung-durch-das-rex-kino-in-laim/auf-wunsch-mit-uebersetzung-in-die-gebaerdensprache-460-C-X125725) |
-| 2027-02-20 | 10:00–16:00 | `one_off` | `science_research` | **Tag der offenen Tür 2027 - Biomedizinisches Centrum - LMU München**<br>_Open House 2027 - Biomedical Center - LMU Munich_ | Biomedizinisches Centrum (BMC) der LMU München (Planegg-Martinsried) | 7.4 km | `free_entry, kid_friendly, registration_required` | [2](https://www.med.lmu.de/bmc/de/news/tag-der-offenen-tuer/) |
+| 2027-02-20 | 10:00–16:00 | `one_off` | `science_research` | **Tag der offenen Tür 2027 - Biomedizinisches Centrum - LMU München**<br>_Open House 2027 - Biomedical Center - LMU Munich_ | Biomedizinische Centrum (BMC) der LMU München (Planegg-Martinsried) | 8.0 km | `free_entry, kid_friendly` | [1](https://www.med.lmu.de/bmc/de/news/aktuelles/veranstaltungsuebersicht/veranstaltung/tag-der-offenen-tuer-2027-08514924.html) |
 | 2027-02-20 | 15:00–16:20 | `recurring_instance` | `media_culture` | **Residenztheater München – Theaterführung (Blick hinter die Kulissen)**<br>_Residenztheater Munich – Backstage Guided Tour_ | Residenztheater München (München) | 0.4 km | `registration_required` | [1](https://www.residenztheater.de/stuecke/detail/theaterfuehrung) |
 | 2027-02-22 | 16:30 | `recurring_instance` | `media_culture` | **Führung durch den Gasteig HP8**<br>_Guided Tour of Gasteig HP8_ | Gasteig HP8 (Halle E & Isarphilharmonie) (München) | 3.4 km | `registration_required` | [1](https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/) |
 | 2027-02-24 | 16:30 | `recurring_instance` | `science_research` | **Das TUM Archiv – Zeitreise durch die Geschichte – Eine Führung durch die Bestände (MVHS)**<br>_Das TUM Archiv – Zeitreise durch die Geschichte – Eine Guided Tour of Bestände (MVHS)_ | TUM Archiv (Maxvorstadt) (München) | 1.2 km | `registration_required, free_entry` | [1](https://www.mvhs.de/kurse/mensch-politik-gesellschaft/muenchen-unsere-stadt/muenchen-umgebung-entdecken/standort-muenchen-hinter-den-kulissen/das-tum-archiv-zeitreise-durch-die-geschichte/eine-fuehrung-durch-die-bestaende-460-C-X121852) |
@@ -41,14 +41,14 @@
 | 2027-03-12 | 09:30 | `recurring_instance` | `media_culture` | **Gasteig HP8 – Wir schauen hinter die Bühne – Führung**<br>_Gasteig HP8 – Behind the Stage – Guided Tour_ | Gasteig HP8 (Halle E & Isarphilharmonie) (München) | 3.4 km | `registration_required, free_entry, kid_friendly` | [1](https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/) |
 | 2027-03-13 | 10:00–18:00 | `one_off` | `media_culture` | **Tag der offenen Töpferei**<br>_Open Pottery Day_ | Verschiedene Keramikwerkstätten (München) | 0.0 km | `free_entry, kid_friendly, city_wide_event` | [1](https://www.tag-der-offenen-toepferei.de/) |
 | 2027-03-14 | 11:00–17:00 | `recurring_instance` | `aviation_transit` | **MVG Museum München – Öffnungstag**<br>_MVG Museum Munich – Public Open Sunday_ | MVG Museum München (München) | 5.0 km | `kid_friendly` | [1](https://www.mvg.de/ueber-die-mvg/mvg-museum.html) |
-| 2027-03-21 | 10:00–18:00 | `one_off` | `media_culture` | **Kalender - Jüdisches Museum München**<br>_Kalender - Jüdisches Museum Munich_ | Kalender (München) | 0.0 km | `registration_required, kid_friendly` | [1](https://www.juedisches-museum-muenchen.de/kalender) |
+| 2027-03-28 | 11:00–17:00 | `recurring_instance` | `aviation_transit` | **MVG Museum München – Öffnungstag (Ostersonntag)**<br>_MVG Museum Munich – Public Open Sunday (Easter Sunday)_ | MVG Museum München (München) | 5.0 km | `kid_friendly` | [1](https://www.mvg.de/ueber-die-mvg/mvg-museum.html) |
 
 ## 2. Year-Round / Recurring Behind-the-Scenes Visits
 
 | Sector | Venue & Tour (DE / EN) | City | Distance | Booking Mode | Upcoming Linked Dates | Schedule & Pricing | Source |
 |---|---|---|---:|---|---|---|---|
 | `aviation_transit` | **2. Stammstrecke München – Baustellenführungen**<br>_2. Stammstrecke Munich – Construction Site Tours_ | München | 0.1 km | `online_booking` | — | Year-round bookable public behind-the-scenes tours (online booking) · _Free_ | [Official (1)](https://www.2.stammstrecke-muenchen.de/termine.html) |
-| `aviation_transit` | **MVG Museum München**<br>_MVG Museum Munich_ | München | 5.0 km | `scheduled_open_days` | 2027-01-10, 2027-01-24, 2027-02-14, 2027-02-28, 2027-03-14 | Open on scheduled recurring public days (check official calendar) · _~3 €_ | [Official (1)](https://www.mvg.de/ueber-die-mvg/mvg-museum.html) |
+| `aviation_transit` | **MVG Museum München**<br>_MVG Museum Munich_ | München | 5.0 km | `scheduled_open_days` | 2027-01-10, 2027-01-24, 2027-02-14, 2027-02-28, 2027-03-14, 2027-03-28 | Open on scheduled recurring public days (check official calendar) · _~3 €_ | [Official (1)](https://www.mvg.de/ueber-die-mvg/mvg-museum.html) |
 | `aviation_transit` | **U-Bahn-Bau München (U5 Pasing) – Baustellenführungen & Infocenter**<br>_U-Bahn-Bau Munich (U5 Pasing) – Construction Site Tours & Infocenter_ | München | 6.3 km | `group_request` | — | Guided tours by advance registration, group request, or partner schedule (e.g. VHS) | [Official (1)](https://www.ubahnbau-muenchen.de/besichtigung-publikationen) |
 | `aviation_transit` | **Flughafen München Airport-Touren**<br>_Munich Airport Behind-the-Scenes Tours_ | Flughafen München | 28.2 km | `online_booking` | — | Year-round bookable public behind-the-scenes tours (online booking) · _~15 €_ | [Official (1)](https://www.munich-airport.de/airport-touren-90392) |
 | `brewery_food` | **Spaten-Franziskaner-Löwenbräu Brauereiführung**<br>_Spaten-Franziskaner-Löwenbräu Brewery Tour_ | München | 1.8 km | `online_booking` | — | Regular public guided tours (typically Mon–Fri) with online ticket booking · _Paid ticket (see official booking page)_ | [Official (1)](https://www.besucherzentrum.online/) |
@@ -62,7 +62,7 @@
 | `media_culture` | **Residenztheater München – Theaterführung (Blick hinter die Kulissen)**<br>_Residenztheater Munich – Backstage Theatre Tour (Behind-the-Scenes Tour)_ | München | 0.4 km | `online_booking` | 2027-01-16, 2027-01-23, 2027-01-30, 2027-02-06, 2027-02-20, 2027-02-27 | Year-round bookable public behind-the-scenes tours (online booking) · _~5 €_ | [Official (1)](https://www.residenztheater.de/stuecke/detail/theaterfuehrung) |
 | `media_culture` | **Gasteig HP8 – Führungen hinter die Kulissen**<br>_Gasteig HP8 – Guided Tours Behind the Scenes_ | München | 3.4 km | `scheduled_open_days` | 2027-01-18, 2027-02-22, 2027-03-12 | Open on scheduled recurring public days (check official calendar) · _~12,00 €_ | [Official (1)](https://www.gasteig.de/fuehrungen-durch-den-gasteig-hp8/) |
 | `media_culture` | **Bayerischer Rundfunk (BR) – Campus Freimann Studioführungen**<br>_Bayerischer Rundfunk (BR) – Campus Freimann Studio & Campus Tour_ | München | 7.6 km | `online_booking` | — | Year-round bookable public behind-the-scenes tours (online booking) | [Official (1)](https://www.br.de/unternehmen/inhalt/veranstaltungen/standorte-besucherservice-freimann-v2-100.html) |
-| `science_research` | **Bayerische Volkssternwarte München – Abendführungen**<br>_Bayerische Volkssternwarte Munich – Evening Guided Tours_ | München | 2.9 km | `online_booking` | — | Year-round bookable public behind-the-scenes tours (online booking) · _~7 €_ | [Official (1)](https://sternwarte-muenchen.de/regelmaessige-abendfuehrung/) |
+| `science_research` | **Bayerische Volkssternwarte München – Abendführungen**<br>_Bayerische Volkssternwarte Munich – Evening Guided Tours_ | München | 2.9 km | `online_booking` | — | Year-round bookable public behind-the-scenes tours (online booking) · _~8 €_ | [Official (1)](https://sternwarte-muenchen.de/regelmaessige-abendfuehrung/) |
 | `science_research` | **MPI für Plasmaphysik (IPP Garching) – Besucherführungen**<br>_MPI für Plasmaphysik (IPP Garching) – Visitor Guided Tours_ | Garching bei München | 15.6 km | `group_request` | — | Guided tours by advance registration, group request, or partner schedule (e.g. VHS) · _Free_ | [Official (1)](https://www.ipp.mpg.de/besucher) |
 | `science_research` | **FRM II / MLZ Garching – Besucherführungen (Neutronenquelle)**<br>_FRM II / MLZ Garching – Visitor Guided Tours (Neutron Research Reactor)_ | Garching bei München | 16.1 km | `group_request` | — | Guided tours by advance registration, group request, or partner schedule (e.g. VHS) · _Free_ | [Official (1)](https://mlz-garching.de/ueber-mlz/besucherfuehrungen.html) |
 | `water_energy_infra` | **Stadtwerke München (SWM) – Kraftwerks- & Geothermiebesichtigungen**<br>_Stadtwerke Munich (SWM) – Power & Geothermal Plant Visits_ | München | 5.0 km | `scheduled_open_days` | — | Open on scheduled recurring public days (check official calendar) · _Free_ | [Official (1)](https://www.swm.de/unternehmen/schule/besichtigungen-veranstaltungen) |
@@ -72,11 +72,10 @@
 
 | Reason | Count |
 |---|---:|
-| `not_open_doors_event` | 135 |
-| `llm_rejected_non_event` | 58 |
-| `past_event` | 20 |
-| `beyond_horizon` | 12 |
-| `no_explicit_date` | 3 |
-| `outside_radius` | 2 |
+| `not_open_doors_event` | 127 |
+| `llm_rejected_non_event` | 44 |
+| `past_event` | 18 |
+| `beyond_horizon` | 11 |
+| `no_explicit_date` | 2 |
 | `generic_roundup_or_travel` | 1 |
-| `school_or_kita_excluded` | 1 |
+| `outside_radius` | 1 |

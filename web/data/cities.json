@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T12:21:42+00:00",
+  "generated_at": "2026-12-28T14:04:36+00:00",
   "default_city": "munich",
   "cities": [
     {
@@ -12,7 +12,7 @@
       "dated_events_count": 32,
       "recurring_tours_count": 20,
       "data_path": "./data/munich/events.json",
-      "generated_at": "2026-12-24T12:21:42+00:00",
+      "generated_at": "2026-12-28T14:04:36+00:00",
       "annual_anchors_path": "./data/munich/annual_anchors.json",
       "annual_anchor_count": 14
     }
