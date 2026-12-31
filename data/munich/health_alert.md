@@ -1,5 +1,5 @@
 # ✅ Collector Health OK — Munich
 
-- **Checked at (UTC):** `2026-12-28T14:04:36+00:00`
+- **Checked at (UTC):** `2026-12-31T13:01:16+00:00`
 - **Status:** 56/56 sources healthy
-- **Events:** `32` dated · `20` recurring
+- **Events:** `33` dated · `20` recurring
